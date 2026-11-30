@@ -8,6 +8,7 @@ import {
   formatStaffOrderEmail,
 } from "@/lib/order";
 import { getNotificationEmail, isMailConfigured, sendMail } from "@/lib/mail";
+import { buildInvoiceNumber, generateInvoicePdf } from "@/lib/invoice";
 
 const FULFILLED_FLAG = "order_emailed";
 
@@ -52,12 +53,33 @@ export async function fulfillCheckoutSession(
     const staffEmail = formatStaffOrderEmail(payload);
     const customerEmail = formatCustomerConfirmationEmail(payload);
 
+    const paymentIntentId =
+      typeof session.payment_intent === "string"
+        ? session.payment_intent
+        : (session.payment_intent?.id ?? session.id);
+    const invoiceNumber = buildInvoiceNumber(paymentIntentId, new Date());
+    let invoiceAttachment;
+    try {
+      const pdf = await generateInvoicePdf(payload, {
+        invoiceNumber,
+        date: new Date(),
+      });
+      invoiceAttachment = {
+        filename: `${invoiceNumber}.pdf`,
+        content: pdf,
+        contentType: "application/pdf",
+      };
+    } catch (error) {
+      console.error("Invoice PDF generation failed:", error);
+    }
+
     await sendMail({
       to: notifyEmail,
       replyTo: payload.customer.email,
       subject: `[PAID] ${staffEmail.subject}`,
       text: staffEmail.text,
       html: staffEmail.html,
+      attachments: invoiceAttachment ? [invoiceAttachment] : undefined,
     });
 
     await sendMail({

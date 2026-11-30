@@ -34,6 +34,7 @@ export async function sendMail(options: {
   text: string;
   html?: string;
   replyTo?: string;
+  attachments?: { filename: string; content: Buffer; contentType?: string }[];
 }): Promise<{ ok: boolean; error?: string }> {
   if (!isMailConfigured()) {
     console.log("Email not configured. Message:\n", options.text);
@@ -51,6 +52,7 @@ export async function sendMail(options: {
       subject: options.subject,
       text: options.text,
       ...(options.html ? { html: options.html } : {}),
+      ...(options.attachments ? { attachments: options.attachments } : {}),
     });
     return { ok: true };
   } catch (err) {
