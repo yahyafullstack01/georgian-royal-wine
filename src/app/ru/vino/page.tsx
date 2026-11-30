@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     languages: {
       "es-ES": "/vino",
       "ru-RU": "/ru/vino",
+      "en-GB": "/en/vino",
     },
   },
   openGraph: {

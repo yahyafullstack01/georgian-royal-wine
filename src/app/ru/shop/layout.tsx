@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     languages: {
       "es-ES": "/shop",
       "ru-RU": "/ru/shop",
+      "en-GB": "/en/shop",
     },
   },
   openGraph: {

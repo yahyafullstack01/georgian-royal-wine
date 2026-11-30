@@ -97,9 +97,17 @@ function buildLegacyRedirects() {
     { source: "/contacto", destination: "/contact", permanent: true },
   );
 
-  // Real, indexable Russian pages now live at these paths — don't redirect
-  // them away to the Spanish-only root (see src/app/ru/**).
-  const reclaimed = new Set(["/ru", "/ru/shop", "/ru/wines/:slug"]);
+  // Real, indexable Russian and English pages now live at these paths —
+  // don't redirect them away to the Spanish-only root (see src/app/ru/**
+  // and src/app/en/**).
+  const reclaimed = new Set([
+    "/ru",
+    "/ru/shop",
+    "/ru/wines/:slug",
+    "/en",
+    "/en/shop",
+    "/en/wines/:slug",
+  ]);
   return redirects.filter((redirect) => !reclaimed.has(redirect.source));
 }
 

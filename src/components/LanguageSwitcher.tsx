@@ -14,20 +14,10 @@ export default function LanguageSwitcher() {
   const pathname = usePathname();
 
   function selectLocale(code: Locale) {
-    const currentPath = pathname.startsWith("/ru")
-      ? unlocalizedHref(pathname)
-      : pathname;
-
-    if (code === "ru") {
-      const target = localizedHref(currentPath, "ru");
-      setLocale("ru");
-      if (target !== pathname) router.push(target);
-    } else if (pathname.startsWith("/ru")) {
-      setLocale(code);
-      router.push(currentPath);
-    } else {
-      setLocale(code);
-    }
+    const currentPath = unlocalizedHref(pathname);
+    const target = localizedHref(currentPath, code);
+    setLocale(code);
+    if (target !== pathname) router.push(target);
   }
 
   const current = locales.find((l) => l.code === locale) ?? locales[0];

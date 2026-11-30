@@ -2945,6 +2945,448 @@ export const guides: GuidePage[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "georgian-wine-delivery-germany",
+    "locales": {
+      "es": {
+        "title": "Envío de vino georgiano a Alemania",
+        "description": "Cómo comprar vino georgiano online y recibirlo en Alemania: qué botella elegir y cómo se confirma el envío desde Torrevieja.",
+        "lead": "Georgian Royal Wine envía vino georgiano auténtico desde Torrevieja (España) a Alemania. El pedido se confirma online y el envío se cotiza según su dirección.",
+        "eyebrow": "Guía",
+        "sections": [
+          {
+            "heading": "Cómo pedir desde Alemania",
+            "paragraphs": [
+              "Añada las botellas o cajas al carrito y finalice el pedido con su dirección en Alemania. Le confirmaremos por WhatsApp o email el coste exacto de envío y el plazo de entrega antes de procesar el pago."
+            ]
+          },
+          {
+            "heading": "Qué vino elegir",
+            "paragraphs": [
+              "Tinto seco: Saperavi o Mukuzani. Semidulce: Kindzmarauli o Khvanchkara. Blanco tradicional: qvevri ámbar o Tsinandali."
+            ]
+          },
+          {
+            "heading": "Envío y plazos",
+            "paragraphs": [
+              "El envío a Alemania se cotiza aparte según el tamaño del pedido y el código postal; no hay un precio fijo publicado. Contáctenos por WhatsApp o email tras añadir el vino al carrito. Tel. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Envían vino georgiano a Alemania?",
+            "answer": "Sí. Enviamos desde Torrevieja a Alemania. El coste de envío y el plazo se confirman para su dirección antes de pagar."
+          },
+          {
+            "question": "¿Qué vino georgiano probar primero?",
+            "answer": "Para empezar, Saperavi (seco) o Kindzmarauli (semidulce) son las opciones más populares."
+          }
+        ]
+      },
+      "en": {
+        "title": "Georgian wine delivery to Germany",
+        "description": "How to buy Georgian wine online and have it delivered to Germany: which bottle to choose and how shipping from Torrevieja is confirmed.",
+        "lead": "Georgian Royal Wine ships authentic Georgian wine from Torrevieja, Spain, to Germany. You order online and we confirm the shipping cost for your address.",
+        "eyebrow": "Guide",
+        "sections": [
+          {
+            "heading": "How to order from Germany",
+            "paragraphs": [
+              "Add bottles or boxes to your cart and check out with your German address. We'll confirm the exact shipping cost and delivery time by WhatsApp or email before you pay."
+            ]
+          },
+          {
+            "heading": "Which wine to choose",
+            "paragraphs": [
+              "Dry red: Saperavi or Mukuzani. Semi-sweet: Kindzmarauli or Khvanchkara. Traditional white: amber qvevri or Tsinandali."
+            ]
+          },
+          {
+            "heading": "Shipping and delivery time",
+            "paragraphs": [
+              "Shipping to Germany is quoted separately based on order size and postcode — there is no fixed published price. Contact us by WhatsApp or email after adding wine to your cart. Phone +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Do you ship Georgian wine to Germany?",
+            "answer": "Yes. We ship from Torrevieja, Spain, to Germany. Shipping cost and delivery time are confirmed for your address before you pay."
+          },
+          {
+            "question": "Which Georgian wine should I try first?",
+            "answer": "Saperavi (dry) or Kindzmarauli (semi-sweet) are the most popular starting points."
+          }
+        ]
+      },
+      "ru": {
+        "title": "Доставка грузинского вина в Германию",
+        "description": "Как купить грузинское вино онлайн с доставкой в Германию: какую бутылку выбрать и как подтверждается доставка из Торревьехи.",
+        "lead": "Georgian Royal Wine доставляет настоящее грузинское вино из Торревьехи (Испания) в Германию. Заказ оформляется онлайн, стоимость доставки подтверждается для вашего адреса.",
+        "eyebrow": "Гид",
+        "sections": [
+          {
+            "heading": "Как заказать из Германии",
+            "paragraphs": [
+              "Добавьте бутылки или коробки в корзину и оформите заказ с немецким адресом. Мы подтвердим точную стоимость доставки и срок по WhatsApp или email перед оплатой."
+            ]
+          },
+          {
+            "heading": "Какое вино выбрать",
+            "paragraphs": [
+              "Сухое красное: Саперави или Мукузани. Полусладкое: Киндзмараули или Хванчкара. Традиционное белое: янтарный квеври или Цинандали."
+            ]
+          },
+          {
+            "heading": "Доставка и сроки",
+            "paragraphs": [
+              "Доставка в Германию рассчитывается отдельно, в зависимости от объёма заказа и почтового индекса — фиксированной цены нет. Свяжитесь с нами по WhatsApp или email после добавления вина в корзину. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Вы доставляете грузинское вино в Германию?",
+            "answer": "Да. Мы доставляем из Торревьехи в Германию. Стоимость и срок доставки подтверждаются для вашего адреса до оплаты."
+          },
+          {
+            "question": "Какое грузинское вино попробовать первым?",
+            "answer": "Саперави (сухое) или Киндзмараули (полусладкое) — самые популярные варианты для начала."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Livraison de vin géorgien en Allemagne",
+        "description": "Comment acheter du vin géorgien en ligne et le recevoir en Allemagne : quelle bouteille choisir et comment l'expédition depuis Torrevieja est confirmée.",
+        "lead": "Georgian Royal Wine expédie du vin géorgien authentique depuis Torrevieja (Espagne) vers l'Allemagne. La commande se fait en ligne et le coût d'expédition est confirmé pour votre adresse.",
+        "eyebrow": "Guide",
+        "sections": [
+          {
+            "heading": "Comment commander depuis l'Allemagne",
+            "paragraphs": [
+              "Ajoutez des bouteilles ou des caisses à votre panier et validez la commande avec votre adresse en Allemagne. Nous confirmerons le coût exact et le délai de livraison par WhatsApp ou e-mail avant le paiement."
+            ]
+          },
+          {
+            "heading": "Quel vin choisir",
+            "paragraphs": [
+              "Rouge sec : Saperavi ou Mukuzani. Demi-doux : Kindzmarauli ou Khvanchkara. Blanc traditionnel : qvevri ambré ou Tsinandali."
+            ]
+          },
+          {
+            "heading": "Livraison et délais",
+            "paragraphs": [
+              "La livraison vers l'Allemagne est facturée séparément selon la taille de la commande et le code postal — il n'y a pas de prix fixe publié. Contactez-nous par WhatsApp ou e-mail après avoir ajouté du vin au panier. Tél. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Livrez-vous du vin géorgien en Allemagne ?",
+            "answer": "Oui. Nous expédions depuis Torrevieja vers l'Allemagne. Le coût et le délai sont confirmés pour votre adresse avant le paiement."
+          },
+          {
+            "question": "Quel vin géorgien essayer en premier ?",
+            "answer": "Saperavi (sec) ou Kindzmarauli (demi-doux) sont les choix les plus populaires pour débuter."
+          }
+        ]
+      },
+      "uk": {
+        "title": "Доставка грузинського вина до Німеччини",
+        "description": "Як купити грузинське вино онлайн з доставкою до Німеччини: яку пляшку обрати і як підтверджується доставка з Торрев'єси.",
+        "lead": "Georgian Royal Wine доставляє справжнє грузинське вино з Торрев'єси (Іспанія) до Німеччини. Замовлення оформлюється онлайн, вартість доставки підтверджується для вашої адреси.",
+        "eyebrow": "Гід",
+        "sections": [
+          {
+            "heading": "Як замовити з Німеччини",
+            "paragraphs": [
+              "Додайте пляшки або коробки до кошика і оформіть замовлення з німецькою адресою. Ми підтвердимо точну вартість доставки та термін через WhatsApp або email перед оплатою."
+            ]
+          },
+          {
+            "heading": "Яке вино обрати",
+            "paragraphs": [
+              "Сухе червоне: Сапераві або Мукузані. Напівсолодке: Кіндзмараулі або Хванчкара. Традиційне біле: бурштинове квеврі або Цінандалі."
+            ]
+          },
+          {
+            "heading": "Доставка і терміни",
+            "paragraphs": [
+              "Доставка до Німеччини розраховується окремо, залежно від обсягу замовлення та поштового індексу — фіксованої ціни немає. Зв'яжіться з нами через WhatsApp або email після додавання вина до кошика. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Ви доставляєте грузинське вино до Німеччини?",
+            "answer": "Так. Ми доставляємо з Торрев'єси до Німеччини. Вартість і термін доставки підтверджуються для вашої адреси до оплати."
+          },
+          {
+            "question": "Яке грузинське вино спробувати першим?",
+            "answer": "Сапераві (сухе) або Кіндзмараулі (напівсолодке) — найпопулярніші варіанти для початку."
+          }
+        ]
+      },
+      "bg": {
+        "title": "Доставка на грузинско вино до Германия",
+        "description": "Как да купите грузинско вино онлайн с доставка до Германия: коя бутилка да изберете и как се потвърждава доставката от Торревьеха.",
+        "lead": "Georgian Royal Wine доставя автентично грузинско вино от Торревьеха (Испания) до Германия. Поръчката се прави онлайн, а цената на доставка се потвърждава за вашия адрес.",
+        "eyebrow": "Ръководство",
+        "sections": [
+          {
+            "heading": "Как да поръчате от Германия",
+            "paragraphs": [
+              "Добавете бутилки или каси в количката и завършете поръчката с немски адрес. Ще потвърдим точната цена на доставка и срока по WhatsApp или имейл преди плащане."
+            ]
+          },
+          {
+            "heading": "Какво вино да изберете",
+            "paragraphs": [
+              "Сухо червено: Саперави или Мукузани. Полусладко: Киндзмараули или Хванчкара. Традиционно бяло: кехлибарено квеври или Цинандали."
+            ]
+          },
+          {
+            "heading": "Доставка и срокове",
+            "paragraphs": [
+              "Доставката до Германия се таксува отделно, в зависимост от размера на поръчката и пощенския код — няма фиксирана публикувана цена. Свържете се с нас по WhatsApp или имейл след добавяне на вино в количката. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Доставяте ли грузинско вино до Германия?",
+            "answer": "Да. Доставяме от Торревьеха до Германия. Цената и срокът на доставка се потвърждават за вашия адрес преди плащане."
+          },
+          {
+            "question": "Кое грузинско вино да опитам първо?",
+            "answer": "Саперави (сухо) или Киндзмараули (полусладко) са най-популярните за начало."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "georgian-wine-delivery-netherlands",
+    "locales": {
+      "es": {
+        "title": "Envío de vino georgiano a los Países Bajos",
+        "description": "Cómo comprar vino georgiano online y recibirlo en los Países Bajos: qué botella elegir y cómo se confirma el envío desde Torrevieja.",
+        "lead": "Georgian Royal Wine envía vino georgiano auténtico desde Torrevieja (España) a los Países Bajos. El pedido se confirma online y el envío se cotiza según su dirección.",
+        "eyebrow": "Guía",
+        "sections": [
+          {
+            "heading": "Cómo pedir desde los Países Bajos",
+            "paragraphs": [
+              "Añada las botellas o cajas al carrito y finalice el pedido con su dirección en los Países Bajos. Le confirmaremos por WhatsApp o email el coste exacto de envío y el plazo de entrega antes de procesar el pago."
+            ]
+          },
+          {
+            "heading": "Qué vino elegir",
+            "paragraphs": [
+              "Tinto seco: Saperavi o Mukuzani. Semidulce: Kindzmarauli o Khvanchkara. Blanco tradicional: qvevri ámbar o Tsinandali."
+            ]
+          },
+          {
+            "heading": "Envío y plazos",
+            "paragraphs": [
+              "El envío a los Países Bajos se cotiza aparte según el tamaño del pedido y el código postal; no hay un precio fijo publicado. Contáctenos por WhatsApp o email tras añadir el vino al carrito. Tel. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Envían vino georgiano a los Países Bajos?",
+            "answer": "Sí. Enviamos desde Torrevieja a los Países Bajos. El coste de envío y el plazo se confirman para su dirección antes de pagar."
+          },
+          {
+            "question": "¿Qué vino georgiano probar primero?",
+            "answer": "Para empezar, Saperavi (seco) o Kindzmarauli (semidulce) son las opciones más populares."
+          }
+        ]
+      },
+      "en": {
+        "title": "Georgian wine delivery to the Netherlands",
+        "description": "How to buy Georgian wine online and have it delivered to the Netherlands: which bottle to choose and how shipping from Torrevieja is confirmed.",
+        "lead": "Georgian Royal Wine ships authentic Georgian wine from Torrevieja, Spain, to the Netherlands. You order online and we confirm the shipping cost for your address.",
+        "eyebrow": "Guide",
+        "sections": [
+          {
+            "heading": "How to order from the Netherlands",
+            "paragraphs": [
+              "Add bottles or boxes to your cart and check out with your Dutch address. We'll confirm the exact shipping cost and delivery time by WhatsApp or email before you pay."
+            ]
+          },
+          {
+            "heading": "Which wine to choose",
+            "paragraphs": [
+              "Dry red: Saperavi or Mukuzani. Semi-sweet: Kindzmarauli or Khvanchkara. Traditional white: amber qvevri or Tsinandali."
+            ]
+          },
+          {
+            "heading": "Shipping and delivery time",
+            "paragraphs": [
+              "Shipping to the Netherlands is quoted separately based on order size and postcode — there is no fixed published price. Contact us by WhatsApp or email after adding wine to your cart. Phone +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Do you ship Georgian wine to the Netherlands?",
+            "answer": "Yes. We ship from Torrevieja, Spain, to the Netherlands. Shipping cost and delivery time are confirmed for your address before you pay."
+          },
+          {
+            "question": "Which Georgian wine should I try first?",
+            "answer": "Saperavi (dry) or Kindzmarauli (semi-sweet) are the most popular starting points."
+          }
+        ]
+      },
+      "ru": {
+        "title": "Доставка грузинского вина в Нидерланды",
+        "description": "Как купить грузинское вино онлайн с доставкой в Нидерланды: какую бутылку выбрать и как подтверждается доставка из Торревьехи.",
+        "lead": "Georgian Royal Wine доставляет настоящее грузинское вино из Торревьехи (Испания) в Нидерланды. Заказ оформляется онлайн, стоимость доставки подтверждается для вашего адреса.",
+        "eyebrow": "Гид",
+        "sections": [
+          {
+            "heading": "Как заказать из Нидерландов",
+            "paragraphs": [
+              "Добавьте бутылки или коробки в корзину и оформите заказ с адресом в Нидерландах. Мы подтвердим точную стоимость доставки и срок по WhatsApp или email перед оплатой."
+            ]
+          },
+          {
+            "heading": "Какое вино выбрать",
+            "paragraphs": [
+              "Сухое красное: Саперави или Мукузани. Полусладкое: Киндзмараули или Хванчкара. Традиционное белое: янтарный квеври или Цинандали."
+            ]
+          },
+          {
+            "heading": "Доставка и сроки",
+            "paragraphs": [
+              "Доставка в Нидерланды рассчитывается отдельно, в зависимости от объёма заказа и почтового индекса — фиксированной цены нет. Свяжитесь с нами по WhatsApp или email после добавления вина в корзину. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Вы доставляете грузинское вино в Нидерланды?",
+            "answer": "Да. Мы доставляем из Торревьехи в Нидерланды. Стоимость и срок доставки подтверждаются для вашего адреса до оплаты."
+          },
+          {
+            "question": "Какое грузинское вино попробовать первым?",
+            "answer": "Саперави (сухое) или Киндзмараули (полусладкое) — самые популярные варианты для начала."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Livraison de vin géorgien aux Pays-Bas",
+        "description": "Comment acheter du vin géorgien en ligne et le recevoir aux Pays-Bas : quelle bouteille choisir et comment l'expédition depuis Torrevieja est confirmée.",
+        "lead": "Georgian Royal Wine expédie du vin géorgien authentique depuis Torrevieja (Espagne) vers les Pays-Bas. La commande se fait en ligne et le coût d'expédition est confirmé pour votre adresse.",
+        "eyebrow": "Guide",
+        "sections": [
+          {
+            "heading": "Comment commander depuis les Pays-Bas",
+            "paragraphs": [
+              "Ajoutez des bouteilles ou des caisses à votre panier et validez la commande avec votre adresse aux Pays-Bas. Nous confirmerons le coût exact et le délai de livraison par WhatsApp ou e-mail avant le paiement."
+            ]
+          },
+          {
+            "heading": "Quel vin choisir",
+            "paragraphs": [
+              "Rouge sec : Saperavi ou Mukuzani. Demi-doux : Kindzmarauli ou Khvanchkara. Blanc traditionnel : qvevri ambré ou Tsinandali."
+            ]
+          },
+          {
+            "heading": "Livraison et délais",
+            "paragraphs": [
+              "La livraison vers les Pays-Bas est facturée séparément selon la taille de la commande et le code postal — il n'y a pas de prix fixe publié. Contactez-nous par WhatsApp ou e-mail après avoir ajouté du vin au panier. Tél. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Livrez-vous du vin géorgien aux Pays-Bas ?",
+            "answer": "Oui. Nous expédions depuis Torrevieja vers les Pays-Bas. Le coût et le délai sont confirmés pour votre adresse avant le paiement."
+          },
+          {
+            "question": "Quel vin géorgien essayer en premier ?",
+            "answer": "Saperavi (sec) ou Kindzmarauli (demi-doux) sont les choix les plus populaires pour débuter."
+          }
+        ]
+      },
+      "uk": {
+        "title": "Доставка грузинського вина до Нідерландів",
+        "description": "Як купити грузинське вино онлайн з доставкою до Нідерландів: яку пляшку обрати і як підтверджується доставка з Торрев'єси.",
+        "lead": "Georgian Royal Wine доставляє справжнє грузинське вино з Торрев'єси (Іспанія) до Нідерландів. Замовлення оформлюється онлайн, вартість доставки підтверджується для вашої адреси.",
+        "eyebrow": "Гід",
+        "sections": [
+          {
+            "heading": "Як замовити з Нідерландів",
+            "paragraphs": [
+              "Додайте пляшки або коробки до кошика і оформіть замовлення з адресою в Нідерландах. Ми підтвердимо точну вартість доставки та термін через WhatsApp або email перед оплатою."
+            ]
+          },
+          {
+            "heading": "Яке вино обрати",
+            "paragraphs": [
+              "Сухе червоне: Сапераві або Мукузані. Напівсолодке: Кіндзмараулі або Хванчкара. Традиційне біле: бурштинове квеврі або Цінандалі."
+            ]
+          },
+          {
+            "heading": "Доставка і терміни",
+            "paragraphs": [
+              "Доставка до Нідерландів розраховується окремо, залежно від обсягу замовлення та поштового індексу — фіксованої ціни немає. Зв'яжіться з нами через WhatsApp або email після додавання вина до кошика. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Ви доставляєте грузинське вино до Нідерландів?",
+            "answer": "Так. Ми доставляємо з Торрев'єси до Нідерландів. Вартість і термін доставки підтверджуються для вашої адреси до оплати."
+          },
+          {
+            "question": "Яке грузинське вино спробувати першим?",
+            "answer": "Сапераві (сухе) або Кіндзмараулі (напівсолодке) — найпопулярніші варіанти для початку."
+          }
+        ]
+      },
+      "bg": {
+        "title": "Доставка на грузинско вино до Нидерландия",
+        "description": "Как да купите грузинско вино онлайн с доставка до Нидерландия: коя бутилка да изберете и как се потвърждава доставката от Торревьеха.",
+        "lead": "Georgian Royal Wine доставя автентично грузинско вино от Торревьеха (Испания) до Нидерландия. Поръчката се прави онлайн, а цената на доставка се потвърждава за вашия адрес.",
+        "eyebrow": "Ръководство",
+        "sections": [
+          {
+            "heading": "Как да поръчате от Нидерландия",
+            "paragraphs": [
+              "Добавете бутилки или каси в количката и завършете поръчката с адрес в Нидерландия. Ще потвърдим точната цена на доставка и срока по WhatsApp или имейл преди плащане."
+            ]
+          },
+          {
+            "heading": "Какво вино да изберете",
+            "paragraphs": [
+              "Сухо червено: Саперави или Мукузани. Полусладко: Киндзмараули или Хванчкара. Традиционно бяло: кехлибарено квеври или Цинандали."
+            ]
+          },
+          {
+            "heading": "Доставка и срокове",
+            "paragraphs": [
+              "Доставката до Нидерландия се таксува отделно, в зависимост от размера на поръчката и пощенския код — няма фиксирана публикувана цена. Свържете се с нас по WhatsApp или имейл след добавяне на вино в количката. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Доставяте ли грузинско вино до Нидерландия?",
+            "answer": "Да. Доставяме от Торревьеха до Нидерландия. Цената и срокът на доставка се потвърждават за вашия адрес преди плащане."
+          },
+          {
+            "question": "Кое грузинско вино да опитам първо?",
+            "answer": "Саперави (сухо) или Киндзмараули (полусладко) са най-популярните за начало."
+          }
+        ]
+      }
+    }
   }
 ];
 

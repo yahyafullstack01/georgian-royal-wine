@@ -4,33 +4,45 @@ const PREFIXABLE_PREFIXES = ["/wines/", "/vino/", "/guias/"];
 const PREFIXABLE_EXACT = ["/", "/shop", "/vino", "/guias"];
 
 /**
- * Paths that have a real, indexable Russian route under /ru.
- * Keep in sync with src/app/ru/**.
+ * Locales that have a real, indexable route tree (e.g. /ru, /en).
+ * Keep in sync with src/app/<prefix>/** and src/proxy.ts.
  */
+const LOCALIZED_PREFIXES: Partial<Record<Locale, string>> = {
+  ru: "/ru",
+  en: "/en",
+};
+
+function prefixFor(locale: Locale): string | null {
+  return LOCALIZED_PREFIXES[locale] ?? null;
+}
+
 export function localizedHref(path: string, locale: Locale): string {
-  if (locale !== "ru") return path;
+  const prefix = prefixFor(locale);
+  if (!prefix) return path;
 
   const [pathname, query] = path.split("?");
   let prefixed = pathname;
 
-  if (pathname === "/") prefixed = "/ru";
-  else if (PREFIXABLE_EXACT.includes(pathname)) prefixed = `/ru${pathname}`;
+  if (pathname === "/") prefixed = prefix;
+  else if (PREFIXABLE_EXACT.includes(pathname)) prefixed = `${prefix}${pathname}`;
   else if (PREFIXABLE_PREFIXES.some((p) => pathname.startsWith(p)))
-    prefixed = `/ru${pathname}`;
+    prefixed = `${prefix}${pathname}`;
 
   if (prefixed === pathname) return path;
   return query ? `${prefixed}?${query}` : prefixed;
 }
 
-/** Strips a /ru prefix to get the default (Spanish) equivalent path. */
+/** Strips a known locale prefix (e.g. /ru, /en) to get the default (Spanish) path. */
 export function unlocalizedHref(path: string): string {
-  if (path === "/ru") return "/";
-  if (path.startsWith("/ru/")) return path.slice("/ru".length);
+  for (const prefix of Object.values(LOCALIZED_PREFIXES)) {
+    if (path === prefix) return "/";
+    if (path.startsWith(`${prefix}/`)) return path.slice(prefix.length);
+  }
   return path;
 }
 
-/** True if this pathname has a dedicated Russian route. */
-export function hasRussianRoute(pathname: string): boolean {
+/** True if this pathname has a dedicated route under some locale prefix. */
+export function hasLocalizedRoute(pathname: string): boolean {
   return (
     PREFIXABLE_EXACT.includes(pathname) ||
     PREFIXABLE_PREFIXES.some((p) => pathname.startsWith(p))

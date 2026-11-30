@@ -28,6 +28,8 @@ export function proxy(request: NextRequest) {
   headers.set("x-nonce", nonce);
   if (pathname === "/ru" || pathname.startsWith("/ru/")) {
     headers.set("x-locale", "ru");
+  } else if (pathname === "/en" || pathname.startsWith("/en/")) {
+    headers.set("x-locale", "en");
   }
 
   const response = NextResponse.next({ request: { headers } });

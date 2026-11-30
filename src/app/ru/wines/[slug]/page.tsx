@@ -45,6 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       languages: {
         "es-ES": `/wines/${slug}`,
         "ru-RU": `/ru/wines/${slug}`,
+        "en-GB": `/en/wines/${slug}`,
       },
     },
     openGraph: {

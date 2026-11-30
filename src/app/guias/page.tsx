@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     languages: {
       "es-ES": "/guias",
       "ru-RU": "/ru/guias",
+      "en-GB": "/en/guias",
     },
   },
   openGraph: {

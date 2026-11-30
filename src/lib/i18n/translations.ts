@@ -76,6 +76,18 @@ const translations = {
       qualitySubtitle: "Certified standards · International recognition",
       qualityDesc:
         "GRW is certified to ISO 22000:2018 food safety management based on HACCP principles, and recognized with the Qvevri WineHunter Award Georgia 2022 for Rkatsiteli 2019 and Kisi 2019.",
+      heritage: {
+        eyebrow: "8,000 years of winemaking",
+        title: "Georgia — the cradle of wine, protected by UNESCO",
+        intro:
+          "Georgia is where wine began, around 8,000 years ago. The traditional qvevri method — fermenting grapes in buried clay vessels — is inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+        unescoTitle: "UNESCO qvevri heritage",
+        unescoText:
+          "Qvevri winemaking has been practiced unchanged for millennia in regions like Kakheti, Imereti and Kartli. GRW works directly with producers who still use this ancient method.",
+        varietiesTitle: "Rare indigenous grapes",
+        varietiesText:
+          "Saperavi, Rkatsiteli, Mtsvane, Kisi and Khikhvi — native Georgian varieties you won't find grown anywhere else, now shipped across Spain and Europe.",
+      },
       kakheti: {
         title: "Premium Georgian wines — directly from Kakheti",
         introBefore:
@@ -454,6 +466,18 @@ const translations = {
       qualitySubtitle: "Estándares certificados · Reconocimiento internacional",
       qualityDesc:
         "GRW está certificado según ISO 22000:2018 de seguridad alimentaria basado en principios HACCP, y reconocido con el Qvevri WineHunter Award Georgia 2022 por Rkatsiteli 2019 y Kisi 2019.",
+      heritage: {
+        eyebrow: "8.000 años de vinicultura",
+        title: "Georgia — la cuna del vino, protegida por la UNESCO",
+        intro:
+          "Georgia es donde nació el vino, hace unos 8.000 años. El método tradicional del qvevri — fermentar la uva en vasijas de arcilla enterradas — está inscrito en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad de la UNESCO.",
+        unescoTitle: "Patrimonio qvevri UNESCO",
+        unescoText:
+          "La vinificación en qvevri se practica sin cambios desde hace milenios en regiones como Kakheti, Imereti y Kartli. GRW trabaja directamente con productores que aún usan este método ancestral.",
+        varietiesTitle: "Uvas autóctonas y poco comunes",
+        varietiesText:
+          "Saperavi, Rkatsiteli, Mtsvane, Kisi y Khikhvi — variedades nativas georgianas que no encontrará en ningún otro lugar, ahora enviadas a toda España y Europa.",
+      },
       kakheti: {
         title: "Vinos georgianos premium — directamente de Kakheti",
         introBefore:
@@ -830,6 +854,18 @@ const translations = {
       qualitySubtitle: "Сертифицированные стандарты · Международное признание",
       qualityDesc:
         "GRW сертифицирован по ISO 22000:2018 (система менеджмента безопасности пищевой продукции на принципах HACCP) и отмечен наградой Qvevri WineHunter Award Georgia 2022 за Rkatsiteli 2019 и Kisi 2019.",
+      heritage: {
+        eyebrow: "8000 лет виноделия",
+        title: "Грузия — колыбель вина, под защитой ЮНЕСКО",
+        intro:
+          "Грузия — место, где вино появилось около 8000 лет назад. Традиционный метод квеври — брожение винограда в закопанных глиняных сосудах — включён в Репрезентативный список нематериального культурного наследия человечества ЮНЕСКО.",
+        unescoTitle: "Наследие квеври ЮНЕСКО",
+        unescoText:
+          "Виноделие в квеври практикуется без изменений тысячелетиями в таких регионах, как Кахетия, Имеретия и Картли. GRW работает напрямую с производителями, которые до сих пор используют этот древний метод.",
+        varietiesTitle: "Редкие автохтонные сорта",
+        varietiesText:
+          "Саперави, Ркацители, Мцване, Киси и Хихви — исконно грузинские сорта, которые не встретишь больше нигде, теперь доступны с доставкой по Испании и Европе.",
+      },
       kakheti: {
         title: "Премиальные грузинские вина — напрямую из Кахетии",
         introBefore:
@@ -1206,6 +1242,18 @@ const translations = {
       qualitySubtitle: "Normes certifiées · Reconnaissance internationale",
       qualityDesc:
         "GRW est certifié ISO 22000:2018 (sécurité alimentaire basée sur les principes HACCP) et récompensé par le Qvevri WineHunter Award Georgia 2022 pour Rkatsiteli 2019 et Kisi 2019.",
+      heritage: {
+        eyebrow: "8 000 ans de viticulture",
+        title: "La Géorgie — berceau du vin, protégé par l'UNESCO",
+        intro:
+          "La Géorgie est le lieu où le vin est né, il y a environ 8 000 ans. La méthode traditionnelle du qvevri — faire fermenter le raisin dans des jarres d'argile enterrées — est inscrite sur la Liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO.",
+        unescoTitle: "Patrimoine qvevri de l'UNESCO",
+        unescoText:
+          "La vinification en qvevri est pratiquée sans changement depuis des millénaires dans des régions comme Kakheti, Imereti et Kartli. GRW travaille directement avec des producteurs qui utilisent encore cette méthode ancestrale.",
+        varietiesTitle: "Cépages indigènes rares",
+        varietiesText:
+          "Saperavi, Rkatsiteli, Mtsvane, Kisi et Khikhvi — des cépages géorgiens natifs que l'on ne trouve nulle part ailleurs, désormais livrés partout en Espagne et en Europe.",
+      },
       kakheti: {
         title: "Vins géorgiens premium — directement de Kakheti",
         introBefore:
@@ -1582,6 +1630,18 @@ const translations = {
       qualitySubtitle: "Сертифіковані стандарти · Міжнародне визнання",
       qualityDesc:
         "GRW сертифіковано за ISO 22000:2018 (система менеджменту безпечності харчових продуктів на принципах HACCP) та відзначено нагородою Qvevri WineHunter Award Georgia 2022 за Rkatsiteli 2019 та Kisi 2019.",
+      heritage: {
+        eyebrow: "8000 років виноробства",
+        title: "Грузія — колиска вина, під захистом ЮНЕСКО",
+        intro:
+          "Грузія — місце, де вино з'явилося близько 8000 років тому. Традиційний метод квеврі — ферментація винограду в закопаних глиняних посудинах — внесений до Репрезентативного списку нематеріальної культурної спадщини людства ЮНЕСКО.",
+        unescoTitle: "Спадщина квеврі ЮНЕСКО",
+        unescoText:
+          "Виноробство у квеврі практикується без змін тисячоліттями в таких регіонах, як Кахетія, Імеретія та Картлі. GRW працює безпосередньо з виробниками, які досі використовують цей давній метод.",
+        varietiesTitle: "Рідкісні автохтонні сорти",
+        varietiesText:
+          "Сапераві, Ркацителі, Мцване, Кісі та Хіхві — автентичні грузинські сорти, яких немає більше ніде, тепер доступні з доставкою по Іспанії та Європі.",
+      },
       kakheti: {
         title: "Преміальні грузинські вина — безпосередньо з Кахетії",
         introBefore:
@@ -1963,6 +2023,18 @@ const translations = {
       qualitySubtitle: "Сертифицирани стандарти · Международно признание",
       qualityDesc:
         "GRW е сертифициран по ISO 22000:2018 за управление на безопасността на храните въз основа на HACCP и е отличен с Qvevri WineHunter Award Georgia 2022 за Ркацители 2019 и Киси 2019.",
+      heritage: {
+        eyebrow: "8000 години винопроизводство",
+        title: "Грузия — люлката на виното, под закрилата на ЮНЕСКО",
+        intro:
+          "Грузия е мястото, където е родено виното, преди около 8000 години. Традиционният метод квеври — ферментация на гроздето в закопани глинени съдове — е включен в Представителния списък на нематериалното културно наследство на човечеството на ЮНЕСКО.",
+        unescoTitle: "Наследство квеври на ЮНЕСКО",
+        unescoText:
+          "Винопроизводството в квеври се практикува без промяна от хилядолетия в региони като Кахетия, Имерети и Картли. GRW работи директно с производители, които все още използват този древен метод.",
+        varietiesTitle: "Редки автохтонни сортове",
+        varietiesText:
+          "Саперави, Ркацители, Мцване, Киси и Хихви — автентични грузински сортове, които не ще откриете никъде другаде, вече доставяни в цяла Испания и Европа.",
+      },
       kakheti: {
         title: "Премиум грузински вина — директно от Кахетия",
         introBefore:

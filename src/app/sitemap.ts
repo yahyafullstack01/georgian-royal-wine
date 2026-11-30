@@ -3,6 +3,17 @@ import { cities, guides } from "@/data/localSeo";
 import { wines } from "@/data/wines";
 import { siteConfig } from "@/lib/seo";
 
+/** Locale prefixes with a real, indexable route tree. Keep in sync with src/proxy.ts. */
+const LOCALE_PREFIXES = ["", "/ru", "/en"] as const;
+
+function hreflangFor(path: string) {
+  return {
+    "es-ES": `${siteConfig.url}${path}`,
+    "ru-RU": `${siteConfig.url}/ru${path}`,
+    "en-GB": `${siteConfig.url}/en${path}`,
+  };
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     "",
@@ -16,109 +27,53 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: path === "" || path === "/shop" ? "weekly" : "monthly",
     priority: path === "" ? 1 : path === "/shop" ? 0.9 : 0.7,
     ...(path === "" || path === "/shop"
-      ? {
-          alternates: {
-            languages: {
-              "es-ES": `${siteConfig.url}${path}`,
-              "ru-RU": `${siteConfig.url}/ru${path}`,
-            },
-          },
-        }
+      ? { alternates: { languages: hreflangFor(path) } }
       : {}),
   }));
 
-  const ruPages: MetadataRoute.Sitemap = ["", "/shop"].map((path) => ({
-    url: `${siteConfig.url}/ru${path}`,
-    changeFrequency: path === "" ? "weekly" : "weekly",
-    priority: path === "" ? 1 : 0.9,
-    alternates: {
-      languages: {
-        "es-ES": `${siteConfig.url}${path}`,
-        "ru-RU": `${siteConfig.url}/ru${path}`,
-      },
-    },
-  }));
+  const localizedHomeAndShop: MetadataRoute.Sitemap = LOCALE_PREFIXES.filter(
+    (prefix) => prefix !== ""
+  ).flatMap((prefix) =>
+    ["", "/shop"].map((path) => ({
+      url: `${siteConfig.url}${prefix}${path}`,
+      changeFrequency: "weekly" as const,
+      priority: path === "" ? 1 : 0.9,
+      alternates: { languages: hreflangFor(path) },
+    }))
+  );
 
-  const winePages: MetadataRoute.Sitemap = wines.flatMap((wine) => [
-    {
-      url: `${siteConfig.url}/wines/${wine.slug}`,
+  const winePages: MetadataRoute.Sitemap = wines.flatMap((wine) =>
+    LOCALE_PREFIXES.map((prefix) => ({
+      url: `${siteConfig.url}${prefix}/wines/${wine.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
-      alternates: {
-        languages: {
-          "es-ES": `${siteConfig.url}/wines/${wine.slug}`,
-          "ru-RU": `${siteConfig.url}/ru/wines/${wine.slug}`,
-        },
-      },
-    },
-    {
-      url: `${siteConfig.url}/ru/wines/${wine.slug}`,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-      alternates: {
-        languages: {
-          "es-ES": `${siteConfig.url}/wines/${wine.slug}`,
-          "ru-RU": `${siteConfig.url}/ru/wines/${wine.slug}`,
-        },
-      },
-    },
-  ]);
+      alternates: { languages: hreflangFor(`/wines/${wine.slug}`) },
+    }))
+  );
 
   const cityPaths = ["", ...cities.map((city) => `/${city.slug}`)];
-  const cityPages: MetadataRoute.Sitemap = cityPaths.flatMap((suffix) => [
-    {
-      url: `${siteConfig.url}/vino${suffix}`,
+  const cityPages: MetadataRoute.Sitemap = cityPaths.flatMap((suffix) =>
+    LOCALE_PREFIXES.map((prefix) => ({
+      url: `${siteConfig.url}${prefix}/vino${suffix}`,
       changeFrequency: "monthly" as const,
       priority: suffix === "" ? 0.8 : 0.75,
-      alternates: {
-        languages: {
-          "es-ES": `${siteConfig.url}/vino${suffix}`,
-          "ru-RU": `${siteConfig.url}/ru/vino${suffix}`,
-        },
-      },
-    },
-    {
-      url: `${siteConfig.url}/ru/vino${suffix}`,
-      changeFrequency: "monthly" as const,
-      priority: suffix === "" ? 0.8 : 0.75,
-      alternates: {
-        languages: {
-          "es-ES": `${siteConfig.url}/vino${suffix}`,
-          "ru-RU": `${siteConfig.url}/ru/vino${suffix}`,
-        },
-      },
-    },
-  ]);
+      alternates: { languages: hreflangFor(`/vino${suffix}`) },
+    }))
+  );
 
   const guidePaths = ["", ...guides.map((guide) => `/${guide.slug}`)];
-  const guidePages: MetadataRoute.Sitemap = guidePaths.flatMap((suffix) => [
-    {
-      url: `${siteConfig.url}/guias${suffix}`,
+  const guidePages: MetadataRoute.Sitemap = guidePaths.flatMap((suffix) =>
+    LOCALE_PREFIXES.map((prefix) => ({
+      url: `${siteConfig.url}${prefix}/guias${suffix}`,
       changeFrequency: "monthly" as const,
       priority: suffix === "" ? 0.7 : 0.65,
-      alternates: {
-        languages: {
-          "es-ES": `${siteConfig.url}/guias${suffix}`,
-          "ru-RU": `${siteConfig.url}/ru/guias${suffix}`,
-        },
-      },
-    },
-    {
-      url: `${siteConfig.url}/ru/guias${suffix}`,
-      changeFrequency: "monthly" as const,
-      priority: suffix === "" ? 0.7 : 0.65,
-      alternates: {
-        languages: {
-          "es-ES": `${siteConfig.url}/guias${suffix}`,
-          "ru-RU": `${siteConfig.url}/ru/guias${suffix}`,
-        },
-      },
-    },
-  ]);
+      alternates: { languages: hreflangFor(`/guias${suffix}`) },
+    }))
+  );
 
   return [
     ...staticPages,
-    ...ruPages,
+    ...localizedHomeAndShop,
     ...winePages,
     ...cityPages,
     ...guidePages,
