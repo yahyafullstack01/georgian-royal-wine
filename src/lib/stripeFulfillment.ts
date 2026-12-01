@@ -59,6 +59,7 @@ export async function fulfillCheckoutSession(
         : (session.payment_intent?.id ?? session.id);
     const invoiceNumber = buildInvoiceNumber(paymentIntentId, new Date());
     let invoiceAttachment;
+    let invoiceError: string | undefined;
     try {
       const pdf = await generateInvoicePdf(payload, {
         invoiceNumber,
@@ -70,15 +71,27 @@ export async function fulfillCheckoutSession(
         contentType: "application/pdf",
       };
     } catch (error) {
+      invoiceError = error instanceof Error ? error.message : String(error);
       console.error("Invoice PDF generation failed:", error);
     }
+
+    // Vercel's log retention is short, so an invoice failure must be visible
+    // from the email itself — not only the console — or it goes unnoticed
+    // until a client asks for it days later.
+    const failureNote = invoiceError
+      ? `\n\n[SIN FACTURA — error al generar el PDF: ${invoiceError}]\n`
+      : "";
 
     await sendMail({
       to: notifyEmail,
       replyTo: payload.customer.email,
-      subject: `[PAID] ${staffEmail.subject}`,
-      text: staffEmail.text,
-      html: staffEmail.html,
+      subject: invoiceAttachment
+        ? `[PAID] ${staffEmail.subject}`
+        : `[PAID] [SIN FACTURA] ${staffEmail.subject}`,
+      text: `${staffEmail.text}${failureNote}`,
+      html: failureNote
+        ? `${staffEmail.html}<p style="color:#b91c1c;font-weight:bold;">${failureNote.trim()}</p>`
+        : staffEmail.html,
       attachments: invoiceAttachment ? [invoiceAttachment] : undefined,
     });
 

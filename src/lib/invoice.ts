@@ -2,6 +2,7 @@ import "server-only";
 
 import PDFDocument from "pdfkit";
 import type { OrderRequestPayload } from "@/lib/order";
+import { getWineContent } from "@/data/wineContent";
 
 const VAT_RATE = 0.21; // Spain, standard rate
 
@@ -17,6 +18,15 @@ const ISSUER = {
   bankName: "Banco Sabadell",
   iban: "ES15 0081 0628 8100 0335 5039",
 };
+
+// PDFKit's standard fonts (Helvetica) can only encode WinAnsi/Latin-1
+// characters. Any other script (Cyrillic, Greek, CJK, emoji, …) — which can
+// show up here from a non-Spanish locale checkout — makes doc.text() throw
+// and silently drops the whole invoice. Replace anything outside that range
+// instead of risking a crash.
+function safe(text: string): string {
+  return text.replace(/[^\x20-\x7E -ÿ€]/g, "?");
+}
 
 function eur(amount: number): string {
   return amount.toLocaleString("es-ES", {
@@ -72,20 +82,21 @@ export async function generateInvoicePdf(
 
   doc.font("Helvetica-Bold").text("Cliente", colRightX, y);
   doc.font("Helvetica");
-  const clientName = customer.company?.trim()
-    ? customer.company.trim()
-    : `${customer.firstName} ${customer.lastName}`;
+  const clientName = safe(
+    customer.company?.trim()
+      ? customer.company.trim()
+      : `${customer.firstName} ${customer.lastName}`
+  );
   doc.text(clientName, colRightX, y + 14, { width: 220 });
   const addr1 = [customer.address, customer.houseNumber].filter(Boolean).join(" ");
   const addr2 = customer.apartment?.trim() || "";
   const addr3 = `${customer.city}, ${customer.state} ${customer.zip}`.trim();
-  const clientLines = [addr1, addr2, addr3, customer.country].filter(Boolean);
+  const clientLines = [addr1, addr2, addr3, customer.country, customer.email, customer.phone]
+    .filter(Boolean)
+    .map(safe);
   clientLines.forEach((line, i) =>
     doc.text(line, colRightX, y + 30 + i * 13, { width: 220 })
   );
-  doc.text(customer.email, colRightX, y + 30 + clientLines.length * 13, {
-    width: 220,
-  });
 
   // Items table
   const tableTop = 280;
@@ -105,7 +116,13 @@ export async function generateInvoicePdf(
   doc.font("Helvetica").fontSize(9);
   let rowY = tableTop + 22;
   for (const item of items) {
-    const title = `${item.name}${item.vintage ? ` (${item.vintage})` : ""}`;
+    // The invoice is a Spanish tax document and must always show the
+    // Spanish product name, regardless of which locale the customer
+    // checked out in (item.name can be Russian/French/etc.).
+    const esName = getWineContent(item.slug, "es")?.name ?? item.name;
+    const title = safe(
+      `${esName}${item.vintage ? ` (${item.vintage})` : ""}`
+    );
     const qty = item.bottlesTotal;
     const unitPrice = qty > 0 ? item.lineTotal / qty : item.lineTotal;
     doc.text(title, col.concept, rowY, { width: 270 });
