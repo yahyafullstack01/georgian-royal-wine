@@ -130,6 +130,11 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // pdfkit loads its standard font files relative to its own node_modules
+  // folder at runtime. Bundling it into the function breaks that lookup in
+  // production (invoice generation fails with "Cannot load the standard
+  // font Helvetica"), so keep it external instead.
+  serverExternalPackages: ["pdfkit"],
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [
