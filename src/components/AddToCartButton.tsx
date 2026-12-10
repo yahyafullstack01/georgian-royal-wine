@@ -15,6 +15,7 @@ import {
 import { useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { getWineContent } from "@/data/wineContent";
+import { applyHolidayDiscount } from "@/lib/promotions";
 
 interface AddToCartButtonProps {
   wine: Wine;
@@ -144,14 +145,16 @@ export default function AddToCartButton({
           <div className="flex flex-col gap-2 sm:flex-row">
             <QtyStepper
               label={t.product.packBottle}
-              hint={formatPrice(wine.price)}
+              hint={formatPrice(applyHolidayDiscount(wine.price))}
               value={bottles}
               onChange={setBottles}
               disabled={!wine.inStock}
             />
             <QtyStepper
               label={t.product.packBox}
-              hint={`${t.product.packBoxDesc} · ${formatPrice(boxUnitPrice(wine))}`}
+              hint={`${t.product.packBoxDesc} · ${formatPrice(
+                applyHolidayDiscount(boxUnitPrice(wine))
+              )}`}
               value={boxes}
               onChange={setBoxes}
               disabled={!wine.inStock}
@@ -166,7 +169,7 @@ export default function AddToCartButton({
                 .replace("{paid}", String(paid))
                 .replace("{free}", String(free))
                 .replace("{total}", String(shipped))
-                .replace("{price}", formatPrice(total))}
+                .replace("{price}", formatPrice(applyHolidayDiscount(total)))}
             </p>
           ) : (
             <p className="text-sm text-stone-500 dark:text-stone-400">

@@ -15,6 +15,7 @@ import {
   boxUnitPrice,
   lineTotal,
 } from "@/lib/packing";
+import { applyHolidayDiscount, holidayDiscountAmount } from "@/lib/promotions";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -144,10 +145,12 @@ export default function CheckoutForm() {
           bottlesTotal: bottlesShipped(item.bottles, item.boxes),
           unitBottlePrice: item.wine.price,
           unitBoxPrice: boxUnitPrice(item.wine),
-          lineTotal: lineTotal(item.wine, item.bottles, item.boxes),
+          lineTotal: applyHolidayDiscount(
+            lineTotal(item.wine, item.bottles, item.boxes)
+          ),
         };
       }),
-      subtotal: totalPrice,
+      subtotal: applyHolidayDiscount(totalPrice),
     };
 
     try {
@@ -560,10 +563,20 @@ export default function CheckoutForm() {
         </div>
 
         <div className="mt-4 space-y-2 border-t border-stone-200 pt-4 text-sm dark:border-stone-700">
+          <div className="flex justify-between">
+            <span className="text-stone-500 dark:text-stone-400">
+              {t.cart.subtotal}
+            </span>
+            <span>{formatPrice(totalPrice)}</span>
+          </div>
+          <div className="flex justify-between font-medium text-gold-600 dark:text-gold-400">
+            <span>{t.cart.holidayDiscountLabel}</span>
+            <span>-{formatPrice(holidayDiscountAmount(totalPrice))}</span>
+          </div>
           <div className="flex justify-between font-medium">
-            <span>{t.cart.subtotal}</span>
+            <span>{t.cart.total}</span>
             <span className="font-serif text-lg text-burgundy-900 dark:text-gold-400">
-              {formatPrice(totalPrice)}
+              {formatPrice(applyHolidayDiscount(totalPrice))}
             </span>
           </div>
           <div className="flex justify-between">

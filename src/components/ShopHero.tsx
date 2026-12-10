@@ -2,6 +2,8 @@
 
 import Image from "next/image";
 import GeorgianDivider from "@/components/GeorgianDivider";
+import { useLocale } from "@/context/LocaleContext";
+import { HOLIDAY_DISCOUNT_PERCENT } from "@/lib/promotions";
 
 const BOTTLES = [
   "/wines/rezos-wine-saperavi.png",
@@ -16,6 +18,8 @@ interface ShopHeroProps {
 }
 
 export default function ShopHero({ title, subtitle }: ShopHeroProps) {
+  const { t } = useLocale();
+
   return (
     <section className="relative isolate min-h-[22rem] overflow-hidden sm:min-h-[26rem]">
       {/* Building — cropped above the fence so it stays atmosphere */}
@@ -43,6 +47,19 @@ export default function ShopHero({ title, subtitle }: ShopHeroProps) {
       <div className="relative z-20 flex min-h-[22rem] flex-col sm:min-h-[26rem]">
         <div className="mx-auto w-full max-w-3xl flex-1 px-4 pt-12 text-center sm:px-6 sm:pt-14">
           <GeorgianDivider className="mb-5" />
+          <div className="mb-4 flex justify-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-gold-400/60 bg-burgundy-950/90 px-4 py-1.5 shadow-[0_4px_16px_rgba(0,0,0,0.35)] backdrop-blur-sm">
+              <span aria-hidden="true" className="text-gold-400">
+                ✦
+              </span>
+              <span className="text-xs font-bold tracking-wide text-cream-100 sm:text-sm">
+                -{HOLIDAY_DISCOUNT_PERCENT}%{" "}
+                <span className="text-gold-400">
+                  · {t.home.holidayDiscountBadge}
+                </span>
+              </span>
+            </span>
+          </div>
           <h1 className="font-serif text-4xl tracking-wide text-cream-100 sm:text-5xl lg:text-6xl">
             {title}
           </h1>

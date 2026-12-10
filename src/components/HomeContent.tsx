@@ -7,6 +7,7 @@ import { getFeaturedWines } from "@/data/wines";
 import { useLocale } from "@/context/LocaleContext";
 import GeorgianDivider from "@/components/GeorgianDivider";
 import HomeHeroMedia from "@/components/HomeHeroMedia";
+import HomeHolidayDiscountBanner from "@/components/HomeHolidayDiscountBanner";
 import HomePromoSections from "@/components/HomePromoSections";
 import HomeHeritageSection from "@/components/HomeHeritageSection";
 import HomeKakhetiSection from "@/components/HomeKakhetiSection";
@@ -79,6 +80,8 @@ export default function HomeContent() {
 
   return (
     <>
+      <HomeHolidayDiscountBanner />
+
       <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden">
         <HomeHeroMedia />
         <div className="absolute inset-0 bg-burgundy-950/60" />

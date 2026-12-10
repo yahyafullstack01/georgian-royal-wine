@@ -13,6 +13,7 @@ import {
   boxUnitPrice,
   lineTotal,
 } from "@/lib/packing";
+import { applyHolidayDiscount, holidayDiscountAmount } from "@/lib/promotions";
 
 function QtyControl({
   label,
@@ -225,10 +226,20 @@ export default function CartContent() {
         </div>
 
         <div className="mt-4 space-y-3 text-sm">
+          <div className="flex justify-between">
+            <span className="text-stone-500 dark:text-stone-400">
+              {t.cart.subtotal}
+            </span>
+            <span>{formatPrice(totalPrice)}</span>
+          </div>
+          <div className="flex justify-between font-medium text-gold-600 dark:text-gold-400">
+            <span>{t.cart.holidayDiscountLabel}</span>
+            <span>-{formatPrice(holidayDiscountAmount(totalPrice))}</span>
+          </div>
           <div className="flex justify-between font-medium">
-            <span>{t.cart.subtotal}</span>
+            <span>{t.cart.total}</span>
             <span className="font-serif text-xl text-burgundy-900 dark:text-gold-400">
-              {formatPrice(totalPrice)}
+              {formatPrice(applyHolidayDiscount(totalPrice))}
             </span>
           </div>
           <div className="flex justify-between">

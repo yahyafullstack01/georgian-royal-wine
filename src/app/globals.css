@@ -246,3 +246,48 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+@keyframes holiday-badge-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  80% {
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+}
+
+.holiday-badge-ring {
+  animation: holiday-badge-ring 2.4s ease-out infinite;
+}
+
+@keyframes holiday-sweep {
+  0% {
+    background-position: -60% 0;
+  }
+  100% {
+    background-position: 160% 0;
+  }
+}
+
+.holiday-sweep {
+  background: linear-gradient(
+    100deg,
+    transparent 40%,
+    rgba(255, 255, 255, 0.22) 50%,
+    transparent 60%
+  );
+  background-size: 250% 100%;
+  animation: holiday-sweep 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holiday-badge-ring,
+  .holiday-sweep {
+    animation: none !important;
+  }
+}
+

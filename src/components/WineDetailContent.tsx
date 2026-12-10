@@ -11,6 +11,7 @@ import { useLocale } from "@/context/LocaleContext";
 import { getWineContent } from "@/data/wineContent";
 import { localizedHref } from "@/lib/i18n/routes";
 import { trackEvent } from "@/lib/analytics";
+import { applyHolidayDiscount, HOLIDAY_DISCOUNT_PERCENT } from "@/lib/promotions";
 
 interface WineDetailContentProps {
   wine: Wine;
@@ -115,12 +116,20 @@ export default function WineDetailContent({
 
             <GeorgianDivider className="my-6 justify-start" />
 
-            <p className="font-serif text-3xl text-burgundy-900 dark:text-gold-400">
-              {formatPrice(wine.price)}
-              <span className="ml-2 text-base font-sans font-normal text-stone-500 dark:text-stone-400">
-                / {t.product.packBottleShort}
+            <div className="flex flex-wrap items-baseline gap-3">
+              <span className="rounded bg-gold-500 px-2 py-1 text-xs font-bold tracking-wide text-burgundy-950 uppercase">
+                -{HOLIDAY_DISCOUNT_PERCENT}%
               </span>
-            </p>
+              <span className="font-serif text-lg text-stone-400 line-through dark:text-stone-500">
+                {formatPrice(wine.price)}
+              </span>
+              <p className="font-serif text-3xl text-burgundy-900 dark:text-gold-400">
+                {formatPrice(applyHolidayDiscount(wine.price))}
+                <span className="ml-2 text-base font-sans font-normal text-stone-500 dark:text-stone-400">
+                  / {t.product.packBottleShort}
+                </span>
+              </p>
+            </div>
 
             <dl className="mt-8 divide-y divide-burgundy-900/10 border-y border-burgundy-900/10 dark:divide-gold-500/10 dark:border-gold-500/10">
               {specs.map((spec) => (
@@ -181,7 +190,7 @@ export default function WineDetailContent({
                         </p>
                       )}
                       <p className="mt-1 font-medium text-burgundy-900 dark:text-gold-400">
-                        {formatPrice(w.price)}
+                        {formatPrice(applyHolidayDiscount(w.price))}
                       </p>
                     </div>
                   </Link>
