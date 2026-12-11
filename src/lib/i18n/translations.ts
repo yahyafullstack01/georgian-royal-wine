@@ -134,11 +134,6 @@ const translations = {
       holidayDiscountHeadline: "7% OFF everything",
       holidayDiscountDesc: "Applied automatically at checkout — on all wines, no code needed.",
       holidayDiscountCta: "Shop the Collection",
-      nyHeroEyebrow: "New Year & Christmas",
-      nyHeroTitle: "Ring in 2027 with Georgian Royal Wine!",
-      nyHeroDesc:
-        "Celebrate the season with us — every order gets an automatic 7% discount, no code needed.",
-      nyHeroCta: "Shop the Collection",
       holidayDiscountOff: "Off",
     },
     about: {
@@ -536,11 +531,6 @@ const translations = {
       holidayDiscountHeadline: "7% de descuento en todo",
       holidayDiscountDesc: "Se aplica automáticamente al pagar — en todos los vinos, sin código.",
       holidayDiscountCta: "Ver la Colección",
-      nyHeroEyebrow: "Navidad y Año Nuevo",
-      nyHeroTitle: "¡Recibe el 2027 con Georgian Royal Wine!",
-      nyHeroDesc:
-        "Celebra la temporada con nosotros — cada pedido tiene un 7% de descuento automático, sin código.",
-      nyHeroCta: "Ver la Colección",
       holidayDiscountOff: "Descuento",
     },
     about: {
@@ -936,11 +926,6 @@ const translations = {
       holidayDiscountHeadline: "Скидка 7% на всё",
       holidayDiscountDesc: "Применяется автоматически при оплате — на все вина, без промокода.",
       holidayDiscountCta: "Смотреть коллекцию",
-      nyHeroEyebrow: "Новый год и Рождество",
-      nyHeroTitle: "Встречайте 2027 год с Georgian Royal Wine!",
-      nyHeroDesc:
-        "Отпразднуйте сезон вместе с нами — на каждый заказ автоматически действует скидка 7%, без промокода.",
-      nyHeroCta: "Смотреть коллекцию",
       holidayDiscountOff: "Скидка",
     },
     about: {
@@ -1336,11 +1321,6 @@ const translations = {
       holidayDiscountHeadline: "7% de réduction sur tout",
       holidayDiscountDesc: "Appliquée automatiquement au paiement — sur tous les vins, sans code.",
       holidayDiscountCta: "Voir la Collection",
-      nyHeroEyebrow: "Noël et Nouvel An",
-      nyHeroTitle: "Accueillez 2027 avec Georgian Royal Wine !",
-      nyHeroDesc:
-        "Célébrez la saison avec nous — chaque commande bénéficie automatiquement de -7%, sans code.",
-      nyHeroCta: "Voir la Collection",
       holidayDiscountOff: "Remise",
     },
     about: {
@@ -1736,11 +1716,6 @@ const translations = {
       holidayDiscountHeadline: "Знижка 7% на все",
       holidayDiscountDesc: "Застосовується автоматично під час оплати — на всі вина, без промокоду.",
       holidayDiscountCta: "Переглянути колекцію",
-      nyHeroEyebrow: "Новий рік і Різдво",
-      nyHeroTitle: "Зустрічайте 2027 рік із Georgian Royal Wine!",
-      nyHeroDesc:
-        "Святкуйте сезон разом з нами — на кожне замовлення автоматично діє знижка 7%, без промокоду.",
-      nyHeroCta: "Переглянути колекцію",
       holidayDiscountOff: "Знижка",
     },
     about: {
@@ -2141,11 +2116,6 @@ const translations = {
       holidayDiscountHeadline: "7% отстъпка на всичко",
       holidayDiscountDesc: "Прилага се автоматично при плащане — за всички вина, без код.",
       holidayDiscountCta: "Разгледай колекцията",
-      nyHeroEyebrow: "Коледа и Нова година",
-      nyHeroTitle: "Посрещнете 2027 г. с Georgian Royal Wine!",
-      nyHeroDesc:
-        "Отпразнувайте сезона с нас — всяка поръчка получава автоматична отстъпка от 7%, без код.",
-      nyHeroCta: "Разгледай колекцията",
       holidayDiscountOff: "Отстъпка",
     },
     about: {
