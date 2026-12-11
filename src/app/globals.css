@@ -47,6 +47,8 @@
   --color-cream-200: #ebe3d5;
   --color-cream-300: #ddd0ba;
 
+  --color-gold-200: #f0dfa8;
+  --color-gold-300: #e3c877;
   --color-gold-400: #c9a84c;
   --color-gold-500: #b8943f;
   --color-gold-600: #9a7a32;
@@ -287,6 +289,61 @@ h1, h2, h3, h4, h5, h6 {
 @media (prefers-reduced-motion: reduce) {
   .holiday-badge-ring,
   .holiday-sweep {
+    animation: none !important;
+  }
+}
+
+@keyframes ornament-swing {
+  0%,
+  100% {
+    transform: rotate(-7deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+
+.ornament-swing {
+  transform-origin: top center;
+  animation: ornament-swing 2.6s ease-in-out infinite;
+}
+
+@keyframes ornament-sparkle {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.ornament-sparkle {
+  animation: ornament-sparkle 1.6s ease-in-out infinite;
+}
+
+@keyframes ny-chip-glow {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4), 0 0 0 rgba(201, 168, 76, 0.5);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45), 0 0 26px rgba(201, 168, 76, 0.8);
+  }
+}
+
+.ny-chip-glow {
+  animation: ny-chip-glow 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ornament-swing,
+  .ornament-sparkle,
+  .ny-chip-glow {
     animation: none !important;
   }
 }

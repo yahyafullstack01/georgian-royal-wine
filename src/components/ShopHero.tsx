@@ -47,16 +47,26 @@ export default function ShopHero({ title, subtitle }: ShopHeroProps) {
       <div className="relative z-20 flex min-h-[22rem] flex-col sm:min-h-[26rem]">
         <div className="mx-auto w-full max-w-3xl flex-1 px-4 pt-12 text-center sm:px-6 sm:pt-14">
           <GeorgianDivider className="mb-5" />
-          <div className="mb-4 flex justify-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-gold-400/60 bg-burgundy-950/90 px-4 py-1.5 shadow-[0_4px_16px_rgba(0,0,0,0.35)] backdrop-blur-sm">
-              <span aria-hidden="true" className="text-gold-400">
+          <div className="mb-6 flex justify-center">
+            <span className="ny-chip-glow mx-auto flex max-w-[94vw] flex-wrap items-center justify-center gap-2.5 rounded-full border-2 border-gold-300 bg-gradient-to-r from-red-700 via-red-600 to-red-700 px-6 py-3 sm:gap-3.5 sm:px-9 sm:py-4">
+              <span
+                aria-hidden="true"
+                className="ornament-sparkle text-gold-300"
+              >
                 ✦
               </span>
-              <span className="text-xs font-bold tracking-wide text-cream-100 sm:text-sm">
-                -{HOLIDAY_DISCOUNT_PERCENT}%{" "}
-                <span className="text-gold-400">
-                  · {t.home.holidayDiscountBadge}
-                </span>
+              <span className="font-serif text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
+                -{HOLIDAY_DISCOUNT_PERCENT}%
+              </span>
+              <span className="text-base font-bold tracking-wide text-gold-200 uppercase sm:text-xl lg:text-2xl">
+                {t.home.nyDiscountWord}
+              </span>
+              <span
+                aria-hidden="true"
+                className="ornament-sparkle text-gold-300"
+                style={{ animationDelay: "0.8s" }}
+              >
+                ✦
               </span>
             </span>
           </div>
