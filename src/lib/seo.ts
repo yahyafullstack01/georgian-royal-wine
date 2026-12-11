@@ -16,9 +16,11 @@ export const siteConfig = {
     longitude: -0.6822,
   },
   instagram: "https://www.instagram.com/wine.grw.es",
-  defaultTitle: "Vinos a domicilio en España | Georgian Royal Wine",
+  // Seasonal: remove the "-7% Navidad" wording from title/description once
+  // the Christmas/New Year campaign ends (src/lib/promotions.ts).
+  defaultTitle: "Vino a domicilio España -7% Navidad | Georgian Royal Wine",
   defaultDescription:
-    "Compra vino a domicilio en España — vinos premium georgianos en Torrevieja. Saperavi, Kindzmarauli y más. Entrega gratis desde 1 caja.",
+    "Compra vino a domicilio en España — vinos premium georgianos en Torrevieja. Oferta de Navidad y Año Nuevo: -7% automático en todo el pedido. Saperavi, Kindzmarauli y más.",
   keywords: [
     // How clients actually search (general wine Spain)
     "comprar vino online España",

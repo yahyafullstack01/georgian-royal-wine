@@ -8,6 +8,7 @@ import { useLocale } from "@/context/LocaleContext";
 import GeorgianDivider from "@/components/GeorgianDivider";
 import HomeHeroMedia from "@/components/HomeHeroMedia";
 import HomeHolidayDiscountBanner from "@/components/HomeHolidayDiscountBanner";
+import HomeNewYearHero from "@/components/HomeNewYearHero";
 import HomePromoSections from "@/components/HomePromoSections";
 import HomeHeritageSection from "@/components/HomeHeritageSection";
 import HomeKakhetiSection from "@/components/HomeKakhetiSection";
@@ -121,6 +122,8 @@ export default function HomeContent() {
           </div>
         </div>
       </section>
+
+      <HomeNewYearHero />
 
       <HomeHeritageSection />
 

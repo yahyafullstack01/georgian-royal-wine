@@ -3387,6 +3387,227 @@ export const guides: GuidePage[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "christmas-new-year-wine-offer",
+    "locales": {
+      "es": {
+        "title": "Oferta de Navidad y Año Nuevo: -7% en vino georgiano",
+        "description": "Descuento automático del 7% en todo el pedido de vino georgiano durante la Navidad y el Año Nuevo. Sin código, se aplica solo en el carrito.",
+        "lead": "Durante la Navidad y el Año Nuevo, Georgian Royal Wine aplica un 7% de descuento automático en todo el pedido — ideal para regalar vino georgiano o preparar las cenas de fiesta.",
+        "eyebrow": "Oferta de temporada",
+        "sections": [
+          {
+            "heading": "Cómo funciona el descuento",
+            "paragraphs": [
+              "El 7% se descuenta automáticamente al añadir vino al carrito y de nuevo en el checkout. No necesita ningún código ni cupón."
+            ]
+          },
+          {
+            "heading": "Qué regalar estas fiestas",
+            "paragraphs": [
+              "Para un regalo con carácter: Saperavi o Mukuzani (tinto seco). Para quien prefiere algo más suave: Kindzmarauli o Khvanchkara (semidulce). Para sorprender: un vino ámbar elaborado en qvevri."
+            ]
+          },
+          {
+            "heading": "Entrega antes de las fiestas",
+            "paragraphs": [
+              "En Torrevieja y el resto de España, el pedido se confirma por email tras el pago. Para fechas ajustadas, contáctenos por WhatsApp o email para confirmar el plazo. Tel. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Necesito un código de descuento?",
+            "answer": "No. El 7% se aplica automáticamente en el carrito y en el checkout durante la campaña de Navidad y Año Nuevo."
+          },
+          {
+            "question": "¿El descuento se aplica a todo el catálogo?",
+            "answer": "Sí, se aplica sobre el importe total del pedido."
+          }
+        ]
+      },
+      "en": {
+        "title": "Christmas & New Year offer: -7% on Georgian wine",
+        "description": "Automatic 7% discount on every Georgian wine order during Christmas and New Year. No code needed — applied directly in the cart.",
+        "lead": "For Christmas and New Year, Georgian Royal Wine applies an automatic 7% discount on the whole order — perfect for a wine gift or stocking up for the holiday table.",
+        "eyebrow": "Seasonal offer",
+        "sections": [
+          {
+            "heading": "How the discount works",
+            "paragraphs": [
+              "The 7% is deducted automatically when you add wine to the cart, and again at checkout. No code or coupon required."
+            ]
+          },
+          {
+            "heading": "What to give this holiday season",
+            "paragraphs": [
+              "For a bold gift: Saperavi or Mukuzani (dry red). For something smoother: Kindzmarauli or Khvanchkara (semi-sweet). To surprise someone: an amber qvevri wine."
+            ]
+          },
+          {
+            "heading": "Delivery before the holidays",
+            "paragraphs": [
+              "In Spain, the order is confirmed by email after payment. For tight deadlines, contact us by WhatsApp or email to confirm timing. Phone +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Do I need a discount code?",
+            "answer": "No. The 7% is applied automatically in the cart and at checkout during the Christmas and New Year campaign."
+          },
+          {
+            "question": "Does the discount apply to the whole catalog?",
+            "answer": "Yes, it applies to the full order total."
+          }
+        ]
+      },
+      "ru": {
+        "title": "Новогодняя акция: -7% на грузинское вино",
+        "description": "Автоматическая скидка 7% на весь заказ грузинского вина на Рождество и Новый год. Без промокода — применяется прямо в корзине.",
+        "lead": "На Рождество и Новый год Georgian Royal Wine автоматически применяет скидку 7% на весь заказ — отличный повод подарить грузинское вино или собрать праздничный стол.",
+        "eyebrow": "Сезонное предложение",
+        "sections": [
+          {
+            "heading": "Как работает скидка",
+            "paragraphs": [
+              "7% списывается автоматически при добавлении вина в корзину и ещё раз при оформлении заказа. Промокод не нужен."
+            ]
+          },
+          {
+            "heading": "Что подарить на праздники",
+            "paragraphs": [
+              "Для яркого подарка: Саперави или Мукузани (сухое красное). Для более мягкого вкуса: Киндзмараули или Хванчкара (полусладкое). Чтобы удивить: янтарное вино из квеври."
+            ]
+          },
+          {
+            "heading": "Доставка до праздников",
+            "paragraphs": [
+              "В Испании заказ подтверждается по email после оплаты. При сжатых сроках уточните доставку по WhatsApp или email. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Нужен ли промокод?",
+            "answer": "Нет. 7% применяется автоматически в корзине и при оформлении заказа во время новогодней кампании."
+          },
+          {
+            "question": "Скидка действует на весь каталог?",
+            "answer": "Да, она применяется ко всей сумме заказа."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Offre de Noël et du Nouvel An : -7% sur le vin géorgien",
+        "description": "Remise automatique de 7% sur toute commande de vin géorgien pendant Noël et le Nouvel An. Sans code — appliquée directement dans le panier.",
+        "lead": "Pour Noël et le Nouvel An, Georgian Royal Wine applique automatiquement une remise de 7% sur toute la commande — idéal pour un cadeau ou pour préparer la table des fêtes.",
+        "eyebrow": "Offre de saison",
+        "sections": [
+          {
+            "heading": "Comment fonctionne la remise",
+            "paragraphs": [
+              "Les 7% sont déduits automatiquement dès l'ajout au panier, puis à nouveau au checkout. Aucun code n'est nécessaire."
+            ]
+          },
+          {
+            "heading": "Quoi offrir pour les fêtes",
+            "paragraphs": [
+              "Pour un cadeau marquant : Saperavi ou Mukuzani (rouge sec). Pour plus de douceur : Kindzmarauli ou Khvanchkara (demi-doux). Pour surprendre : un vin ambré élevé en qvevri."
+            ]
+          },
+          {
+            "heading": "Livraison avant les fêtes",
+            "paragraphs": [
+              "En Espagne, la commande est confirmée par e-mail après paiement. Pour un délai serré, contactez-nous par WhatsApp ou e-mail. Tél. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Ai-je besoin d'un code de réduction ?",
+            "answer": "Non. Les 7% sont appliqués automatiquement dans le panier et au checkout pendant la campagne de Noël et du Nouvel An."
+          },
+          {
+            "question": "La remise s'applique-t-elle à tout le catalogue ?",
+            "answer": "Oui, elle s'applique au montant total de la commande."
+          }
+        ]
+      },
+      "uk": {
+        "title": "Новорічна акція: -7% на грузинське вино",
+        "description": "Автоматична знижка 7% на весь замовлений грузинський вино на Різдво та Новий рік. Без промокоду — застосовується прямо в кошику.",
+        "lead": "На Різдво та Новий рік Georgian Royal Wine автоматично застосовує знижку 7% на все замовлення — чудовий привід подарувати грузинське вино або зібрати святковий стіл.",
+        "eyebrow": "Сезонна пропозиція",
+        "sections": [
+          {
+            "heading": "Як працює знижка",
+            "paragraphs": [
+              "7% списується автоматично під час додавання вина в кошик і ще раз під час оформлення замовлення. Промокод не потрібен."
+            ]
+          },
+          {
+            "heading": "Що подарувати на свята",
+            "paragraphs": [
+              "Для яскравого подарунка: Сапераві або Мукузані (сухе червоне). Для м'якшого смаку: Кіндзмараулі або Хванчкара (напівсолодке). Щоб здивувати: бурштинове вино з квеврі."
+            ]
+          },
+          {
+            "heading": "Доставка до свят",
+            "paragraphs": [
+              "В Іспанії замовлення підтверджується електронною поштою після оплати. За стислих термінів уточніть доставку через WhatsApp або email. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Чи потрібен промокод?",
+            "answer": "Ні. 7% застосовується автоматично в кошику та під час оформлення замовлення під час новорічної кампанії."
+          },
+          {
+            "question": "Знижка діє на весь каталог?",
+            "answer": "Так, вона застосовується до всієї суми замовлення."
+          }
+        ]
+      },
+      "bg": {
+        "title": "Коледна и новогодишна оферта: -7% на грузинско вино",
+        "description": "Автоматична отстъпка от 7% за цялата поръчка грузинско вино по Коледа и Нова година. Без код — прилага се директно в количката.",
+        "lead": "По Коледа и Нова година Georgian Royal Wine прилага автоматична отстъпка от 7% за цялата поръчка — идеално за подарък с вино или за подготовка на празничната маса.",
+        "eyebrow": "Сезонна оферта",
+        "sections": [
+          {
+            "heading": "Как работи отстъпката",
+            "paragraphs": [
+              "7% се приспада автоматично при добавяне на вино в количката и отново при плащане. Не е необходим код."
+            ]
+          },
+          {
+            "heading": "Какво да подарите тези празници",
+            "paragraphs": [
+              "За по-силен подарък: Саперави или Мукузани (сухо червено). За по-мек вкус: Киндзмараули или Хванчкара (полусладко). За изненада: кехлибарено вино от квеври."
+            ]
+          },
+          {
+            "heading": "Доставка преди празниците",
+            "paragraphs": [
+              "В Испания поръчката се потвърждава по имейл след плащане. При кратки срокове се свържете с нас по WhatsApp или имейл. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Трябва ли ми промокод?",
+            "answer": "Не. 7% се прилага автоматично в количката и при плащане по време на коледно-новогодишната кампания."
+          },
+          {
+            "question": "Отстъпката важи ли за целия каталог?",
+            "answer": "Да, прилага се върху общата сума на поръчката."
+          }
+        ]
+      }
+    }
   }
 ];
 

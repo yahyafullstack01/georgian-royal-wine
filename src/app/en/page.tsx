@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import HomeContent from "@/components/HomeContent";
 import { siteConfig } from "@/lib/seo";
 
+// Seasonal: remove the "-7%" wording once the Christmas/New Year campaign
+// ends (src/lib/promotions.ts).
 const title =
-  "Buy Georgian Wine Online | Delivery to Spain & Europe — Georgian Royal Wine";
+  "Buy Georgian Wine Online -7% Christmas & New Year | Georgian Royal Wine";
 const description =
-  "Buy premium Georgian wine online with delivery across Spain and the rest of Europe from our warehouse in Torrevieja (Costa Blanca). Saperavi, Kindzmarauli, Mukuzani, Khvanchkara, qvevri wine and Rezo's Wine. Free delivery in Spain from 1 box.";
+  "Buy premium Georgian wine online with delivery across Spain and the rest of Europe from Torrevieja (Costa Blanca). Christmas & New Year offer: automatic -7% on every order. Saperavi, Kindzmarauli, Mukuzani, Khvanchkara, qvevri wine and Rezo's Wine.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

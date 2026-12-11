@@ -291,3 +291,56 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+@keyframes ny-hero-arm-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-8deg);
+  }
+}
+
+.ny-hero-arm-wiggle {
+  animation: ny-hero-arm-wiggle 2.4s ease-in-out infinite;
+}
+
+@keyframes ny-hero-figure-rise {
+  from {
+    transform: translateY(40px) scale(0.92);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.ny-hero-figure-rise {
+  animation: ny-hero-figure-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes ny-hero-text-rise {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.ny-hero-text-rise {
+  animation: ny-hero-text-rise 0.8s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ny-hero-arm-wiggle,
+  .ny-hero-figure-rise,
+  .ny-hero-text-rise {
+    animation: none !important;
+  }
+}
+
+

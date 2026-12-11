@@ -4,6 +4,7 @@ import Image from "next/image";
 import GeorgianDivider from "@/components/GeorgianDivider";
 import { useLocale } from "@/context/LocaleContext";
 import { HOLIDAY_DISCOUNT_PERCENT } from "@/lib/promotions";
+import DedMorozHeroFigure from "@/components/DedMorozHeroFigure";
 
 const BOTTLES = [
   "/wines/rezos-wine-saperavi.png",
@@ -97,6 +98,12 @@ export default function ShopHero({ title, subtitle }: ShopHeroProps) {
               />
             </div>
           ))}
+          <div
+            className="shop-float relative h-44 w-auto sm:h-64"
+            style={{ animationDelay: "1.6s" }}
+          >
+            <DedMorozHeroFigure className="h-full w-auto drop-shadow-[0_16px_28px_rgba(0,0,0,0.55)]" />
+          </div>
         </div>
       </div>
 

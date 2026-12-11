@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useLocale } from "@/context/LocaleContext";
 import { localizedHref } from "@/lib/i18n/routes";
 import { HOLIDAY_DISCOUNT_PERCENT } from "@/lib/promotions";
+import DedMorozHeroFigure from "./DedMorozHeroFigure";
 
 interface HomeHolidayDiscountBannerProps {
   showCta?: boolean;
@@ -65,6 +66,10 @@ export default function HomeHolidayDiscountBanner({
               {t.home.holidayDiscountDesc}
             </p>
           </div>
+        </div>
+
+        <div className="hidden shrink-0 md:block" aria-hidden="true">
+          <DedMorozHeroFigure className="h-28 w-auto drop-shadow-[0_10px_18px_rgba(0,0,0,0.4)] lg:h-36" />
         </div>
 
         {showCta && (
