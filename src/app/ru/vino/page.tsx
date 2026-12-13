@@ -25,6 +25,11 @@ export const metadata: Metadata = {
     url: "/ru/vino",
     locale: "ru_RU",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: `${title} | Georgian Royal Wine`,
+    description,
+  },
 };
 
 export default function RuCityIndexPage() {

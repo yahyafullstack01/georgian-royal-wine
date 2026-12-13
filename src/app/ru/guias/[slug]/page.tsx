@@ -34,6 +34,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `/ru/guias/${slug}`,
       locale: "ru_RU",
     },
+    twitter: {
+      card: "summary_large_image",
+      title: content.title,
+      description: content.description,
+    },
   };
 }
 

@@ -27,6 +27,11 @@ export const metadata: Metadata = {
     url: "/en",
     locale: "en_GB",
   },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 };
 
 export default function EnHome() {

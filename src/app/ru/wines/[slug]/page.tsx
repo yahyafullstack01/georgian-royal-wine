@@ -57,6 +57,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ? [{ url: wine.image, alt: displayName }]
         : undefined,
     },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: wine.image ? [wine.image] : undefined,
+    },
   };
 }
 

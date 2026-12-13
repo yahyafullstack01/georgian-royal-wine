@@ -24,6 +24,11 @@ export const metadata: Metadata = {
     url: "/en/guias",
     locale: "en_GB",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: `${title} | Georgian Royal Wine`,
+    description,
+  },
 };
 
 export default function EnGuidesPage() {
