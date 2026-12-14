@@ -173,7 +173,7 @@ export const wines: Wine[] = [
     volume: "0.75L",
     image: "/wines/grw-saperavi.png",
     featured: true,
-    inStock: true,
+    inStock: false,
   },
   {
     id: "14",
@@ -200,7 +200,7 @@ export const wines: Wine[] = [
     image: "/wines/grw-pirosmani.png",
     featured: true,
     bestseller: true,
-    inStock: true,
+    inStock: false,
   },
   {
     id: "16",
@@ -214,7 +214,7 @@ export const wines: Wine[] = [
     image: "/wines/grw-saperavi-qvevri.jpg",
     featured: true,
     bestseller: true,
-    inStock: true,
+    inStock: false,
   },
   {
     id: "17",
