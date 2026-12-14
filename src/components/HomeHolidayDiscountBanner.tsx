@@ -82,18 +82,6 @@ export default function HomeHolidayDiscountBanner({
             className="object-contain object-right-bottom drop-shadow-[0_18px_36px_rgba(0,0,0,0.5)]"
           />
 
-          {/* Animated lid over the gift box in his hands */}
-          <div className="holiday-box-lid absolute bottom-[18%] left-[36%] z-20 h-[28px] w-[78px] sm:bottom-[17%] sm:left-[38%] sm:h-[32px] sm:w-[90px]">
-            <div className="relative h-full w-full rounded-sm bg-gradient-to-b from-[#e8c96a] via-[#c9a24d] to-[#8a6420] shadow-[0_4px_12px_rgba(0,0,0,0.4)]">
-              <div className="absolute inset-x-[36%] top-0 bottom-0 bg-gradient-to-b from-[#ffe9a8] via-[#d4af37] to-[#a67c2a]" />
-              <div className="absolute -top-3 left-1/2 flex -translate-x-1/2 items-end gap-0.5">
-                <span className="h-3.5 w-5 -rotate-[-26deg] rounded-full bg-gradient-to-br from-[#ffe9a8] to-[#b8860b]" />
-                <span className="mb-0.5 h-2.5 w-2.5 rounded-full bg-gradient-to-br from-[#fff3c4] to-[#d4af37]" />
-                <span className="h-3.5 w-5 rotate-[-26deg] rounded-full bg-gradient-to-br from-[#ffe9a8] to-[#b8860b]" />
-              </div>
-            </div>
-          </div>
-
           <span className="holiday-spark holiday-spark-a absolute top-[28%] left-[40%] z-20" />
           <span className="holiday-spark holiday-spark-b absolute top-[24%] left-[55%] z-20" />
           <span className="holiday-spark holiday-spark-c absolute top-[34%] left-[32%] z-20" />
