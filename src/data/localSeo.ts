@@ -3608,6 +3608,227 @@ export const guides: GuidePage[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "vino-para-regalar-reyes-magos",
+    "locales": {
+      "es": {
+        "title": "Vino georgiano para regalar en Reyes Magos",
+        "description": "Ideas de vino georgiano para el regalo de Reyes: tinto seco, semidulce o vino ámbar en qvevri. Envío desde Torrevieja a toda España.",
+        "lead": "El 6 de enero también se regala vino. Un Saperavi, un Kindzmarauli o un vino elaborado en qvevri son regalos de Reyes diferentes, con una historia de 8.000 años detrás.",
+        "eyebrow": "Guía de regalo",
+        "sections": [
+          {
+            "heading": "Qué vino elegir para Reyes",
+            "paragraphs": [
+              "Para alguien que ya conoce el vino: Saperavi o Mukuzani (tinto seco, carácter intenso). Para un regalo más accesible: Kindzmarauli o Khvanchkara (semidulce). Para sorprender de verdad: un vino ámbar elaborado en qvevri, una tradición georgiana reconocida por la UNESCO."
+            ]
+          },
+          {
+            "heading": "Oferta de temporada todavía activa",
+            "paragraphs": [
+              "Durante la campaña de Navidad y Año Nuevo, el 7% de descuento se aplica automáticamente en el carrito, sin código — también sirve para el regalo de Reyes si llega antes de que termine la campaña."
+            ]
+          },
+          {
+            "heading": "Plazos de entrega para el 6 de enero",
+            "paragraphs": [
+              "Para asegurar la entrega antes de Reyes, contáctenos con antelación por WhatsApp o email. Tel. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Se puede comprar vino para el regalo de Reyes?",
+            "answer": "Sí, es un regalo habitual en España. Elija por estilo (seco, semidulce o qvevri) y confirme el plazo de entrega con antelación."
+          },
+          {
+            "question": "¿El descuento de Navidad sigue activo en enero?",
+            "answer": "Depende de la duración de la campaña vigente; consúltelo en el carrito o contáctenos para confirmarlo."
+          }
+        ]
+      },
+      "en": {
+        "title": "Georgian wine for Three Kings' Day (Reyes Magos) gifts",
+        "description": "Georgian wine gift ideas for Spain's Three Kings' Day on January 6: dry red, semi-sweet or amber qvevri wine, delivered from Torrevieja.",
+        "lead": "In Spain, January 6th (Reyes Magos) is as big a gift-giving day as Christmas. A Saperavi, a Kindzmarauli, or a qvevri-aged amber wine makes a gift with an 8,000-year story behind it.",
+        "eyebrow": "Gift guide",
+        "sections": [
+          {
+            "heading": "What to choose for Reyes",
+            "paragraphs": [
+              "For a wine lover: Saperavi or Mukuzani (dry red, bold character). For an easier crowd-pleaser: Kindzmarauli or Khvanchkara (semi-sweet). To truly surprise someone: an amber qvevri wine, a Georgian tradition recognized by UNESCO."
+            ]
+          },
+          {
+            "heading": "The holiday offer still applies",
+            "paragraphs": [
+              "During the Christmas and New Year campaign, the automatic 7% discount applies in the cart with no code — it also covers a Reyes Magos gift if it arrives before the campaign ends."
+            ]
+          },
+          {
+            "heading": "Delivery timing for January 6",
+            "paragraphs": [
+              "To make sure it arrives before Reyes, contact us ahead of time by WhatsApp or email. Phone +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Is wine a common Reyes Magos gift?",
+            "answer": "Yes, it's a common gift in Spain. Choose by style (dry, semi-sweet or qvevri) and confirm delivery timing in advance."
+          },
+          {
+            "question": "Does the Christmas discount still apply in January?",
+            "answer": "It depends on how long the current campaign runs — check the cart or contact us to confirm."
+          }
+        ]
+      },
+      "ru": {
+        "title": "Грузинское вино в подарок на Reyes Magos (День волхвов)",
+        "description": "Идеи подарков из грузинского вина на испанский праздник Reyes Magos 6 января: сухое красное, полусладкое или янтарное вино из квеври.",
+        "lead": "В Испании 6 января (Reyes Magos) — праздник подарков не менее важный, чем Рождество. Саперави, Киндзмараули или янтарное вино из квеври — подарок с историей в 8000 лет.",
+        "eyebrow": "Гид по подаркам",
+        "sections": [
+          {
+            "heading": "Что выбрать на Reyes",
+            "paragraphs": [
+              "Для ценителя вина: Саперави или Мукузани (сухое красное). Для более universal подарка: Киндзмараули или Хванчкара (полусладкое). Чтобы удивить: янтарное вино из квеври — грузинская традиция, признанная ЮНЕСКО."
+            ]
+          },
+          {
+            "heading": "Новогодняя скидка всё ещё действует",
+            "paragraphs": [
+              "Во время рождественско-новогодней кампании скидка 7% применяется автоматически в корзине без промокода — подходит и для подарка на Reyes Magos, если заказ придёт до окончания акции."
+            ]
+          },
+          {
+            "heading": "Сроки доставки к 6 января",
+            "paragraphs": [
+              "Чтобы успеть к празднику, свяжитесь с нами заранее по WhatsApp или email. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Дарят ли вино на Reyes Magos?",
+            "answer": "Да, это обычный подарок в Испании. Выберите стиль (сухое, полусладкое или квеври) и заранее уточните сроки доставки."
+          },
+          {
+            "question": "Действует ли новогодняя скидка в январе?",
+            "answer": "Зависит от длительности текущей акции — уточните в корзине или свяжитесь с нами."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Vin géorgien pour le cadeau des Rois Mages (Reyes Magos)",
+        "description": "Idées de vin géorgien pour le 6 janvier en Espagne : rouge sec, demi-doux ou vin ambré en qvevri, livré depuis Torrevieja.",
+        "lead": "En Espagne, le 6 janvier (Reyes Magos) est un jour de cadeaux aussi important que Noël. Un Saperavi, un Kindzmarauli ou un vin ambré élevé en qvevri sont des cadeaux avec 8 000 ans d'histoire.",
+        "eyebrow": "Guide cadeau",
+        "sections": [
+          {
+            "heading": "Que choisir pour les Rois Mages",
+            "paragraphs": [
+              "Pour un amateur de vin : Saperavi ou Mukuzani (rouge sec). Pour plaire à tous : Kindzmarauli ou Khvanchkara (demi-doux). Pour vraiment surprendre : un vin ambré en qvevri, tradition géorgienne reconnue par l'UNESCO."
+            ]
+          },
+          {
+            "heading": "L'offre de fêtes s'applique encore",
+            "paragraphs": [
+              "Pendant la campagne de Noël et du Nouvel An, la remise automatique de 7% s'applique dans le panier sans code — valable aussi pour un cadeau des Rois Mages si la commande arrive avant la fin de la campagne."
+            ]
+          },
+          {
+            "heading": "Délais pour le 6 janvier",
+            "paragraphs": [
+              "Pour une livraison garantie avant les Rois Mages, contactez-nous à l'avance par WhatsApp ou e-mail. Tél. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Offre-t-on du vin pour les Rois Mages ?",
+            "answer": "Oui, c'est un cadeau courant en Espagne. Choisissez le style (sec, demi-doux ou qvevri) et confirmez le délai de livraison à l'avance."
+          },
+          {
+            "question": "La remise de Noël s'applique-t-elle encore en janvier ?",
+            "answer": "Cela dépend de la durée de la campagne en cours — vérifiez dans le panier ou contactez-nous."
+          }
+        ]
+      },
+      "uk": {
+        "title": "Грузинське вино в подарунок на Reyes Magos (День волхвів)",
+        "description": "Ідеї подарунків з грузинського вина на іспанське свято Reyes Magos 6 січня: сухе червоне, напівсолодке або бурштинове вино з квеврі.",
+        "lead": "В Іспанії 6 січня (Reyes Magos) — свято подарунків не менш важливе, ніж Різдво. Сапераві, Кіндзмараулі або бурштинове вино з квеврі — подарунок з історією у 8000 років.",
+        "eyebrow": "Гід подарунків",
+        "sections": [
+          {
+            "heading": "Що обрати на Reyes",
+            "paragraphs": [
+              "Для поціновувача вина: Сапераві або Мукузані (сухе червоне). Для універсального подарунка: Кіндзмараулі або Хванчкара (напівсолодке). Щоб здивувати: бурштинове вино з квеврі — грузинська традиція, визнана ЮНЕСКО."
+            ]
+          },
+          {
+            "heading": "Новорічна знижка ще діє",
+            "paragraphs": [
+              "Під час різдвяно-новорічної кампанії знижка 7% застосовується автоматично в кошику без промокоду — підходить і для подарунка на Reyes Magos, якщо замовлення прийде до завершення акції."
+            ]
+          },
+          {
+            "heading": "Терміни доставки до 6 січня",
+            "paragraphs": [
+              "Щоб встигнути до свята, зв'яжіться з нами заздалегідь через WhatsApp або email. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Чи дарують вино на Reyes Magos?",
+            "answer": "Так, це звичний подарунок в Іспанії. Оберіть стиль (сухе, напівсолодке або квеврі) і заздалегідь уточніть терміни доставки."
+          },
+          {
+            "question": "Чи діє різдвяна знижка у січні?",
+            "answer": "Залежить від тривалості поточної акції — уточніть у кошику або зв'яжіться з нами."
+          }
+        ]
+      },
+      "bg": {
+        "title": "Грузинско вино за подарък за Бабинден/Богоявление (Reyes Magos)",
+        "description": "Идеи за подарък с грузинско вино за испанския празник Reyes Magos на 6 януари: сухо червено, полусладко или кехлибарено вино от квеври.",
+        "lead": "В Испания 6 януари (Reyes Magos) е ден за подаръци не по-малко важен от Коледа. Саперави, Киндзмараули или кехлибарено вино от квеври са подарък с 8000-годишна история.",
+        "eyebrow": "Ръководство за подарък",
+        "sections": [
+          {
+            "heading": "Какво да изберете за Reyes",
+            "paragraphs": [
+              "За ценител на виното: Саперави или Мукузани (сухо червено). За по-универсален подарък: Киндзмараули или Хванчкара (полусладко). За истинска изненада: кехлибарено вино от квеври — грузинска традиция, призната от ЮНЕСКО."
+            ]
+          },
+          {
+            "heading": "Празничната оферта все още важи",
+            "paragraphs": [
+              "По време на коледно-новогодишната кампания автоматичната отстъпка от 7% се прилага в количката без код — важи и за подарък за Reyes Magos, ако поръчката пристигне преди края на кампанията."
+            ]
+          },
+          {
+            "heading": "Срокове за доставка до 6 януари",
+            "paragraphs": [
+              "За да пристигне навреме за Reyes, свържете се с нас предварително по WhatsApp или имейл. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Подарява ли се вино за Reyes Magos?",
+            "answer": "Да, това е обичаен подарък в Испания. Изберете стил (сухо, полусладко или квеври) и потвърдете срока за доставка предварително."
+          },
+          {
+            "question": "Важи ли коледната отстъпка през януари?",
+            "answer": "Зависи от продължителността на текущата кампания — проверете в количката или се свържете с нас."
+          }
+        ]
+      }
+    }
   }
 ];
 

@@ -9,7 +9,7 @@ import {
 export const metadata: Metadata = {
   title: "Tienda de vinos online en España",
   description:
-    "Tienda de vinos online en España: compra vino tinto, blanco y premium con envío desde Torrevieja. Saperavi, Kindzmarauli, Mukuzani, Khvanchkara, qvevri y más — Madrid, Barcelona, Marbella y toda España.",
+    "Tienda de vinos online en España: compra vino tinto, blanco y premium con envío desde Torrevieja. Ideal para regalar en Navidad o Reyes. Saperavi, Kindzmarauli, Mukuzani, Khvanchkara, qvevri y más — Madrid, Barcelona, Marbella y toda España.",
   keywords: [
     "tienda de vinos online",
     "comprar vino online España",
@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     "Kindzmarauli",
     "wine shop Spain",
     "купить вино онлайн Испания",
+    "regalo de vino navidad",
+    "vino para reyes magos",
+    "cesta de vino navidad",
     ...siteConfig.keywords,
   ],
   alternates: {

@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     "Saperavi wine",
     "Kindzmarauli wine",
     "Khvanchkara wine",
+    "wine gift set christmas",
+    "christmas wine gift",
+    "wine advent calendar",
     ...siteConfig.keywords,
   ],
   alternates: {
