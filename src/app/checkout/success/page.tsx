@@ -7,6 +7,7 @@ import PageHero from "@/components/PageHero";
 import { useCart } from "@/context/CartContext";
 import { useLocale } from "@/context/LocaleContext";
 import { formatPrice } from "@/lib/format";
+import { trackEvent } from "@/lib/analytics";
 
 export default function CheckoutSuccessPage() {
   return (
@@ -42,6 +43,39 @@ function CheckoutSuccessContent() {
         if (!hasCleared.current) {
           hasCleared.current = true;
           clearCart();
+        }
+
+        // GA4 "purchase" conversion — guarded so a success-page refresh (same
+        // transaction_id) never double-counts the same real order.
+        const transactionId: string | undefined = data.transactionId;
+        if (transactionId) {
+          const flagKey = `ga4_purchase_tracked_${transactionId}`;
+          try {
+            if (!window.localStorage.getItem(flagKey)) {
+              trackEvent("purchase", {
+                transaction_id: transactionId,
+                value: data.subtotal,
+                currency: data.currency ?? "EUR",
+                items: (data.items ?? []).map(
+                  (item: { name: string; price: number; quantity: number }) => ({
+                    item_name: item.name,
+                    price: item.price,
+                    quantity: item.quantity,
+                  })
+                ),
+              });
+              window.localStorage.setItem(flagKey, "1");
+            }
+          } catch {
+            // localStorage unavailable (private mode, etc) — skip the guard
+            // rather than risk a crash; a rare double-count beats losing the
+            // conversion entirely.
+            trackEvent("purchase", {
+              transaction_id: transactionId,
+              value: data.subtotal,
+              currency: data.currency ?? "EUR",
+            });
+          }
         }
       })
       .catch(() => setState({ status: "error" }));

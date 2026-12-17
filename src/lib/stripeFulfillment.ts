@@ -15,6 +15,9 @@ const FULFILLED_FLAG = "order_emailed";
 export interface FulfillResult {
   email: string;
   subtotal: number;
+  transactionId: string;
+  currency: string;
+  items: { name: string; price: number; quantity: number }[];
 }
 
 /**
@@ -32,9 +35,21 @@ export async function fulfillCheckoutSession(
   const payload = decodeOrderPayloadFromMetadata(metadata);
   if (!payload) return null;
 
+  const paymentIntentId =
+    typeof session.payment_intent === "string"
+      ? session.payment_intent
+      : (session.payment_intent?.id ?? session.id);
+
   const result: FulfillResult = {
     email: payload.customer.email,
     subtotal: payload.subtotal,
+    transactionId: paymentIntentId,
+    currency: (session.currency ?? "eur").toUpperCase(),
+    items: payload.items.map((item) => ({
+      name: item.name,
+      price: item.bottlesTotal > 0 ? item.lineTotal / item.bottlesTotal : item.lineTotal,
+      quantity: item.bottlesTotal,
+    })),
   };
 
   if (metadata?.[FULFILLED_FLAG] === "true") {
@@ -53,10 +68,6 @@ export async function fulfillCheckoutSession(
     const staffEmail = formatStaffOrderEmail(payload);
     const customerEmail = formatCustomerConfirmationEmail(payload);
 
-    const paymentIntentId =
-      typeof session.payment_intent === "string"
-        ? session.payment_intent
-        : (session.payment_intent?.id ?? session.id);
     const invoiceNumber = buildInvoiceNumber(paymentIntentId, new Date());
     let invoiceAttachment;
     let invoiceError: string | undefined;

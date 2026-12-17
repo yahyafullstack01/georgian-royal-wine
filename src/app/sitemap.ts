@@ -22,6 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
     "/delivery",
     "/testimonials",
+    "/politica-privacidad",
+    "/politica-devoluciones",
   ].map((path) => ({
     url: `${siteConfig.url}${path}`,
     changeFrequency: path === "" || path === "/shop" ? "weekly" : "monthly",

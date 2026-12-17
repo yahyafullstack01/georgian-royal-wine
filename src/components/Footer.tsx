@@ -176,6 +176,20 @@ export default function Footer() {
           <p className="text-xs text-cream-400">
             &copy; {new Date().getFullYear()} Georgian Royal Wine. {t.footer.rights}
           </p>
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <Link
+              href="/politica-privacidad"
+              className="text-xs text-cream-400 hover:text-gold-400"
+            >
+              Privacidad
+            </Link>
+            <Link
+              href="/politica-devoluciones"
+              className="text-xs text-cream-400 hover:text-gold-400"
+            >
+              Devoluciones
+            </Link>
+          </div>
           <p className="text-xs text-cream-400">{t.footer.drinkResponsibly}</p>
         </div>
       </div>
