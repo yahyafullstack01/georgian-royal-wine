@@ -27,7 +27,7 @@ export default function ProductCard({ wine }: ProductCardProps) {
     <article className="group relative flex flex-col overflow-hidden rounded-xl border border-gold-500/15 bg-white shadow-sm ring-1 ring-gold-500/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_40px_-16px_rgba(139,51,51,0.35)] hover:ring-gold-500/40 dark:border-gold-500/15 dark:bg-stone-900 dark:shadow-stone-950/50 dark:ring-gold-500/15 dark:hover:shadow-[0_20px_40px_-16px_rgba(0,0,0,0.6)]">
       <Link
         href={href}
-        className="relative aspect-[3/4] overflow-hidden bg-white dark:bg-stone-950"
+        className="relative aspect-[3/4] overflow-hidden bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 dark:bg-stone-950"
       >
         <Image
           src={wine.image}
@@ -89,7 +89,10 @@ export default function ProductCard({ wine }: ProductCardProps) {
         <p className="text-[10px] tracking-widest text-burgundy-600 uppercase sm:text-xs dark:text-gold-400">
           {content.region}, {content.country}
         </p>
-        <Link href={href}>
+        <Link
+          href={href}
+          className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 rounded-sm"
+        >
           <h3 className="mt-1 font-serif text-sm leading-snug text-burgundy-950 transition-colors hover:text-burgundy-700 sm:text-lg dark:text-cream-100 dark:hover:text-gold-400">
             {content.name}
           </h3>

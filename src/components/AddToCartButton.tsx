@@ -54,7 +54,7 @@ function QtyStepper({
           type="button"
           disabled={disabled || value <= 0}
           onClick={() => onChange(Math.max(0, value - 1))}
-          className="flex h-8 w-8 items-center justify-center rounded border border-stone-300 text-stone-700 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-600 dark:text-stone-200"
+          className="flex h-8 w-8 cursor-pointer items-center justify-center rounded border border-stone-300 text-stone-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-600 dark:text-stone-200"
           aria-label={`Decrease ${label}`}
         >
           −
@@ -66,7 +66,7 @@ function QtyStepper({
           type="button"
           disabled={disabled}
           onClick={() => onChange(value + 1)}
-          className="flex h-8 w-8 items-center justify-center rounded border border-stone-300 text-stone-700 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-600 dark:text-stone-200"
+          className="flex h-8 w-8 cursor-pointer items-center justify-center rounded border border-stone-300 text-stone-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-600 dark:text-stone-200"
           aria-label={`Increase ${label}`}
         >
           +
@@ -182,7 +182,7 @@ export default function AddToCartButton({
       <button
         onClick={handleClick}
         disabled={!wine.inStock || (showPackOptions && !canAdd)}
-        className={`${addBtnClasses} rounded font-medium tracking-wide uppercase transition-all ${
+        className={`${addBtnClasses} rounded font-medium tracking-wide uppercase transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed ${
           wine.inStock && canAdd
             ? added
               ? "bg-green-700 text-white"

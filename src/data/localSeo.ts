@@ -3829,6 +3829,275 @@ export const guides: GuidePage[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "preguntas-frecuentes-vino-georgiano",
+    "locales": {
+      "es": {
+        "title": "Vino georgiano: preguntas frecuentes",
+        "description": "Respuestas claras sobre el vino georgiano: qué es el qvevri, qué diferencia tiene del vino español, dónde comprarlo y cuánto tarda el envío.",
+        "lead": "Las preguntas más comunes sobre el vino georgiano, respondidas de forma directa — ideal si es la primera vez que lo prueba.",
+        "eyebrow": "Guía",
+        "sections": [
+          {
+            "heading": "¿Qué es el vino qvevri?",
+            "paragraphs": [
+              "El qvevri es una vasija de arcilla enterrada bajo tierra en la que se fermenta y cría el vino, una técnica georgiana de más de 8.000 años reconocida por la UNESCO como Patrimonio Cultural Inmaterial. El contacto prolongado con las pieles de la uva da vinos blancos de color ámbar y taninos más marcados que el vino blanco convencional."
+            ]
+          },
+          {
+            "heading": "¿En qué se diferencia del vino español?",
+            "paragraphs": [
+              "El vino georgiano se elabora con variedades autóctonas que no existen en España — Saperavi, Rkatsiteli, Kindzmarauli, Khvanchkara — y, en el caso del vino qvevri, con un método de fermentación en vasijas de arcilla en vez de barricas o depósitos de acero. El resultado es un perfil de sabor distinto: taninos intensos en los tintos y un carácter más complejo y oxidativo en los blancos ámbar."
+            ]
+          },
+          {
+            "heading": "¿Dónde comprar vino georgiano en España?",
+            "paragraphs": [
+              "Georgian Royal Wine vende vino georgiano online con envío desde Torrevieja a toda España, con entrega gratuita en cualquier pedido. También se envía al resto de Europa."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Qué es el Saperavi?",
+            "answer": "Saperavi es la variedad de uva tinta más conocida de Georgia: tinto seco, de color intenso y taninos marcados, originario de la región de Kajetia."
+          },
+          {
+            "question": "¿El vino qvevri es lo mismo que el vino naranja?",
+            "answer": "Están relacionados: el vino naranja (orange wine) es un término moderno para describir blancos macerados con la piel, una técnica que en Georgia se practica desde hace milenios con el método qvevri."
+          },
+          {
+            "question": "¿Cuánto tarda el envío a Alemania o Países Bajos?",
+            "answer": "El transporte dentro de Europa tarda unos 5 días laborables una vez el pedido sale de Torrevieja."
+          },
+          {
+            "question": "¿Qué vino georgiano recomiendan para empezar?",
+            "answer": "Saperavi para quien prefiera un tinto seco, o Kindzmarauli para un semidulce suave y accesible."
+          }
+        ]
+      },
+      "en": {
+        "title": "Georgian wine: frequently asked questions",
+        "description": "Clear answers about Georgian wine: what qvevri wine is, how it differs from other wines, where to buy it, and how long delivery takes.",
+        "lead": "The most common questions about Georgian wine, answered directly — useful if this is your first time trying it.",
+        "eyebrow": "Guide",
+        "sections": [
+          {
+            "heading": "What is qvevri wine?",
+            "paragraphs": [
+              "Qvevri is a clay vessel buried underground where wine ferments and ages — an 8,000-year-old Georgian technique recognized by UNESCO as Intangible Cultural Heritage. Extended contact with the grape skins produces amber-colored white wines with more tannin than conventional white wine."
+            ]
+          },
+          {
+            "heading": "How is it different from other wines?",
+            "paragraphs": [
+              "Georgian wine is made from indigenous grape varieties found nowhere else — Saperavi, Rkatsiteli, Kindzmarauli, Khvanchkara — and, for qvevri wine, fermented in buried clay vessels instead of oak barrels or steel tanks. The result is a distinct flavor profile: bold tannins in the reds, and a more complex, oxidative character in amber whites."
+            ]
+          },
+          {
+            "heading": "Where can I buy Georgian wine in Europe?",
+            "paragraphs": [
+              "Georgian Royal Wine sells Georgian wine online with delivery from Torrevieja, Spain, free anywhere in Spain, and shipping across the rest of Europe."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "What is Saperavi wine made from?",
+            "answer": "Saperavi is Georgia's best-known red grape variety: a dry, deeply colored, high-tannin red wine originally from the Kakheti region."
+          },
+          {
+            "question": "Is qvevri wine the same as orange wine?",
+            "answer": "They're related: \"orange wine\" is a modern term for skin-contact white wine — a technique Georgia has practiced for millennia through the qvevri method."
+          },
+          {
+            "question": "How long does delivery take to Germany or the Netherlands?",
+            "answer": "Shipping within Europe takes about 5 working days once the order leaves Torrevieja."
+          },
+          {
+            "question": "Which Georgian wine should I try first?",
+            "answer": "Saperavi for a dry red, or Kindzmarauli for an easy, semi-sweet introduction."
+          }
+        ]
+      },
+      "ru": {
+        "title": "Грузинское вино: часто задаваемые вопросы",
+        "description": "Понятные ответы о грузинском вине: что такое вино из квеври, чем оно отличается от других вин, где его купить и сколько идёт доставка.",
+        "lead": "Самые частые вопросы о грузинском вине с прямыми ответами — пригодится, если вы пробуете его впервые.",
+        "eyebrow": "Гид",
+        "sections": [
+          {
+            "heading": "Что такое вино из квеври?",
+            "paragraphs": [
+              "Квеври — это глиняный сосуд, закопанный в землю, в котором вино ферментируется и выдерживается — грузинская технология возрастом 8000 лет, признанная ЮНЕСКО нематериальным культурным наследием. Долгий контакт с кожицей винограда даёт белым винам янтарный цвет и более выраженные танины, чем у обычного белого вина."
+            ]
+          },
+          {
+            "heading": "Чем оно отличается от других вин?",
+            "paragraphs": [
+              "Грузинское вино делают из автохтонных сортов винограда, которых больше нигде нет — Саперави, Ркацители, Киндзмараули, Хванчкара — а вино из квеври ферментируют в закопанных глиняных сосудах вместо дубовых бочек или стальных чанов. Результат — особый вкусовой профиль: насыщенные танины в красных винах и более сложный, окислительный характер у янтарных белых."
+            ]
+          },
+          {
+            "heading": "Где купить грузинское вино в Европе?",
+            "paragraphs": [
+              "Georgian Royal Wine продаёт грузинское вино онлайн с доставкой из Торревьехи, Испания, — бесплатно по всей Испании и с доставкой по остальной Европе."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Из чего делают вино Саперави?",
+            "answer": "Саперави — самый известный красный сорт винограда Грузии: сухое, насыщенного цвета, с выраженными танинами вино родом из региона Кахетия."
+          },
+          {
+            "question": "Вино из квеври — это то же самое, что оранжевое вино?",
+            "answer": "Они связаны: «оранжевое вино» — современный термин для белого вина с контактом кожицы, а в Грузии эту технику практикуют тысячелетиями через метод квеври."
+          },
+          {
+            "question": "Сколько идёт доставка в Германию или Нидерланды?",
+            "answer": "Доставка по Европе занимает около 5 рабочих дней после отправки из Торревьехи."
+          },
+          {
+            "question": "Какое грузинское вино попробовать первым?",
+            "answer": "Саперави — для сухого красного, или Киндзмараули — для мягкого полусладкого знакомства."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Vin géorgien : questions fréquentes",
+        "description": "Réponses claires sur le vin géorgien : qu'est-ce que le vin qvevri, en quoi diffère-t-il, où l'acheter et quel est le délai de livraison.",
+        "lead": "Les questions les plus fréquentes sur le vin géorgien, avec des réponses directes — utile si c'est votre première dégustation.",
+        "eyebrow": "Guide",
+        "sections": [
+          {
+            "heading": "Qu'est-ce que le vin qvevri ?",
+            "paragraphs": [
+              "Le qvevri est une jarre d'argile enterrée dans laquelle le vin fermente et vieillit — une technique géorgienne vieille de 8 000 ans, reconnue par l'UNESCO comme patrimoine culturel immatériel. Le contact prolongé avec les peaux du raisin donne des vins blancs de couleur ambrée, plus tanniques qu'un vin blanc classique."
+            ]
+          },
+          {
+            "heading": "En quoi diffère-t-il des autres vins ?",
+            "paragraphs": [
+              "Le vin géorgien est élaboré à partir de cépages autochtones introuvables ailleurs — Saperavi, Rkatsiteli, Kindzmarauli, Khvanchkara — et, pour le vin qvevri, fermenté dans des jarres d'argile enterrées plutôt qu'en fûts de chêne ou cuves inox. Le résultat : des tanins marqués pour les rouges, et un caractère plus complexe et oxydatif pour les blancs ambrés."
+            ]
+          },
+          {
+            "heading": "Où acheter du vin géorgien en Europe ?",
+            "paragraphs": [
+              "Georgian Royal Wine vend du vin géorgien en ligne avec livraison depuis Torrevieja, en Espagne — gratuite partout en Espagne, et disponible dans le reste de l'Europe."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "De quoi est fait le vin Saperavi ?",
+            "answer": "Le Saperavi est le cépage rouge le plus connu de Géorgie : un vin rouge sec, de couleur intense et tannique, originaire de la région de Kakhétie."
+          },
+          {
+            "question": "Le vin qvevri est-il la même chose que le vin orange ?",
+            "answer": "Ils sont liés : le « vin orange » est un terme moderne désignant un blanc macéré avec les peaux — une technique pratiquée en Géorgie depuis des millénaires via la méthode qvevri."
+          },
+          {
+            "question": "Combien de temps met la livraison vers l'Allemagne ou les Pays-Bas ?",
+            "answer": "Le transport en Europe prend environ 5 jours ouvrés une fois la commande expédiée de Torrevieja."
+          },
+          {
+            "question": "Quel vin géorgien essayer en premier ?",
+            "answer": "Le Saperavi pour un rouge sec, ou le Kindzmarauli pour une découverte semi-douce et facile."
+          }
+        ]
+      },
+      "uk": {
+        "title": "Грузинське вино: часті запитання",
+        "description": "Зрозумілі відповіді про грузинське вино: що таке вино з квеврі, чим воно відрізняється, де його купити та скільки триває доставка.",
+        "lead": "Найпоширеніші запитання про грузинське вино з прямими відповідями — корисно, якщо ви куштуєте його вперше.",
+        "eyebrow": "Гід",
+        "sections": [
+          {
+            "heading": "Що таке вино з квеврі?",
+            "paragraphs": [
+              "Квеврі — це глиняна посудина, закопана в землю, в якій вино ферментується та витримується — грузинська технологія віком 8000 років, визнана ЮНЕСКО нематеріальною культурною спадщиною. Тривалий контакт зі шкіркою винограду надає білим винам бурштинового кольору та більш виражених танінів, ніж у звичайного білого вина."
+            ]
+          },
+          {
+            "heading": "Чим воно відрізняється від інших вин?",
+            "paragraphs": [
+              "Грузинське вино виготовляють з автохтонних сортів винограду, яких немає більше ніде — Сапераві, Ркацителі, Кіндзмараулі, Хванчкара — а вино з квеврі ферментують у закопаних глиняних посудинах замість дубових бочок чи сталевих чанів. Результат — особливий смаковий профіль: насичені таніни в червоних винах і складніший, окислювальний характер у бурштинових білих."
+            ]
+          },
+          {
+            "heading": "Де купити грузинське вино в Європі?",
+            "paragraphs": [
+              "Georgian Royal Wine продає грузинське вино онлайн з доставкою з Торрев'єси, Іспанія, — безкоштовно по всій Іспанії та з доставкою по решті Європи."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "З чого роблять вино Сапераві?",
+            "answer": "Сапераві — найвідоміший червоний сорт винограду Грузії: сухе, насиченого кольору, з вираженими танінами вино родом з регіону Кахетія."
+          },
+          {
+            "question": "Вино з квеврі — це те саме, що оранжеве вино?",
+            "answer": "Вони пов'язані: «оранжеве вино» — сучасний термін для білого вина з контактом шкірки, а в Грузії цю техніку практикують тисячоліттями через метод квеврі."
+          },
+          {
+            "question": "Скільки триває доставка до Німеччини чи Нідерландів?",
+            "answer": "Доставка по Європі займає близько 5 робочих днів після відправлення з Торрев'єси."
+          },
+          {
+            "question": "Яке грузинське вино спробувати першим?",
+            "answer": "Сапераві — для сухого червоного, або Кіндзмараулі — для м'якого напівсолодкого знайомства."
+          }
+        ]
+      },
+      "bg": {
+        "title": "Грузинско вино: често задавани въпроси",
+        "description": "Ясни отговори за грузинското вино: какво е вино от квеври, с какво се различава, къде да го купите и колко отнема доставката.",
+        "lead": "Най-честите въпроси за грузинското вино с директни отговори — полезно, ако го опитвате за първи път.",
+        "eyebrow": "Ръководство",
+        "sections": [
+          {
+            "heading": "Какво е вино от квеври?",
+            "paragraphs": [
+              "Квеврито е глинен съд, заровен в земята, в който виното ферментира и отлежава — грузинска технология на 8000 години, призната от ЮНЕСКО за нематериално културно наследство. Продължителният контакт с гроздовите люспи придава на белите вина кехлибарен цвят и по-изразени танини от обикновеното бяло вино."
+            ]
+          },
+          {
+            "heading": "С какво се различава от другите вина?",
+            "paragraphs": [
+              "Грузинското вино се произвежда от автохтонни сортове грозде, които не съществуват другаде — Саперави, Ркацители, Киндзмараули, Хванчкара — а виното от квеври ферментира в заровени глинени съдове вместо дъбови бъчви или стоманени резервоари. Резултатът е различен вкусов профил: силни танини при червените и по-сложен, окислителен характер при кехлибарените бели."
+            ]
+          },
+          {
+            "heading": "Къде да купя грузинско вино в Европа?",
+            "paragraphs": [
+              "Georgian Royal Wine продава грузинско вино онлайн с доставка от Торревиеха, Испания — безплатна навсякъде в Испания и с доставка до останала Европа."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "От какво се прави виното Саперави?",
+            "answer": "Саперави е най-известният червен сорт грозде на Грузия: сухо, с наситен цвят и силни танини вино, родом от регион Кахетия."
+          },
+          {
+            "question": "Виното от квеври същото ли е като оранжевото вино?",
+            "answer": "Те са свързани: „оранжево вино“ е съвременен термин за бяло вино с контакт с люспите — техника, практикувана в Грузия хилядолетия чрез метода квеври."
+          },
+          {
+            "question": "Колко отнема доставката до Германия или Нидерландия?",
+            "answer": "Транспортът в Европа отнема около 5 работни дни след изпращане от Торревиеха."
+          },
+          {
+            "question": "Кое грузинско вино да опитам първо?",
+            "answer": "Саперави за сухо червено, или Киндзмараули за меко и достъпно полусладко запознанство."
+          }
+        ]
+      }
+    }
   }
 ];
 
