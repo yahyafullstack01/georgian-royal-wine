@@ -52,8 +52,7 @@ const translations = {
       curatedDesc:
         "Triple quality control — laboratory tested at source, export, and customs for guaranteed excellence.",
       shippingTitle: "Free Delivery in Spain",
-      shippingDesc:
-        "Torrevieja: €3 for 1–4 bottles · 1 box or more — free delivery in Spain only.",
+      shippingDesc: "Free delivery anywhere in Spain, on every order.",
       satisfactionTitle: "Authentic Terroir",
       satisfactionDesc:
         "Direct partnerships with Kakheti producers — unique Georgian grape varieties you won't find elsewhere.",
@@ -111,10 +110,9 @@ const translations = {
       deliveryTitle: "Delivery",
       deliveryBenefits: [
         "Express delivery",
-        "Torrevieja, Spain: €3 delivery for orders of 1–4 bottles",
-        "Free delivery in Spain only when you order one box or more",
+        "Free delivery anywhere in Spain, on every order",
         "Delivery across Spain within 48 hours on weekdays",
-        "Delivery service across Europe (shipping quoted separately)",
+        "Delivery service across Europe from €17.50, free from 3 boxes",
       ],
       deliveryCta: "View Catalog",
       deliveryConditionsCta: "Conditions & Delivery",
@@ -183,7 +181,7 @@ const translations = {
       noWines: "No wines found in this category.",
       loading: "Loading...",
       deliveryNote:
-        "Spain only: Torrevieja €3 for 1–4 bottles · 1 box — free delivery + corkscrew"
+        "Free delivery anywhere in Spain · a box also includes a free corkscrew"
     },
     contact: {
       title: "Contact Us",
@@ -228,10 +226,9 @@ const translations = {
       shippingItems: [
         "Express delivery available",
         "Delivery in Torrevieja, Spain",
-        "1–4 bottles in Torrevieja: €3 delivery fee",
-        "1 box or more: free delivery in Spain only",
+        "Free delivery anywhere in Spain, on every order",
         "Delivery across Spain within 48 hours on weekdays",
-        "Delivery across Europe — shipping cost confirmed separately",
+        "Delivery across Europe from €17.50, free from 3 boxes (18 bottles)",
       ],
       stockTitle: "Always in stock",
       stockText:
@@ -284,6 +281,8 @@ const translations = {
       free: "Free",
       freeShipping: "Order one box for free delivery in Spain",
       freeDeliveryEligible: "Free delivery in Spain included",
+      shippingToCountry: "Shipping to {country}: {price}",
+      shippingCalculatedAtCheckout: "Free delivery in Spain. Shipping to the rest of Europe is calculated at checkout.",
       corkscrewGiftEligible: "Free gift: a corkscrew.",
       deliveryTorrevieja: "In Torrevieja, Spain: €3 delivery for 1–4 bottles",
       deliveryBoxPromo: "Reserve 1 box or more — free delivery in Spain only",
@@ -341,8 +340,8 @@ const translations = {
       yourOrder: "Your Order",
       editOrder: "Edit Order",
       qty: "Qty",
-      pricingNote:
-        "Subtotal only. Final pricing including shipping will be confirmed by our team.",
+      pricingNote: "Shipping is calculated based on your delivery country.",
+      calculatedAtCheckout: "Calculated at checkout",
       processing: "Redirecting to payment…",
       submit: "Proceed to Payment",
       error: "Could not start checkout. Please try again.",
@@ -387,9 +386,8 @@ const translations = {
       packBoxSummary: "Total: {price} · you receive {total} bottles",
       choosePack: "How many do you want?",
       chooseQtyHint: "Choose bottles and/or boxes (both can be combined).",
-      freeDeliveryNote:
-        "Order one box or more — free delivery in Spain only, plus a corkscrew.",
-      cardFreeDelivery: "1 box — free delivery in Spain",
+      freeDeliveryNote: "Free delivery anywhere in Spain.",
+      cardFreeDelivery: "Free delivery in Spain",
       cardCorkscrewGift: "1 box — free corkscrew",
       cardBestseller: "TOP",
       cardYouSave: "Save {amount}",
@@ -452,7 +450,7 @@ const translations = {
       curatedDesc:
         "Cada vino probado y aprobado personalmente por nuestro equipo de sommeliers.",
       shippingTitle: "Envío gratis en España",
-      shippingDesc: "Torrevieja: 3 € por 1–4 botellas · 1 caja o más — entrega gratuita solo en España.",
+      shippingDesc: "Entrega gratuita en toda España, en cualquier pedido.",
       satisfactionTitle: "Satisfacción Garantizada",
       satisfactionDesc: "¿No está satisfecho? Lo solucionaremos.",
       featured: "Destacados",
@@ -509,10 +507,9 @@ const translations = {
       deliveryTitle: "Vino a domicilio",
       deliveryBenefits: [
         "Entrega express",
-        "Torrevieja, España: 3 € de entrega para pedidos de 1 a 4 botellas",
-        "Vino a domicilio gratis en toda España al pedir una caja o más",
+        "Vino a domicilio gratis en toda España, en cualquier pedido",
         "Entrega en España en 48 horas laborables",
-        "Servicio de entrega en Europa (coste de envío a confirmar)",
+        "Servicio de entrega en Europa desde 17,50 €, gratis desde 3 cajas",
       ],
       deliveryCta: "Ver catálogo",
       deliveryConditionsCta: "Condiciones y entrega",
@@ -581,7 +578,7 @@ const translations = {
       noWines: "No se encontraron vinos en esta categoría.",
       loading: "Cargando...",
       deliveryNote:
-        "Solo España: Torrevieja 3 € por 1–4 botellas · 1 caja — entrega gratuita + sacacorchos",
+        "Entrega gratuita en toda España · una caja incluye además un sacacorchos de regalo",
     },
     contact: {
       title: "Contáctenos",
@@ -625,10 +622,9 @@ const translations = {
       shippingItems: [
         "Entrega express disponible",
         "Entrega en Torrevieja, España",
-        "1–4 botellas en Torrevieja: 3 € de entrega",
-        "1 caja o más: entrega gratuita solo en España",
+        "Entrega gratuita en toda España, en cualquier pedido",
         "Entrega en España en 48 horas laborables",
-        "Entrega en Europa — coste de envío a confirmar",
+        "Entrega en Europa desde 17,50 € · gratis desde 3 cajas (18 botellas)",
       ],
       stockTitle: "Siempre disponible",
       stockText:
@@ -681,6 +677,8 @@ const translations = {
       free: "Gratis",
       freeShipping: "Añada una caja para envío gratis solo en España",
       freeDeliveryEligible: "Envío gratuito en España incluido",
+      shippingToCountry: "Envío a {country}: {price}",
+      shippingCalculatedAtCheckout: "Envío gratuito en España. El envío al resto de Europa se calcula en el checkout.",
       corkscrewGiftEligible: "Regalo: un sacacorchos.",
       deliveryTorrevieja: "En Torrevieja, España: 3 € de entrega para 1–4 botellas",
       deliveryBoxPromo: "Reserve 1 caja o más — entrega gratuita solo en España",
@@ -738,7 +736,8 @@ const translations = {
       yourOrder: "Su Pedido",
       editOrder: "Editar Pedido",
       qty: "Cant.",
-      pricingNote: "Solo subtotal. El precio final incluyendo envío será confirmado por nuestro equipo.",
+      pricingNote: "El envío se calcula según el país de entrega.",
+      calculatedAtCheckout: "Se calcula en el checkout",
       processing: "Redirigiendo al pago…",
       submit: "Continuar al Pago",
       error: "No se pudo iniciar el pago. Inténtelo de nuevo.",
@@ -783,9 +782,8 @@ const translations = {
       packBoxSummary: "Total: {price} · recibes {total} botellas",
       choosePack: "¿Cuántas quieres?",
       chooseQtyHint: "Elige botellas y/o cajas (se pueden combinar).",
-      freeDeliveryNote:
-        "Una caja o más — entrega gratuita solo en España, más un sacacorchos.",
-      cardFreeDelivery: "1 caja — entrega gratuita en España",
+      freeDeliveryNote: "Entrega gratuita en toda España.",
+      cardFreeDelivery: "Entrega gratuita en España",
       cardCorkscrewGift: "1 caja — sacacorchos gratis",
       cardBestseller: "TOP",
       cardYouSave: "Ahorra {amount}",
@@ -848,7 +846,7 @@ const translations = {
       curatedDesc:
         "Каждое вино лично дегустировано и одобрено нашей командой сомелье.",
       shippingTitle: "Бесплатная доставка по Испании",
-      shippingDesc: "Торревьеха: 3 € за 1–4 бутылки · от 1 коробки — бесплатная доставка только по Испании.",
+      shippingDesc: "Бесплатная доставка по всей Испании, при любом заказе.",
       satisfactionTitle: "Гарантия Удовлетворения",
       satisfactionDesc: "Недовольны покупкой? Мы всё исправим.",
       featured: "Избранное",
@@ -905,10 +903,9 @@ const translations = {
       deliveryTitle: "Доставка",
       deliveryBenefits: [
         "Экспресс доставка",
-        "Торревьеха, Испания: 3 € за доставку при заказе 1–4 бутылок",
-        "Бесплатная доставка только по Испании при заказе от 1 коробки",
+        "Бесплатная доставка по всей Испании, при любом заказе",
         "Доставка по Испании в течение 48 часов по будням",
-        "Служба доставки по Европе (стоимость уточняется отдельно)",
+        "Доставка по Европе от 17,50 € · бесплатно от 3 ящиков",
       ],
       deliveryCta: "Смотреть каталог",
       deliveryConditionsCta: "Условия и доставка",
@@ -977,7 +974,7 @@ const translations = {
       noWines: "В этой категории вина не найдены.",
       loading: "Загрузка...",
       deliveryNote:
-        "Только Испания: Торревьеха 3 € за 1–4 бутылки · от 1 коробки — бесплатная доставка + штопор",
+        "Бесплатная доставка по всей Испании · коробка также включает штопор в подарок",
     },
     contact: {
       title: "Свяжитесь с Нами",
@@ -1021,10 +1018,9 @@ const translations = {
       shippingItems: [
         "Экспресс доставка",
         "Доставка по г. Торревьеха, Испания",
-        "1–4 бутылки в Торревьехе: 3 € за доставку",
-        "От 1 коробки: бесплатная доставка только по Испании",
+        "Бесплатная доставка по всей Испании, при любом заказе",
         "Доставка по Испании в течение 48 часов по будням",
-        "Доставка по Европе — стоимость уточняется отдельно",
+        "Доставка по Европе от 17,50 € · бесплатно от 3 ящиков (18 бутылок)",
       ],
       stockTitle: "Всегда в наличии",
       stockText:
@@ -1077,6 +1073,8 @@ const translations = {
       free: "Бесплатно",
       freeShipping: "Добавьте 1 коробку для бесплатной доставки по Испании",
       freeDeliveryEligible: "Бесплатная доставка по Испании включена",
+      shippingToCountry: "Доставка в {country}: {price}",
+      shippingCalculatedAtCheckout: "Бесплатная доставка по Испании. Доставка по остальной Европе рассчитывается при оформлении заказа.",
       corkscrewGiftEligible: "Подарок: штопор.",
       deliveryTorrevieja: "В Торревьехе, Испания: 3 € за доставку при заказе 1–4 бутылок",
       deliveryBoxPromo: "Закажите от 1 коробки — бесплатная доставка только по Испании",
@@ -1134,7 +1132,8 @@ const translations = {
       yourOrder: "Ваш Заказ",
       editOrder: "Изменить заказ",
       qty: "Кол-во",
-      pricingNote: "Только subtotal. Итоговая цена с доставкой будет подтверждена нашей командой.",
+      pricingNote: "Стоимость доставки рассчитывается в зависимости от страны доставки.",
+      calculatedAtCheckout: "Рассчитывается при оформлении",
       processing: "Переход к оплате…",
       submit: "Перейти к Оплате",
       error: "Не удалось начать оплату. Попробуйте снова.",
@@ -1179,9 +1178,8 @@ const translations = {
       packBoxSummary: "Итого: {price} · вы получите {total} бутылок",
       choosePack: "Сколько хотите?",
       chooseQtyHint: "Выберите бутылки и/или коробки (можно вместе).",
-      freeDeliveryNote:
-        "От 1 коробки — бесплатная доставка только по Испании и штопор.",
-      cardFreeDelivery: "1 коробка — бесплатная доставка по Испании",
+      freeDeliveryNote: "Бесплатная доставка по всей Испании.",
+      cardFreeDelivery: "Бесплатная доставка по Испании",
       cardCorkscrewGift: "1 коробка — штопор в подарок",
       cardBestseller: "TOP",
       cardYouSave: "Экономия {amount}",
@@ -1244,7 +1242,7 @@ const translations = {
       curatedDesc:
         "Chaque vin goûté et approuvé personnellement par notre équipe de sommeliers.",
       shippingTitle: "Livraison gratuite en Espagne",
-      shippingDesc: "Torrevieja : 3 € pour 1–4 bouteilles · 1 caisse ou plus — livraison gratuite en Espagne uniquement.",
+      shippingDesc: "Livraison gratuite partout en Espagne, pour toute commande.",
       satisfactionTitle: "Satisfaction Garantie",
       satisfactionDesc: "Pas satisfait ? Nous trouverons une solution.",
       featured: "À la Une",
@@ -1301,10 +1299,9 @@ const translations = {
       deliveryTitle: "Livraison",
       deliveryBenefits: [
         "Livraison express",
-        "Torrevieja, Espagne : 3 € de livraison pour 1 à 4 bouteilles",
-        "Livraison gratuite en Espagne uniquement dès une caisse commandée",
+        "Livraison gratuite partout en Espagne, pour toute commande",
         "Livraison en Espagne sous 48 h ouvrées",
-        "Service de livraison en Europe (frais confirmés séparément)",
+        "Livraison en Europe dès 17,50 € · gratuite dès 3 caisses",
       ],
       deliveryCta: "Voir le catalogue",
       deliveryConditionsCta: "Conditions et livraison",
@@ -1373,7 +1370,7 @@ const translations = {
       noWines: "Aucun vin trouvé dans cette catégorie.",
       loading: "Chargement...",
       deliveryNote:
-        "Espagne uniquement : Torrevieja 3 € pour 1–4 bouteilles · 1 caisse — livraison gratuite + tire-bouchon",
+        "Livraison gratuite partout en Espagne · une caisse inclut en plus un tire-bouchon offert",
     },
     contact: {
       title: "Contactez-nous",
@@ -1417,10 +1414,9 @@ const translations = {
       shippingItems: [
         "Livraison express disponible",
         "Livraison à Torrevieja, Espagne",
-        "1–4 bouteilles à Torrevieja : 3 € de livraison",
-        "1 caisse ou plus : livraison gratuite en Espagne uniquement",
+        "Livraison gratuite partout en Espagne, pour toute commande",
         "Livraison en Espagne sous 48 h ouvrées",
-        "Livraison en Europe — frais confirmés séparément",
+        "Livraison en Europe dès 17,50 € · gratuite dès 3 caisses (18 bouteilles)",
       ],
       stockTitle: "Toujours en stock",
       stockText:
@@ -1473,6 +1469,8 @@ const translations = {
       free: "Gratuit",
       freeShipping: "Ajoutez une caisse pour la livraison gratuite en Espagne",
       freeDeliveryEligible: "Livraison gratuite en Espagne incluse",
+      shippingToCountry: "Livraison vers {country} : {price}",
+      shippingCalculatedAtCheckout: "Livraison gratuite en Espagne. La livraison vers le reste de l'Europe est calculée lors du paiement.",
       corkscrewGiftEligible: "Cadeau : un tire-bouchon.",
       deliveryTorrevieja: "À Torrevieja, Espagne : 3 € de livraison pour 1–4 bouteilles",
       deliveryBoxPromo: "Commandez 1 caisse ou plus — livraison gratuite en Espagne uniquement",
@@ -1530,7 +1528,8 @@ const translations = {
       yourOrder: "Votre Commande",
       editOrder: "Modifier la commande",
       qty: "Qté",
-      pricingNote: "Sous-total uniquement. Le prix final incluant la livraison sera confirmé par notre équipe.",
+      pricingNote: "Les frais de livraison sont calculés selon le pays de destination.",
+      calculatedAtCheckout: "Calculé lors du paiement",
       processing: "Redirection vers le paiement…",
       submit: "Procéder au Paiement",
       error: "Impossible de démarrer le paiement. Veuillez réessayer.",
@@ -1575,9 +1574,8 @@ const translations = {
       packBoxSummary: "Total : {price} · vous recevez {total} bouteilles",
       choosePack: "Combien en voulez-vous ?",
       chooseQtyHint: "Choisissez bouteilles et/ou cartons (combinables).",
-      freeDeliveryNote:
-        "Une caisse ou plus — livraison gratuite en Espagne uniquement, plus un tire-bouchon.",
-      cardFreeDelivery: "1 caisse — livraison gratuite en Espagne",
+      freeDeliveryNote: "Livraison gratuite partout en Espagne.",
+      cardFreeDelivery: "Livraison gratuite en Espagne",
       cardCorkscrewGift: "1 caisse — tire-bouchon offert",
       cardBestseller: "TOP",
       cardYouSave: "Économisez {amount}",
@@ -1640,7 +1638,7 @@ const translations = {
       curatedDesc:
         "Кожне вино особисто дегустоване та схвалене нашою командою сомельє.",
       shippingTitle: "Безкоштовна доставка Іспанією",
-      shippingDesc: "Торрев'єха: 3 € за 1–4 пляшки · від 1 коробки — безкоштовна доставка тільки по Іспанії.",
+      shippingDesc: "Безкоштовна доставка по всій Іспанії, за будь-якого замовлення.",
       satisfactionTitle: "Гарантія Задоволення",
       satisfactionDesc: "Незадоволені покупкою? Ми все виправимо.",
       featured: "Обране",
@@ -1697,10 +1695,9 @@ const translations = {
       deliveryTitle: "Доставка",
       deliveryBenefits: [
         "Експрес-доставка",
-        "Торрев'єха, Іспанія: 3 € за доставку при замовленні 1–4 пляшок",
-        "Безкоштовна доставка тільки по Іспанії при замовленні від 1 коробки",
+        "Безкоштовна доставка по всій Іспанії, за будь-якого замовлення",
         "Доставка Іспанією протягом 48 годин у будні",
-        "Служба доставки Європою (вартість уточнюється окремо)",
+        "Доставка Європою від 17,50 € · безкоштовно від 3 ящиків",
       ],
       deliveryCta: "Переглянути каталог",
       deliveryConditionsCta: "Умови та доставка",
@@ -1769,7 +1766,7 @@ const translations = {
       noWines: "У цій категорії вина не знайдено.",
       loading: "Завантаження...",
       deliveryNote:
-        "Тільки Іспанія: Торрев'єха 3 € за 1–4 пляшки · від 1 коробки — безкоштовна доставка + штопор",
+        "Безкоштовна доставка по всій Іспанії · коробка також включає штопор у подарунок",
     },
     contact: {
       title: "Зв'яжіться з Нами",
@@ -1813,10 +1810,9 @@ const translations = {
       shippingItems: [
         "Експрес-доставка",
         "Доставка по м. Торрев'єха, Іспанія",
-        "1–4 пляшки в Торрев'єсі: 3 € за доставку",
-        "Від 1 коробки: безкоштовна доставка тільки по Іспанії",
+        "Безкоштовна доставка по всій Іспанії, за будь-якого замовлення",
         "Доставка Іспанією протягом 48 годин у будні",
-        "Доставка Європою — вартість уточнюється окремо",
+        "Доставка Європою від 17,50 € · безкоштовно від 3 ящиків (18 пляшок)",
       ],
       stockTitle: "Завжди в наявності",
       stockText:
@@ -1869,6 +1865,8 @@ const translations = {
       free: "Безкоштовно",
       freeShipping: "Додайте 1 коробку для безкоштовної доставки Іспанією",
       freeDeliveryEligible: "Безкоштовна доставка Іспанією включена",
+      shippingToCountry: "Доставка до {country}: {price}",
+      shippingCalculatedAtCheckout: "Безкоштовна доставка по Іспанії. Доставка по решті Європи розраховується під час оформлення замовлення.",
       corkscrewGiftEligible: "Подарунок: штопор.",
       deliveryTorrevieja: "У Торрев'єсі, Іспанія: 3 € за доставку при замовленні 1–4 пляшок",
       deliveryBoxPromo: "Замовте від 1 коробки — безкоштовна доставка тільки по Іспанії",
@@ -1926,7 +1924,8 @@ const translations = {
       yourOrder: "Ваше Замовлення",
       editOrder: "Редагувати замовлення",
       qty: "К-сть",
-      pricingNote: "Лише subtotal. Фінальна ціна з доставкою буде підтверджена нашою командою.",
+      pricingNote: "Вартість доставки розраховується залежно від країни доставки.",
+      calculatedAtCheckout: "Розраховується при оформленні",
       processing: "Перехід до оплати…",
       submit: "Перейти до Оплати",
       error: "Не вдалося розпочати оплату. Спробуйте ще раз.",
@@ -1971,9 +1970,8 @@ const translations = {
       packBoxSummary: "Разом: {price} · ви отримаєте {total} пляшок",
       choosePack: "Скільки бажаєте?",
       chooseQtyHint: "Оберіть пляшки та/або коробки (можна разом).",
-      freeDeliveryNote:
-        "Від 1 коробки — безкоштовна доставка тільки по Іспанії та штопор.",
-      cardFreeDelivery: "1 коробка — безкоштовна доставка Іспанією",
+      freeDeliveryNote: "Безкоштовна доставка по всій Іспанії.",
+      cardFreeDelivery: "Безкоштовна доставка Іспанією",
       cardCorkscrewGift: "1 коробка — штопор у подарунок",
       cardBestseller: "TOP",
       cardYouSave: "Економія {amount}",
@@ -2039,8 +2037,7 @@ const translations = {
       curatedDesc:
         "Тройна проверка на качеството — лабораторни тестове при производство, износ и митница за гарантирано отлични резултати.",
       shippingTitle: "Безплатна доставка в Испания",
-      shippingDesc:
-        "Торревьеха: 3 € за 1–4 бутилки · 1 каса или повече — безплатна доставка само в Испания.",
+      shippingDesc: "Безплатна доставка навсякъде в Испания, за всяка поръчка.",
       satisfactionTitle: "Автентичен тероар",
       satisfactionDesc:
         "Директни партньорства с производители от Кахетия — уникални грузински сортове, които няма да намерите другаде.",
@@ -2098,10 +2095,9 @@ const translations = {
       deliveryTitle: "Доставка",
       deliveryBenefits: [
         "Експресна доставка",
-        "Торревьеха, Испания: 3 € доставка за поръчки от 1–4 бутилки",
-        "Безплатна доставка в Испания само при поръчка на една каса или повече",
+        "Безплатна доставка в цяла Испания, за всяка поръчка",
         "Доставка в цяла Испания до 48 часа в работни дни",
-        "Доставка в Европа (транспортът се калкулира отделно)",
+        "Доставка в Европа от 17,50 € · безплатно от 3 каси",
       ],
       deliveryCta: "Каталог",
       deliveryConditionsCta: "Условия и доставка",
@@ -2170,7 +2166,7 @@ const translations = {
       noWines: "Няма вина в тази категория.",
       loading: "Зареждане...",
       deliveryNote:
-        "Само Испания: Торревьеха 3 € за 1–4 бутилки · 1 каса — безплатна доставка + тирбушон",
+        "Безплатна доставка в цяла Испания · касата включва и подарък тирбушон",
     },
     contact: {
       title: "Контакти",
@@ -2215,10 +2211,9 @@ const translations = {
       shippingItems: [
         "Налична експресна доставка",
         "Доставка в Торревьеха, Испания",
-        "1–4 бутилки в Торревьеха: такса 3 €",
-        "1 каса или повече: безплатна доставка само в Испания",
+        "Безплатна доставка навсякъде в Испания, за всяка поръчка",
         "Доставка в цяла Испания до 48 часа в работни дни",
-        "Доставка в Европа — цената се потвърждава отделно",
+        "Доставка в Европа от 17,50 € · безплатно от 3 каси (18 бутилки)",
       ],
       stockTitle: "Винаги налично",
       stockText:
@@ -2271,6 +2266,8 @@ const translations = {
       free: "Безплатно",
       freeShipping: "Поръчайте една каса за безплатна доставка в Испания",
       freeDeliveryEligible: "Включена безплатна доставка в Испания",
+      shippingToCountry: "Доставка до {country}: {price}",
+      shippingCalculatedAtCheckout: "Безплатна доставка в Испания. Доставката за останала Европа се изчислява при плащане.",
       corkscrewGiftEligible: "Подарък: тирбушон.",
       deliveryTorrevieja: "В Торревьеха, Испания: 3 € доставка за 1–4 бутилки",
       deliveryBoxPromo: "Резервирайте 1 каса или повече — безплатна доставка само в Испания",
@@ -2328,8 +2325,8 @@ const translations = {
       yourOrder: "Вашата поръчка",
       editOrder: "Редактирай",
       qty: "Кол.",
-      pricingNote:
-        "Само междинна сума. Крайната цена с доставка ще бъде потвърдена от екипа ни.",
+      pricingNote: "Доставката се изчислява според държавата на доставка.",
+      calculatedAtCheckout: "Изчислява се при плащане",
       processing: "Пренасочване към плащане…",
       submit: "Продължи към плащане",
       error: "Плащането не можа да бъде стартирано. Опитайте отново.",
@@ -2374,9 +2371,8 @@ const translations = {
       packBoxSummary: "Общо: {price} · получавате {total} бутилки",
       choosePack: "Колко желаете?",
       chooseQtyHint: "Изберете бутилки и/или каси (могат да се комбинират).",
-      freeDeliveryNote:
-        "Поръчайте една каса или повече — безплатна доставка само в Испания, плюс тирбушон.",
-      cardFreeDelivery: "1 каса — безплатна доставка в Испания",
+      freeDeliveryNote: "Безплатна доставка в цяла Испания.",
+      cardFreeDelivery: "Безплатна доставка в Испания",
       cardCorkscrewGift: "1 каса — безплатен тирбушон",
       cardBestseller: "TOP",
       cardYouSave: "Спестявате {amount}",

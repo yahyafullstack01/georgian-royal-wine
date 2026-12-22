@@ -16,6 +16,7 @@ import {
   lineTotal,
 } from "@/lib/packing";
 import { applyHolidayDiscount, holidayDiscountAmount } from "@/lib/promotions";
+import { calculateShippingCost } from "@/lib/shipping";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -54,7 +55,9 @@ export default function CheckoutForm() {
   const { items, totalPrice } = useCart();
   const { t, locale } = useLocale();
   const totalBoxes = items.reduce((sum, item) => sum + item.boxes, 0);
-  const hasFreeDelivery = totalBoxes >= 1;
+  // Delivery in Spain is always free; a box additionally includes a free
+  // corkscrew, which is the only thing still gated on this flag.
+  const hasBox = totalBoxes >= 1;
   const [status, setStatus] = useState<"idle" | "processing" | "error">(
     "idle"
   );
@@ -96,6 +99,12 @@ export default function CheckoutForm() {
   });
 
   const isBusiness = form.customerType === "business";
+  const totalBottlesShipped = items.reduce(
+    (sum, item) => sum + bottlesShipped(item.bottles, item.boxes),
+    0
+  );
+  const shippingCost = calculateShippingCost(form.country, totalBottlesShipped);
+  const grandTotal = applyHolidayDiscount(totalPrice) + shippingCost;
 
   const setCustomerType = (customerType: CustomerType) => {
     setForm((prev) => ({
@@ -151,6 +160,7 @@ export default function CheckoutForm() {
         };
       }),
       subtotal: applyHolidayDiscount(totalPrice),
+      shippingCost,
     };
 
     try {
@@ -508,17 +518,19 @@ export default function CheckoutForm() {
 
         <div
           className={`mt-4 rounded-lg border px-4 py-3 text-sm ${
-            hasFreeDelivery
+            shippingCost === 0
               ? "border-green-500/30 bg-green-50 text-green-900 dark:border-green-500/25 dark:bg-green-950/30 dark:text-green-300"
               : "border-gold-500/30 bg-gold-500/10 text-burgundy-900 dark:border-gold-500/20 dark:bg-gold-500/10 dark:text-gold-400"
           }`}
         >
           <p className="font-medium">
-            {hasFreeDelivery
+            {shippingCost === 0
               ? t.cart.freeDeliveryEligible
-              : t.cart.deliveryTorrevieja}
+              : t.cart.shippingToCountry
+                  .replace("{country}", form.country)
+                  .replace("{price}", formatPrice(shippingCost))}
           </p>
-          {hasFreeDelivery ? (
+          {hasBox ? (
             <p className="mt-1.5 text-sm font-medium">{t.cart.corkscrewGiftEligible}</p>
           ) : (
             <p className="mt-1.5 text-sm">{t.product.cardCorkscrewGift}</p>
@@ -573,22 +585,22 @@ export default function CheckoutForm() {
             <span>{t.cart.holidayDiscountLabel}</span>
             <span>-{formatPrice(holidayDiscountAmount(totalPrice))}</span>
           </div>
-          <div className="flex justify-between font-medium">
-            <span>{t.cart.total}</span>
-            <span className="font-serif text-lg text-burgundy-900 dark:text-gold-400">
-              {formatPrice(applyHolidayDiscount(totalPrice))}
-            </span>
-          </div>
           <div className="flex justify-between">
             <span>{t.cart.shipping}</span>
             <span
               className={
-                hasFreeDelivery
+                shippingCost === 0
                   ? "font-medium text-green-700 dark:text-green-400"
-                  : "text-stone-500 dark:text-stone-400"
+                  : "font-medium"
               }
             >
-              {hasFreeDelivery ? t.cart.free : t.cart.freeShipping}
+              {shippingCost === 0 ? t.cart.free : formatPrice(shippingCost)}
+            </span>
+          </div>
+          <div className="flex justify-between font-medium">
+            <span>{t.cart.total}</span>
+            <span className="font-serif text-lg text-burgundy-900 dark:text-gold-400">
+              {formatPrice(grandTotal)}
             </span>
           </div>
           <p className="text-xs text-stone-500 dark:text-stone-400">

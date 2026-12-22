@@ -140,11 +140,11 @@ export const deliveryFaqsByLocale: Record<Locale, SeoFaq[]> = {
   "es": [
     {
       "question": "¿La entrega gratuita es solo en España?",
-      "answer": "Sí. A partir de 1 caja la entrega es gratuita solo en España. El envío a Europa se confirma aparte."
+      "answer": "Sí, el envío es gratis en toda España. El envío a Europa se cotiza desde 17,50 €."
     },
     {
       "question": "¿Cuánto cuesta la entrega en Torrevieja?",
-      "answer": "1–4 botellas en Torrevieja cuestan 3 €. Desde 1 caja, la entrega es gratuita en España e incluye un sacacorchos."
+      "answer": "La entrega es gratuita en toda España. Una caja incluye además un sacacorchos de regalo."
     },
     {
       "question": "¿En cuánto tiempo llega el vino?",
@@ -154,7 +154,7 @@ export const deliveryFaqsByLocale: Record<Locale, SeoFaq[]> = {
   "en": [
     {
       "question": "Is free delivery only in Spain?",
-      "answer": "Yes. From one box, delivery is free in Spain only. Shipping to Europe is confirmed separately."
+      "answer": "Yes, delivery is free anywhere in Spain. Shipping to Europe starts from €17.50."
     },
     {
       "question": "How much is delivery in Torrevieja?",
@@ -168,11 +168,11 @@ export const deliveryFaqsByLocale: Record<Locale, SeoFaq[]> = {
   "ru": [
     {
       "question": "Бесплатная доставка только по Испании?",
-      "answer": "Да. От 1 коробки доставка бесплатна только по Испании. Доставка в Европу подтверждается отдельно."
+      "answer": "Да, доставка бесплатна по всей Испании. Доставка в Европу — от 17,50 €."
     },
     {
       "question": "Сколько стоит доставка в Торревьехе?",
-      "answer": "1–4 бутылки в Торревьехе — 3 €. От 1 коробки доставка по Испании бесплатная и включает штопор."
+      "answer": "Доставка бесплатна по всей Испании. Коробка также включает штопор в подарок."
     },
     {
       "question": "Как быстро приедет вино?",
@@ -182,11 +182,11 @@ export const deliveryFaqsByLocale: Record<Locale, SeoFaq[]> = {
   "fr": [
     {
       "question": "La livraison gratuite est-elle seulement en Espagne ?",
-      "answer": "Oui. Dès 1 caisse, la livraison est gratuite en Espagne uniquement. L'Europe est confirmée à part."
+      "answer": "Oui, la livraison est gratuite partout en Espagne. L'Europe est facturée à partir de 17,50 €."
     },
     {
       "question": "Combien coûte la livraison à Torrevieja ?",
-      "answer": "1–4 bouteilles à Torrevieja coûtent 3 €. Dès 1 caisse, livraison gratuite en Espagne avec tire-bouchon."
+      "answer": "La livraison est gratuite partout en Espagne. Une caisse inclut en plus un tire-bouchon offert."
     },
     {
       "question": "En combien de temps arrive le vin ?",
@@ -196,11 +196,11 @@ export const deliveryFaqsByLocale: Record<Locale, SeoFaq[]> = {
   "uk": [
     {
       "question": "Безкоштовна доставка лише Іспанією?",
-      "answer": "Так. Від 1 коробки доставка безкоштовна лише Іспанією. Європа підтверджується окремо."
+      "answer": "Так, доставка безкоштовна по всій Іспанії. Доставка в Європу — від 17,50 €."
     },
     {
       "question": "Скільки коштує доставка в Торрев'єсі?",
-      "answer": "1–4 пляшки в Торрев'єсі — 3 €. Від 1 коробки доставка Іспанією безкоштовна і включає штопор."
+      "answer": "Доставка безкоштовна по всій Іспанії. Коробка також включає штопор у подарунок."
     },
     {
       "question": "За скільки приїде вино?",
@@ -210,11 +210,11 @@ export const deliveryFaqsByLocale: Record<Locale, SeoFaq[]> = {
   "bg": [
     {
       "question": "Безплатната доставка само в Испания ли е?",
-      "answer": "Да. От 1 каса доставката е безплатна само в Испания. Европа се потвърждава отделно."
+      "answer": "Да, доставката е безплатна в цяла Испания. Доставката до Европа е от 17,50 €."
     },
     {
       "question": "Колко струва доставката в Торревьеха?",
-      "answer": "1–4 бутилки в Торревьеха струват 3 €. От 1 каса доставката в Испания е безплатна и включва тирбушон."
+      "answer": "Доставката е безплатна в цяла Испания. Касата включва и подарък тирбушон."
     },
     {
       "question": "За колко време пристига виното?",
@@ -238,8 +238,8 @@ export const cities: CityPage[] = [
             "heading": "Tienda de vino en Torrevieja",
             "paragraphs": [
               "La dirección es Calle Paseo Vistalegre nº8, 6º derecha, 03181 Torrevieja (Alicante). Tel. +34 607 609 474 · sbs@sb-servicio.com.",
-              "En Torrevieja, 1–4 botellas cuestan 3 € de entrega. Desde 1 caja, la entrega en España es gratuita e incluye un sacacorchos.",
-              "A partir de 1 caja, la entrega es gratuita solo en España, en 48 horas laborables. Europa se cotiza aparte."
+              "La entrega es gratuita en toda España. Una caja incluye además un sacacorchos de regalo.",
+              "La entrega es gratuita en toda España, en 48 horas laborables. Europa se cotiza desde 17,50 €."
             ]
           },
           {
@@ -253,7 +253,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "¿Hay entrega de vino en Torrevieja?",
-            "answer": "Sí. 1–4 botellas cuestan 3 €. Desde 1 caja, entrega gratuita en España."
+            "answer": "Sí, la entrega es gratuita en toda España, sin condiciones."
           },
           {
             "question": "¿Dónde está Georgian Royal Wine?",
@@ -271,8 +271,8 @@ export const cities: CityPage[] = [
             "heading": "Wine shop in Torrevieja",
             "paragraphs": [
               "Address: Calle Paseo Vistalegre nº8, 6º derecha, 03181 Torrevieja (Alicante). Phone +34 607 609 474 · sbs@sb-servicio.com.",
-              "In Torrevieja, 1–4 bottles cost €3 to deliver. From one box, delivery in Spain is free and includes a corkscrew.",
-              "From one box, delivery is free in Spain only, within 48 working hours. Europe is priced separately."
+              "Delivery is free anywhere in Spain. A box also includes a free corkscrew.",
+              "Delivery is free anywhere in Spain, within 48 working hours. Europe starts from €17.50."
             ]
           },
           {
@@ -286,7 +286,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Do you deliver wine in Torrevieja?",
-            "answer": "Yes. 1–4 bottles cost €3. From one box, free delivery in Spain."
+            "answer": "Yes, delivery is free anywhere in Spain, no minimum order."
           },
           {
             "question": "Where is Georgian Royal Wine?",
@@ -304,8 +304,8 @@ export const cities: CityPage[] = [
             "heading": "Магазин вина в Торревьехе",
             "paragraphs": [
               "Адрес: Calle Paseo Vistalegre nº8, 6º derecha, 03181 Torrevieja (Alicante). Тел. +34 607 609 474 · sbs@sb-servicio.com.",
-              "В Торревьехе 1–4 бутылки — 3 € за доставку. От 1 коробки доставка по Испании бесплатная и включает штопор.",
-              "От 1 коробки — бесплатно только по Испании, в течение 48 рабочих часов. Европа — отдельно."
+              "Доставка бесплатна по всей Испании. Коробка также включает штопор в подарок.",
+              "Бесплатно по всей Испании, в течение 48 рабочих часов. Европа — от 17,50 €."
             ]
           },
           {
@@ -319,7 +319,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Есть ли доставка вина по Торревьехе?",
-            "answer": "Да. 1–4 бутылки — 3 €. От 1 коробки бесплатно по Испании."
+            "answer": "Да, доставка бесплатна по всей Испании, без минимальной суммы заказа."
           },
           {
             "question": "Где находится Georgian Royal Wine?",
@@ -337,8 +337,8 @@ export const cities: CityPage[] = [
             "heading": "Boutique de vin à Torrevieja",
             "paragraphs": [
               "Adresse : Calle Paseo Vistalegre nº8, 6º derecha, 03181 Torrevieja (Alicante). Tél. +34 607 609 474 · sbs@sb-servicio.com.",
-              "À Torrevieja, 1–4 bouteilles coûtent 3 € de livraison. Dès 1 caisse, la livraison en Espagne est gratuite et inclut un tire-bouchon.",
-              "Dès 1 caisse, livraison gratuite en Espagne uniquement, sous 48 h ouvrées. L'Europe est facturée à part."
+              "La livraison est gratuite partout en Espagne. Une caisse inclut en plus un tire-bouchon offert.",
+              "Livraison gratuite partout en Espagne, sous 48 h ouvrées. L'Europe est facturée à partir de 17,50 €."
             ]
           },
           {
@@ -352,7 +352,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Livrez-vous du vin à Torrevieja ?",
-            "answer": "Oui. 1–4 bouteilles coûtent 3 €. Dès 1 caisse, livraison gratuite en Espagne."
+            "answer": "Oui, la livraison est gratuite partout en Espagne, sans minimum de commande."
           },
           {
             "question": "Où se trouve Georgian Royal Wine ?",
@@ -370,8 +370,8 @@ export const cities: CityPage[] = [
             "heading": "Магазин вина в Торрев'єсі",
             "paragraphs": [
               "Адреса: Calle Paseo Vistalegre nº8, 6º derecha, 03181 Torrevieja (Alicante). Тел. +34 607 609 474 · sbs@sb-servicio.com.",
-              "У Торрев'єсі 1–4 пляшки — 3 € за доставку. Від 1 коробки доставка Іспанією безкоштовна і включає штопор.",
-              "Від 1 коробки — безкоштовно лише по Іспанії, протягом 48 робочих годин. Європа — окремо."
+              "Доставка безкоштовна по всій Іспанії. Коробка також включає штопор у подарунок.",
+              "Безкоштовно по всій Іспанії, протягом 48 робочих годин. Європа — від 17,50 €."
             ]
           },
           {
@@ -385,7 +385,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Чи є доставка вина в Торрев'єсі?",
-            "answer": "Так. 1–4 пляшки — 3 €. Від 1 коробки безкоштовно Іспанією."
+            "answer": "Так, доставка безкоштовна по всій Іспанії, без мінімальної суми замовлення."
           },
           {
             "question": "Де знаходиться Georgian Royal Wine?",
@@ -403,8 +403,8 @@ export const cities: CityPage[] = [
             "heading": "Магазин за вино в Торревьеха",
             "paragraphs": [
               "Адрес: Calle Paseo Vistalegre nº8, 6º derecha, 03181 Torrevieja (Alicante). Тел. +34 607 609 474 · sbs@sb-servicio.com.",
-              "В Торревьеха 1–4 бутилки струват 3 € доставка. От 1 каса доставката в Испания е безплатна и включва тирбушон.",
-              "От 1 каса — безплатно само в Испания, до 48 работни часа. Европа се ценообразува отделно."
+              "Доставката в цяла Испания е безплатна. Кутията включва и подарък тирбушон.",
+              "Безплатно в цяла Испания, до 48 работни часа. Европа — от 17,50 €."
             ]
           },
           {
@@ -418,7 +418,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Има ли доставка на вино в Торревьеха?",
-            "answer": "Да. 1–4 бутилки струват 3 €. От 1 каса — безплатно в Испания."
+            "answer": "Да, доставката е безплатна в цяла Испания, без минимална поръчка."
           },
           {
             "question": "Къде е Georgian Royal Wine?",
@@ -434,14 +434,14 @@ export const cities: CityPage[] = [
     "locales": {
       "es": {
         "title": "Comprar vinos online en Alicante | Georgian Royal Wine",
-        "description": "Compra vinos online en Alicante con envío a Elche, Santa Pola y San Juan. Entrega gratis en España desde 1 caja.",
+        "description": "Compra vinos online en Alicante con envío a Elche, Santa Pola y San Juan. Entrega gratis en toda España.",
         "lead": "Enviamos vino georgiano a Alicante, Elche, Santa Pola y San Juan desde nuestro almacén en Torrevieja. Plazo habitual en España: 48 horas laborables.",
         "eyebrow": "Envío a Alicante",
         "sections": [
           {
             "heading": "Envío de vino a Alicante",
             "paragraphs": [
-              "El pedido se prepara en Torrevieja. A partir de 1 caja la entrega es gratuita en España. Por debajo de una caja el coste se confirma al reservar.",
+              "El pedido se prepara en Torrevieja. La entrega es gratuita en toda España.",
               "Una caja es el formato que más se pide: seis botellas con sacacorchos, y envío gratis en España."
             ]
           },
@@ -455,7 +455,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "¿Enviáis vino a Alicante?",
-            "answer": "Sí. Desde Torrevieja, con entrega gratuita en España a partir de 1 caja."
+            "answer": "Sí, desde Torrevieja, con entrega gratuita en toda España."
           },
           {
             "question": "¿Cuánto tarda el envío?",
@@ -465,14 +465,14 @@ export const cities: CityPage[] = [
       },
       "en": {
         "title": "Buy wine in Alicante | Georgian Royal Wine",
-        "description": "Georgian wine delivered to Alicante, Elche, Santa Pola and San Juan. Free delivery in Spain from one box.",
+        "description": "Georgian wine delivered to Alicante, Elche, Santa Pola and San Juan. Free delivery anywhere in Spain.",
         "lead": "We ship Georgian wine to Alicante, Elche, Santa Pola and San Juan from our warehouse in Torrevieja. Usual Spain timing: 48 working hours.",
         "eyebrow": "Delivery to Alicante",
         "sections": [
           {
             "heading": "Wine delivery to Alicante",
             "paragraphs": [
-              "Orders are prepared in Torrevieja. From one box, delivery in Spain is free. Below one box, the cost is confirmed when you order.",
+              "Orders are prepared in Torrevieja. Delivery is free anywhere in Spain.",
               "A box is the format people order most: six bottles with a corkscrew, and free shipping in Spain."
             ]
           },
@@ -486,7 +486,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Do you deliver wine to Alicante?",
-            "answer": "Yes. From Torrevieja, with free delivery in Spain from one box."
+            "answer": "Yes, from Torrevieja, with free delivery anywhere in Spain."
           },
           {
             "question": "How long does shipping take?",
@@ -496,14 +496,14 @@ export const cities: CityPage[] = [
       },
       "ru": {
         "title": "Купить вино в Alicante | Georgian Royal Wine",
-        "description": "Грузинское вино с доставкой в Аликанте, Эльче, Санта-Полу и Сан-Хуан. Бесплатно по Испании от 1 коробки.",
+        "description": "Грузинское вино с доставкой в Аликанте, Эльче, Санта-Полу и Сан-Хуан. Бесплатная доставка по всей Испании.",
         "lead": "Доставляем грузинское вино в Аликанте, Эльче, Санта-Полу и Сан-Хуан со склада в Торревьехе. Обычно по Испании — 48 рабочих часов.",
         "eyebrow": "Доставка в Alicante",
         "sections": [
           {
             "heading": "Доставка вина в Alicante",
             "paragraphs": [
-              "Заказ готовят в Торревьехе. От 1 коробки доставка по Испании бесплатная. Меньше коробки — стоимость подтверждаем при заказе.",
+              "Заказ готовят в Торревьехе. Доставка бесплатна по всей Испании.",
               "Коробка — самый частый формат: шесть бутылок со штопором и бесплатная доставка по Испании."
             ]
           },
@@ -517,7 +517,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставляете ли вино в Alicante?",
-            "answer": "Да. Из Торревьехи, бесплатно по Испании от 1 коробки."
+            "answer": "Да, из Торревьехи, с бесплатной доставкой по всей Испании."
           },
           {
             "question": "Сколько идёт доставка?",
@@ -527,14 +527,14 @@ export const cities: CityPage[] = [
       },
       "fr": {
         "title": "Acheter du vin à Alicante | Georgian Royal Wine",
-        "description": "Vin géorgien livré à Alicante, Elche, Santa Pola et San Juan. Livraison gratuite en Espagne dès 1 caisse.",
+        "description": "Vin géorgien livré à Alicante, Elche, Santa Pola et San Juan. Livraison gratuite partout en Espagne.",
         "lead": "Nous livrons du vin géorgien à Alicante, Elche, Santa Pola et San Juan depuis notre entrepôt à Torrevieja. Délai habituel en Espagne : 48 h ouvrées.",
         "eyebrow": "Livraison à Alicante",
         "sections": [
           {
             "heading": "Livraison de vin à Alicante",
             "paragraphs": [
-              "La commande est préparée à Torrevieja. Dès 1 caisse, livraison gratuite en Espagne. En dessous d'une caisse, le coût est confirmé à la commande.",
+              "La commande est préparée à Torrevieja. La livraison est gratuite partout en Espagne.",
               "La caisse est le format le plus demandé : six bouteilles avec tire-bouchon et livraison gratuite en Espagne."
             ]
           },
@@ -548,7 +548,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Livrez-vous du vin à Alicante ?",
-            "answer": "Oui. Depuis Torrevieja, livraison gratuite en Espagne dès 1 caisse."
+            "answer": "Oui, depuis Torrevieja, avec livraison gratuite partout en Espagne."
           },
           {
             "question": "Combien de temps pour la livraison ?",
@@ -558,14 +558,14 @@ export const cities: CityPage[] = [
       },
       "uk": {
         "title": "Купити вино в Alicante | Georgian Royal Wine",
-        "description": "Грузинське вино з доставкою в Аліканте, Ельче, Санта-Полу і Сан-Хуан. Безкоштовно Іспанією від 1 коробки.",
+        "description": "Грузинське вино з доставкою в Аліканте, Ельче, Санта-Полу і Сан-Хуан. Безкоштовна доставка по всій Іспанії.",
         "lead": "Доставляємо грузинське вино в Аліканте, Ельче, Санта-Полу і Сан-Хуан зі складу в Торрев'єсі. Зазвичай Іспанією — 48 робочих годин.",
         "eyebrow": "Доставка в Alicante",
         "sections": [
           {
             "heading": "Доставка вина в Alicante",
             "paragraphs": [
-              "Замовлення готують у Торрев'єсі. Від 1 коробки доставка Іспанією безкоштовна. Менше коробки — вартість підтверджуємо при замовленні.",
+              "Замовлення готують у Торрев'єсі. Доставка безкоштовна по всій Іспанії.",
               "Коробка — найчастіший формат: шість пляшок зі штопором і безкоштовна доставка Іспанією."
             ]
           },
@@ -579,7 +579,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Чи доставляєте вино в Alicante?",
-            "answer": "Так. З Торрев'єхи, безкоштовно Іспанією від 1 коробки."
+            "answer": "Так, з Торрев'єхи, з безкоштовною доставкою по всій Іспанії."
           },
           {
             "question": "Скільки триває доставка?",
@@ -589,14 +589,14 @@ export const cities: CityPage[] = [
       },
       "bg": {
         "title": "Купете вино в Alicante | Georgian Royal Wine",
-        "description": "Грузинско вино с доставка до Аликанте, Елче, Санта Пола и Сан Хуан. Безплатно в Испания от 1 каса.",
+        "description": "Грузинско вино с доставка до Аликанте, Елче, Санта Пола и Сан Хуан. Безплатна доставка в цяла Испания.",
         "lead": "Доставяме грузинско вино до Аликанте, Елче, Санта Пола и Сан Хуан от склада в Торревьеха. Обичайно в Испания: 48 работни часа.",
         "eyebrow": "Доставка до Alicante",
         "sections": [
           {
             "heading": "Доставка на вино до Alicante",
             "paragraphs": [
-              "Поръчката се подготвя в Торревьеха. От 1 каса доставката в Испания е безплатна. Под една каса цената се потвърждава при поръчка.",
+              "Поръчката се подготвя в Торревьеха. Доставката е безплатна в цяла Испания.",
               "Касата е най-често поръчваният формат: шест бутилки с тирбушон и безплатна доставка в Испания."
             ]
           },
@@ -610,7 +610,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставяте ли вино до Alicante?",
-            "answer": "Да. От Торревьеха, безплатно в Испания от 1 каса."
+            "answer": "Да, от Торревьеха, с безплатна доставка в цяла Испания."
           },
           {
             "question": "Колко време отнема доставката?",
@@ -626,14 +626,14 @@ export const cities: CityPage[] = [
     "locales": {
       "es": {
         "title": "Comprar vino en Marbella | Georgian Royal Wine",
-        "description": "Vino georgiano con envío a Marbella, Puerto Banús, Estepona y San Pedro. Entrega gratis en España desde 1 caja.",
+        "description": "Vino georgiano con envío a Marbella, Puerto Banús, Estepona y San Pedro. Entrega gratis en toda España.",
         "lead": "Enviamos vino georgiano a Marbella, Puerto Banús, Estepona y San Pedro desde nuestro almacén en Torrevieja. Plazo habitual en España: 48 horas laborables.",
         "eyebrow": "Envío a Marbella",
         "sections": [
           {
             "heading": "Envío de vino a Marbella",
             "paragraphs": [
-              "El pedido se prepara en Torrevieja. A partir de 1 caja la entrega es gratuita en España. Por debajo de una caja el coste se confirma al reservar.",
+              "El pedido se prepara en Torrevieja. La entrega es gratuita en toda España.",
               "Una caja es el formato que más se pide: seis botellas con sacacorchos, y envío gratis en España."
             ]
           },
@@ -647,7 +647,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "¿Enviáis vino a Marbella?",
-            "answer": "Sí. Desde Torrevieja, con entrega gratuita en España a partir de 1 caja."
+            "answer": "Sí, desde Torrevieja, con entrega gratuita en toda España."
           },
           {
             "question": "¿Cuánto tarda el envío?",
@@ -657,14 +657,14 @@ export const cities: CityPage[] = [
       },
       "en": {
         "title": "Buy wine in Marbella | Georgian Royal Wine",
-        "description": "Georgian wine delivered to Marbella, Puerto Banús, Estepona and San Pedro. Free delivery in Spain from one box.",
+        "description": "Georgian wine delivered to Marbella, Puerto Banús, Estepona and San Pedro. Free delivery anywhere in Spain.",
         "lead": "We ship Georgian wine to Marbella, Puerto Banús, Estepona and San Pedro from our warehouse in Torrevieja. Usual Spain timing: 48 working hours.",
         "eyebrow": "Delivery to Marbella",
         "sections": [
           {
             "heading": "Wine delivery to Marbella",
             "paragraphs": [
-              "Orders are prepared in Torrevieja. From one box, delivery in Spain is free. Below one box, the cost is confirmed when you order.",
+              "Orders are prepared in Torrevieja. Delivery is free anywhere in Spain.",
               "A box is the format people order most: six bottles with a corkscrew, and free shipping in Spain."
             ]
           },
@@ -678,7 +678,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Do you deliver wine to Marbella?",
-            "answer": "Yes. From Torrevieja, with free delivery in Spain from one box."
+            "answer": "Yes, from Torrevieja, with free delivery anywhere in Spain."
           },
           {
             "question": "How long does shipping take?",
@@ -688,14 +688,14 @@ export const cities: CityPage[] = [
       },
       "ru": {
         "title": "Купить вино в Marbella | Georgian Royal Wine",
-        "description": "Грузинское вино с доставкой в Марбелью, Пуэрто-Банус, Эстепону и Сан-Педро. Бесплатно по Испании от 1 коробки.",
+        "description": "Грузинское вино с доставкой в Марбелью, Пуэрто-Банус, Эстепону и Сан-Педро. Бесплатная доставка по всей Испании.",
         "lead": "Доставляем грузинское вино в Марбелью, Пуэрто-Банус, Эстепону и Сан-Педро со склада в Торревьехе. Обычно по Испании — 48 рабочих часов.",
         "eyebrow": "Доставка в Marbella",
         "sections": [
           {
             "heading": "Доставка вина в Marbella",
             "paragraphs": [
-              "Заказ готовят в Торревьехе. От 1 коробки доставка по Испании бесплатная. Меньше коробки — стоимость подтверждаем при заказе.",
+              "Заказ готовят в Торревьехе. Доставка бесплатна по всей Испании.",
               "Коробка — самый частый формат: шесть бутылок со штопором и бесплатная доставка по Испании."
             ]
           },
@@ -709,7 +709,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставляете ли вино в Marbella?",
-            "answer": "Да. Из Торревьехи, бесплатно по Испании от 1 коробки."
+            "answer": "Да, из Торревьехи, с бесплатной доставкой по всей Испании."
           },
           {
             "question": "Сколько идёт доставка?",
@@ -719,14 +719,14 @@ export const cities: CityPage[] = [
       },
       "fr": {
         "title": "Acheter du vin à Marbella | Georgian Royal Wine",
-        "description": "Vin géorgien livré à Marbella, Puerto Banús, Estepona et San Pedro. Livraison gratuite en Espagne dès 1 caisse.",
+        "description": "Vin géorgien livré à Marbella, Puerto Banús, Estepona et San Pedro. Livraison gratuite partout en Espagne.",
         "lead": "Nous livrons du vin géorgien à Marbella, Puerto Banús, Estepona et San Pedro depuis notre entrepôt à Torrevieja. Délai habituel en Espagne : 48 h ouvrées.",
         "eyebrow": "Livraison à Marbella",
         "sections": [
           {
             "heading": "Livraison de vin à Marbella",
             "paragraphs": [
-              "La commande est préparée à Torrevieja. Dès 1 caisse, livraison gratuite en Espagne. En dessous d'une caisse, le coût est confirmé à la commande.",
+              "La commande est préparée à Torrevieja. La livraison est gratuite partout en Espagne.",
               "La caisse est le format le plus demandé : six bouteilles avec tire-bouchon et livraison gratuite en Espagne."
             ]
           },
@@ -740,7 +740,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Livrez-vous du vin à Marbella ?",
-            "answer": "Oui. Depuis Torrevieja, livraison gratuite en Espagne dès 1 caisse."
+            "answer": "Oui, depuis Torrevieja, avec livraison gratuite partout en Espagne."
           },
           {
             "question": "Combien de temps pour la livraison ?",
@@ -750,14 +750,14 @@ export const cities: CityPage[] = [
       },
       "uk": {
         "title": "Купити вино в Marbella | Georgian Royal Wine",
-        "description": "Грузинське вино з доставкою в Марбелью, Пуерто-Банус, Естепону і Сан-Педро. Безкоштовно Іспанією від 1 коробки.",
+        "description": "Грузинське вино з доставкою в Марбелью, Пуерто-Банус, Естепону і Сан-Педро. Безкоштовна доставка по всій Іспанії.",
         "lead": "Доставляємо грузинське вино в Марбелью, Пуерто-Банус, Естепону і Сан-Педро зі складу в Торрев'єсі. Зазвичай Іспанією — 48 робочих годин.",
         "eyebrow": "Доставка в Marbella",
         "sections": [
           {
             "heading": "Доставка вина в Marbella",
             "paragraphs": [
-              "Замовлення готують у Торрев'єсі. Від 1 коробки доставка Іспанією безкоштовна. Менше коробки — вартість підтверджуємо при замовленні.",
+              "Замовлення готують у Торрев'єсі. Доставка безкоштовна по всій Іспанії.",
               "Коробка — найчастіший формат: шість пляшок зі штопором і безкоштовна доставка Іспанією."
             ]
           },
@@ -771,7 +771,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Чи доставляєте вино в Marbella?",
-            "answer": "Так. З Торрев'єхи, безкоштовно Іспанією від 1 коробки."
+            "answer": "Так, з Торрев'єхи, з безкоштовною доставкою по всій Іспанії."
           },
           {
             "question": "Скільки триває доставка?",
@@ -781,14 +781,14 @@ export const cities: CityPage[] = [
       },
       "bg": {
         "title": "Купете вино в Marbella | Georgian Royal Wine",
-        "description": "Грузинско вино с доставка до Марбеля, Пуерто Банус, Естепона и Сан Педро. Безплатно в Испания от 1 каса.",
+        "description": "Грузинско вино с доставка до Марбеля, Пуерто Банус, Естепона и Сан Педро. Безплатна доставка в цяла Испания.",
         "lead": "Доставяме грузинско вино до Марбеля, Пуерто Банус, Естепона и Сан Педро от склада в Торревьеха. Обичайно в Испания: 48 работни часа.",
         "eyebrow": "Доставка до Marbella",
         "sections": [
           {
             "heading": "Доставка на вино до Marbella",
             "paragraphs": [
-              "Поръчката се подготвя в Торревьеха. От 1 каса доставката в Испания е безплатна. Под една каса цената се потвърждава при поръчка.",
+              "Поръчката се подготвя в Торревьеха. Доставката е безплатна в цяла Испания.",
               "Касата е най-често поръчваният формат: шест бутилки с тирбушон и безплатна доставка в Испания."
             ]
           },
@@ -802,7 +802,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставяте ли вино до Marbella?",
-            "answer": "Да. От Торревьеха, безплатно в Испания от 1 каса."
+            "answer": "Да, от Торревьеха, с безплатна доставка в цяла Испания."
           },
           {
             "question": "Колко време отнема доставката?",
@@ -818,14 +818,14 @@ export const cities: CityPage[] = [
     "locales": {
       "es": {
         "title": "Comprar vino en Madrid | Georgian Royal Wine",
-        "description": "Vino georgiano con envío a Madrid, Chamberí, Salamanca, Tetuán, Las Rozas y Alcobendas. Entrega gratis en España desde 1 caja.",
+        "description": "Vino georgiano con envío a Madrid, Chamberí, Salamanca, Tetuán, Las Rozas y Alcobendas. Entrega gratis en toda España.",
         "lead": "Enviamos vino georgiano a Madrid, Chamberí, Salamanca, Tetuán, Las Rozas y Alcobendas desde nuestro almacén en Torrevieja. Plazo habitual en España: 48 horas laborables.",
         "eyebrow": "Envío a Madrid",
         "sections": [
           {
             "heading": "Envío de vino a Madrid",
             "paragraphs": [
-              "El pedido se prepara en Torrevieja. A partir de 1 caja la entrega es gratuita en España. Por debajo de una caja el coste se confirma al reservar.",
+              "El pedido se prepara en Torrevieja. La entrega es gratuita en toda España.",
               "Una caja es el formato que más se pide: seis botellas con sacacorchos, y envío gratis en España."
             ]
           },
@@ -839,7 +839,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "¿Enviáis vino a Madrid?",
-            "answer": "Sí. Desde Torrevieja, con entrega gratuita en España a partir de 1 caja."
+            "answer": "Sí, desde Torrevieja, con entrega gratuita en toda España."
           },
           {
             "question": "¿Cuánto tarda el envío?",
@@ -849,14 +849,14 @@ export const cities: CityPage[] = [
       },
       "en": {
         "title": "Buy wine in Madrid | Georgian Royal Wine",
-        "description": "Georgian wine delivered to Madrid, Chamberí, Salamanca, Tetuán, Las Rozas and Alcobendas. Free delivery in Spain from one box.",
+        "description": "Georgian wine delivered to Madrid, Chamberí, Salamanca, Tetuán, Las Rozas and Alcobendas. Free delivery anywhere in Spain.",
         "lead": "We ship Georgian wine to Madrid, Chamberí, Salamanca, Tetuán, Las Rozas and Alcobendas from our warehouse in Torrevieja. Usual Spain timing: 48 working hours.",
         "eyebrow": "Delivery to Madrid",
         "sections": [
           {
             "heading": "Wine delivery to Madrid",
             "paragraphs": [
-              "Orders are prepared in Torrevieja. From one box, delivery in Spain is free. Below one box, the cost is confirmed when you order.",
+              "Orders are prepared in Torrevieja. Delivery is free anywhere in Spain.",
               "A box is the format people order most: six bottles with a corkscrew, and free shipping in Spain."
             ]
           },
@@ -870,7 +870,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Do you deliver wine to Madrid?",
-            "answer": "Yes. From Torrevieja, with free delivery in Spain from one box."
+            "answer": "Yes, from Torrevieja, with free delivery anywhere in Spain."
           },
           {
             "question": "How long does shipping take?",
@@ -880,14 +880,14 @@ export const cities: CityPage[] = [
       },
       "ru": {
         "title": "Купить вино в Madrid | Georgian Royal Wine",
-        "description": "Грузинское вино с доставкой в Мадрид, Чамбери, Саламанку, Тетуан, Лас-Росас и Алькобендас. Бесплатно по Испании от 1 коробки.",
+        "description": "Грузинское вино с доставкой в Мадрид, Чамбери, Саламанку, Тетуан, Лас-Росас и Алькобендас. Бесплатная доставка по всей Испании.",
         "lead": "Доставляем грузинское вино в Мадрид, Чамбери, Саламанку, Тетуан, Лас-Росас и Алькобендас со склада в Торревьехе. Обычно по Испании — 48 рабочих часов.",
         "eyebrow": "Доставка в Madrid",
         "sections": [
           {
             "heading": "Доставка вина в Madrid",
             "paragraphs": [
-              "Заказ готовят в Торревьехе. От 1 коробки доставка по Испании бесплатная. Меньше коробки — стоимость подтверждаем при заказе.",
+              "Заказ готовят в Торревьехе. Доставка бесплатна по всей Испании.",
               "Коробка — самый частый формат: шесть бутылок со штопором и бесплатная доставка по Испании."
             ]
           },
@@ -901,7 +901,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставляете ли вино в Madrid?",
-            "answer": "Да. Из Торревьехи, бесплатно по Испании от 1 коробки."
+            "answer": "Да, из Торревьехи, с бесплатной доставкой по всей Испании."
           },
           {
             "question": "Сколько идёт доставка?",
@@ -911,14 +911,14 @@ export const cities: CityPage[] = [
       },
       "fr": {
         "title": "Acheter du vin à Madrid | Georgian Royal Wine",
-        "description": "Vin géorgien livré à Madrid, Chamberí, Salamanca, Tetuán, Las Rozas et Alcobendas. Livraison gratuite en Espagne dès 1 caisse.",
+        "description": "Vin géorgien livré à Madrid, Chamberí, Salamanca, Tetuán, Las Rozas et Alcobendas. Livraison gratuite partout en Espagne.",
         "lead": "Nous livrons du vin géorgien à Madrid, Chamberí, Salamanca, Tetuán, Las Rozas et Alcobendas depuis notre entrepôt à Torrevieja. Délai habituel en Espagne : 48 h ouvrées.",
         "eyebrow": "Livraison à Madrid",
         "sections": [
           {
             "heading": "Livraison de vin à Madrid",
             "paragraphs": [
-              "La commande est préparée à Torrevieja. Dès 1 caisse, livraison gratuite en Espagne. En dessous d'une caisse, le coût est confirmé à la commande.",
+              "La commande est préparée à Torrevieja. La livraison est gratuite partout en Espagne.",
               "La caisse est le format le plus demandé : six bouteilles avec tire-bouchon et livraison gratuite en Espagne."
             ]
           },
@@ -932,7 +932,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Livrez-vous du vin à Madrid ?",
-            "answer": "Oui. Depuis Torrevieja, livraison gratuite en Espagne dès 1 caisse."
+            "answer": "Oui, depuis Torrevieja, avec livraison gratuite partout en Espagne."
           },
           {
             "question": "Combien de temps pour la livraison ?",
@@ -942,14 +942,14 @@ export const cities: CityPage[] = [
       },
       "uk": {
         "title": "Купити вино в Madrid | Georgian Royal Wine",
-        "description": "Грузинське вино з доставкою в Мадрид, Чамбері, Саламанку, Тетуан, Лас-Росас і Алькобендас. Безкоштовно Іспанією від 1 коробки.",
+        "description": "Грузинське вино з доставкою в Мадрид, Чамбері, Саламанку, Тетуан, Лас-Росас і Алькобендас. Безкоштовна доставка по всій Іспанії.",
         "lead": "Доставляємо грузинське вино в Мадрид, Чамбері, Саламанку, Тетуан, Лас-Росас і Алькобендас зі складу в Торрев'єсі. Зазвичай Іспанією — 48 робочих годин.",
         "eyebrow": "Доставка в Madrid",
         "sections": [
           {
             "heading": "Доставка вина в Madrid",
             "paragraphs": [
-              "Замовлення готують у Торрев'єсі. Від 1 коробки доставка Іспанією безкоштовна. Менше коробки — вартість підтверджуємо при замовленні.",
+              "Замовлення готують у Торрев'єсі. Доставка безкоштовна по всій Іспанії.",
               "Коробка — найчастіший формат: шість пляшок зі штопором і безкоштовна доставка Іспанією."
             ]
           },
@@ -963,7 +963,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Чи доставляєте вино в Madrid?",
-            "answer": "Так. З Торрев'єхи, безкоштовно Іспанією від 1 коробки."
+            "answer": "Так, з Торрев'єхи, з безкоштовною доставкою по всій Іспанії."
           },
           {
             "question": "Скільки триває доставка?",
@@ -973,14 +973,14 @@ export const cities: CityPage[] = [
       },
       "bg": {
         "title": "Купете вино в Madrid | Georgian Royal Wine",
-        "description": "Грузинско вино с доставка до Мадрид, Чамбери, Саламанка, Тетуан, Лас Росас и Алкобендас. Безплатно в Испания от 1 каса.",
+        "description": "Грузинско вино с доставка до Мадрид, Чамбери, Саламанка, Тетуан, Лас Росас и Алкобендас. Безплатна доставка в цяла Испания.",
         "lead": "Доставяме грузинско вино до Мадрид, Чамбери, Саламанка, Тетуан, Лас Росас и Алкобендас от склада в Торревьеха. Обичайно в Испания: 48 работни часа.",
         "eyebrow": "Доставка до Madrid",
         "sections": [
           {
             "heading": "Доставка на вино до Madrid",
             "paragraphs": [
-              "Поръчката се подготвя в Торревьеха. От 1 каса доставката в Испания е безплатна. Под една каса цената се потвърждава при поръчка.",
+              "Поръчката се подготвя в Торревьеха. Доставката е безплатна в цяла Испания.",
               "Касата е най-често поръчваният формат: шест бутилки с тирбушон и безплатна доставка в Испания."
             ]
           },
@@ -994,7 +994,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставяте ли вино до Madrid?",
-            "answer": "Да. От Торревьеха, безплатно в Испания от 1 каса."
+            "answer": "Да, от Торревьеха, с безплатна доставка в цяла Испания."
           },
           {
             "question": "Колко време отнема доставката?",
@@ -1010,14 +1010,14 @@ export const cities: CityPage[] = [
     "locales": {
       "es": {
         "title": "Comprar vino en Barcelona | Georgian Royal Wine",
-        "description": "Vino georgiano con envío a Barcelona, Hospitalet, Badalona y el Maresme. Entrega gratis en España desde 1 caja.",
+        "description": "Vino georgiano con envío a Barcelona, Hospitalet, Badalona y el Maresme. Entrega gratis en toda España.",
         "lead": "Enviamos vino georgiano a Barcelona, Hospitalet, Badalona y el Maresme desde nuestro almacén en Torrevieja. Plazo habitual en España: 48 horas laborables.",
         "eyebrow": "Envío a Barcelona",
         "sections": [
           {
             "heading": "Envío de vino a Barcelona",
             "paragraphs": [
-              "El pedido se prepara en Torrevieja. A partir de 1 caja la entrega es gratuita en España. Por debajo de una caja el coste se confirma al reservar.",
+              "El pedido se prepara en Torrevieja. La entrega es gratuita en toda España.",
               "Una caja es el formato que más se pide: seis botellas con sacacorchos, y envío gratis en España."
             ]
           },
@@ -1031,7 +1031,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "¿Enviáis vino a Barcelona?",
-            "answer": "Sí. Desde Torrevieja, con entrega gratuita en España a partir de 1 caja."
+            "answer": "Sí, desde Torrevieja, con entrega gratuita en toda España."
           },
           {
             "question": "¿Cuánto tarda el envío?",
@@ -1041,14 +1041,14 @@ export const cities: CityPage[] = [
       },
       "en": {
         "title": "Buy wine in Barcelona | Georgian Royal Wine",
-        "description": "Georgian wine delivered to Barcelona, Hospitalet, Badalona and the Maresme. Free delivery in Spain from one box.",
+        "description": "Georgian wine delivered to Barcelona, Hospitalet, Badalona and the Maresme. Free delivery anywhere in Spain.",
         "lead": "We ship Georgian wine to Barcelona, Hospitalet, Badalona and the Maresme from our warehouse in Torrevieja. Usual Spain timing: 48 working hours.",
         "eyebrow": "Delivery to Barcelona",
         "sections": [
           {
             "heading": "Wine delivery to Barcelona",
             "paragraphs": [
-              "Orders are prepared in Torrevieja. From one box, delivery in Spain is free. Below one box, the cost is confirmed when you order.",
+              "Orders are prepared in Torrevieja. Delivery is free anywhere in Spain.",
               "A box is the format people order most: six bottles with a corkscrew, and free shipping in Spain."
             ]
           },
@@ -1062,7 +1062,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Do you deliver wine to Barcelona?",
-            "answer": "Yes. From Torrevieja, with free delivery in Spain from one box."
+            "answer": "Yes, from Torrevieja, with free delivery anywhere in Spain."
           },
           {
             "question": "How long does shipping take?",
@@ -1072,14 +1072,14 @@ export const cities: CityPage[] = [
       },
       "ru": {
         "title": "Купить вино в Barcelona | Georgian Royal Wine",
-        "description": "Грузинское вино с доставкой в Барселону, Оспиталет, Бадалону и Маресме. Бесплатно по Испании от 1 коробки.",
+        "description": "Грузинское вино с доставкой в Барселону, Оспиталет, Бадалону и Маресме. Бесплатная доставка по всей Испании.",
         "lead": "Доставляем грузинское вино в Барселону, Оспиталет, Бадалону и Маресме со склада в Торревьехе. Обычно по Испании — 48 рабочих часов.",
         "eyebrow": "Доставка в Barcelona",
         "sections": [
           {
             "heading": "Доставка вина в Barcelona",
             "paragraphs": [
-              "Заказ готовят в Торревьехе. От 1 коробки доставка по Испании бесплатная. Меньше коробки — стоимость подтверждаем при заказе.",
+              "Заказ готовят в Торревьехе. Доставка бесплатна по всей Испании.",
               "Коробка — самый частый формат: шесть бутылок со штопором и бесплатная доставка по Испании."
             ]
           },
@@ -1093,7 +1093,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставляете ли вино в Barcelona?",
-            "answer": "Да. Из Торревьехи, бесплатно по Испании от 1 коробки."
+            "answer": "Да, из Торревьехи, с бесплатной доставкой по всей Испании."
           },
           {
             "question": "Сколько идёт доставка?",
@@ -1103,14 +1103,14 @@ export const cities: CityPage[] = [
       },
       "fr": {
         "title": "Acheter du vin à Barcelona | Georgian Royal Wine",
-        "description": "Vin géorgien livré à Barcelone, Hospitalet, Badalone et le Maresme. Livraison gratuite en Espagne dès 1 caisse.",
+        "description": "Vin géorgien livré à Barcelone, Hospitalet, Badalone et le Maresme. Livraison gratuite partout en Espagne.",
         "lead": "Nous livrons du vin géorgien à Barcelone, Hospitalet, Badalone et le Maresme depuis notre entrepôt à Torrevieja. Délai habituel en Espagne : 48 h ouvrées.",
         "eyebrow": "Livraison à Barcelona",
         "sections": [
           {
             "heading": "Livraison de vin à Barcelona",
             "paragraphs": [
-              "La commande est préparée à Torrevieja. Dès 1 caisse, livraison gratuite en Espagne. En dessous d'une caisse, le coût est confirmé à la commande.",
+              "La commande est préparée à Torrevieja. La livraison est gratuite partout en Espagne.",
               "La caisse est le format le plus demandé : six bouteilles avec tire-bouchon et livraison gratuite en Espagne."
             ]
           },
@@ -1124,7 +1124,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Livrez-vous du vin à Barcelona ?",
-            "answer": "Oui. Depuis Torrevieja, livraison gratuite en Espagne dès 1 caisse."
+            "answer": "Oui, depuis Torrevieja, avec livraison gratuite partout en Espagne."
           },
           {
             "question": "Combien de temps pour la livraison ?",
@@ -1134,14 +1134,14 @@ export const cities: CityPage[] = [
       },
       "uk": {
         "title": "Купити вино в Barcelona | Georgian Royal Wine",
-        "description": "Грузинське вино з доставкою в Барселону, Оспіталет, Бадалону і Маресме. Безкоштовно Іспанією від 1 коробки.",
+        "description": "Грузинське вино з доставкою в Барселону, Оспіталет, Бадалону і Маресме. Безкоштовна доставка по всій Іспанії.",
         "lead": "Доставляємо грузинське вино в Барселону, Оспіталет, Бадалону і Маресме зі складу в Торрев'єсі. Зазвичай Іспанією — 48 робочих годин.",
         "eyebrow": "Доставка в Barcelona",
         "sections": [
           {
             "heading": "Доставка вина в Barcelona",
             "paragraphs": [
-              "Замовлення готують у Торрев'єсі. Від 1 коробки доставка Іспанією безкоштовна. Менше коробки — вартість підтверджуємо при замовленні.",
+              "Замовлення готують у Торрев'єсі. Доставка безкоштовна по всій Іспанії.",
               "Коробка — найчастіший формат: шість пляшок зі штопором і безкоштовна доставка Іспанією."
             ]
           },
@@ -1155,7 +1155,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Чи доставляєте вино в Barcelona?",
-            "answer": "Так. З Торрев'єхи, безкоштовно Іспанією від 1 коробки."
+            "answer": "Так, з Торрев'єхи, з безкоштовною доставкою по всій Іспанії."
           },
           {
             "question": "Скільки триває доставка?",
@@ -1165,14 +1165,14 @@ export const cities: CityPage[] = [
       },
       "bg": {
         "title": "Купете вино в Barcelona | Georgian Royal Wine",
-        "description": "Грузинско вино с доставка до Барселона, Хоспиталет, Бадалона и Маресме. Безплатно в Испания от 1 каса.",
+        "description": "Грузинско вино с доставка до Барселона, Хоспиталет, Бадалона и Маресме. Безплатна доставка в цяла Испания.",
         "lead": "Доставяме грузинско вино до Барселона, Хоспиталет, Бадалона и Маресме от склада в Торревьеха. Обичайно в Испания: 48 работни часа.",
         "eyebrow": "Доставка до Barcelona",
         "sections": [
           {
             "heading": "Доставка на вино до Barcelona",
             "paragraphs": [
-              "Поръчката се подготвя в Торревьеха. От 1 каса доставката в Испания е безплатна. Под една каса цената се потвърждава при поръчка.",
+              "Поръчката се подготвя в Торревьеха. Доставката е безплатна в цяла Испания.",
               "Касата е най-често поръчваният формат: шест бутилки с тирбушон и безплатна доставка в Испания."
             ]
           },
@@ -1186,7 +1186,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставяте ли вино до Barcelona?",
-            "answer": "Да. От Торревьеха, безплатно в Испания от 1 каса."
+            "answer": "Да, от Торревьеха, с безплатна доставка в цяла Испания."
           },
           {
             "question": "Колко време отнема доставката?",
@@ -1202,14 +1202,14 @@ export const cities: CityPage[] = [
     "locales": {
       "es": {
         "title": "Comprar vino en Valencia | Georgian Royal Wine",
-        "description": "Vino georgiano con envío a Valencia, Torrent, Paterna y Gandía. Entrega gratis en España desde 1 caja.",
+        "description": "Vino georgiano con envío a Valencia, Torrent, Paterna y Gandía. Entrega gratis en toda España.",
         "lead": "Enviamos vino georgiano a Valencia, Torrent, Paterna y Gandía desde nuestro almacén en Torrevieja. Plazo habitual en España: 48 horas laborables.",
         "eyebrow": "Envío a Valencia",
         "sections": [
           {
             "heading": "Envío de vino a Valencia",
             "paragraphs": [
-              "El pedido se prepara en Torrevieja. A partir de 1 caja la entrega es gratuita en España. Por debajo de una caja el coste se confirma al reservar.",
+              "El pedido se prepara en Torrevieja. La entrega es gratuita en toda España.",
               "Una caja es el formato que más se pide: seis botellas con sacacorchos, y envío gratis en España."
             ]
           },
@@ -1223,7 +1223,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "¿Enviáis vino a Valencia?",
-            "answer": "Sí. Desde Torrevieja, con entrega gratuita en España a partir de 1 caja."
+            "answer": "Sí, desde Torrevieja, con entrega gratuita en toda España."
           },
           {
             "question": "¿Cuánto tarda el envío?",
@@ -1233,14 +1233,14 @@ export const cities: CityPage[] = [
       },
       "en": {
         "title": "Buy wine in Valencia | Georgian Royal Wine",
-        "description": "Georgian wine delivered to Valencia, Torrent, Paterna and Gandía. Free delivery in Spain from one box.",
+        "description": "Georgian wine delivered to Valencia, Torrent, Paterna and Gandía. Free delivery anywhere in Spain.",
         "lead": "We ship Georgian wine to Valencia, Torrent, Paterna and Gandía from our warehouse in Torrevieja. Usual Spain timing: 48 working hours.",
         "eyebrow": "Delivery to Valencia",
         "sections": [
           {
             "heading": "Wine delivery to Valencia",
             "paragraphs": [
-              "Orders are prepared in Torrevieja. From one box, delivery in Spain is free. Below one box, the cost is confirmed when you order.",
+              "Orders are prepared in Torrevieja. Delivery is free anywhere in Spain.",
               "A box is the format people order most: six bottles with a corkscrew, and free shipping in Spain."
             ]
           },
@@ -1254,7 +1254,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Do you deliver wine to Valencia?",
-            "answer": "Yes. From Torrevieja, with free delivery in Spain from one box."
+            "answer": "Yes, from Torrevieja, with free delivery anywhere in Spain."
           },
           {
             "question": "How long does shipping take?",
@@ -1264,14 +1264,14 @@ export const cities: CityPage[] = [
       },
       "ru": {
         "title": "Купить вино в Valencia | Georgian Royal Wine",
-        "description": "Грузинское вино с доставкой в Валенсию, Торрент, Патерну и Гандию. Бесплатно по Испании от 1 коробки.",
+        "description": "Грузинское вино с доставкой в Валенсию, Торрент, Патерну и Гандию. Бесплатная доставка по всей Испании.",
         "lead": "Доставляем грузинское вино в Валенсию, Торрент, Патерну и Гандию со склада в Торревьехе. Обычно по Испании — 48 рабочих часов.",
         "eyebrow": "Доставка в Valencia",
         "sections": [
           {
             "heading": "Доставка вина в Valencia",
             "paragraphs": [
-              "Заказ готовят в Торревьехе. От 1 коробки доставка по Испании бесплатная. Меньше коробки — стоимость подтверждаем при заказе.",
+              "Заказ готовят в Торревьехе. Доставка бесплатна по всей Испании.",
               "Коробка — самый частый формат: шесть бутылок со штопором и бесплатная доставка по Испании."
             ]
           },
@@ -1285,7 +1285,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставляете ли вино в Valencia?",
-            "answer": "Да. Из Торревьехи, бесплатно по Испании от 1 коробки."
+            "answer": "Да, из Торревьехи, с бесплатной доставкой по всей Испании."
           },
           {
             "question": "Сколько идёт доставка?",
@@ -1295,14 +1295,14 @@ export const cities: CityPage[] = [
       },
       "fr": {
         "title": "Acheter du vin à Valencia | Georgian Royal Wine",
-        "description": "Vin géorgien livré à Valence, Torrent, Paterna et Gandía. Livraison gratuite en Espagne dès 1 caisse.",
+        "description": "Vin géorgien livré à Valence, Torrent, Paterna et Gandía. Livraison gratuite partout en Espagne.",
         "lead": "Nous livrons du vin géorgien à Valence, Torrent, Paterna et Gandía depuis notre entrepôt à Torrevieja. Délai habituel en Espagne : 48 h ouvrées.",
         "eyebrow": "Livraison à Valencia",
         "sections": [
           {
             "heading": "Livraison de vin à Valencia",
             "paragraphs": [
-              "La commande est préparée à Torrevieja. Dès 1 caisse, livraison gratuite en Espagne. En dessous d'une caisse, le coût est confirmé à la commande.",
+              "La commande est préparée à Torrevieja. La livraison est gratuite partout en Espagne.",
               "La caisse est le format le plus demandé : six bouteilles avec tire-bouchon et livraison gratuite en Espagne."
             ]
           },
@@ -1316,7 +1316,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Livrez-vous du vin à Valencia ?",
-            "answer": "Oui. Depuis Torrevieja, livraison gratuite en Espagne dès 1 caisse."
+            "answer": "Oui, depuis Torrevieja, avec livraison gratuite partout en Espagne."
           },
           {
             "question": "Combien de temps pour la livraison ?",
@@ -1326,14 +1326,14 @@ export const cities: CityPage[] = [
       },
       "uk": {
         "title": "Купити вино в Valencia | Georgian Royal Wine",
-        "description": "Грузинське вино з доставкою в Валенсію, Торрент, Патерну і Гандію. Безкоштовно Іспанією від 1 коробки.",
+        "description": "Грузинське вино з доставкою в Валенсію, Торрент, Патерну і Гандію. Безкоштовна доставка по всій Іспанії.",
         "lead": "Доставляємо грузинське вино в Валенсію, Торрент, Патерну і Гандію зі складу в Торрев'єсі. Зазвичай Іспанією — 48 робочих годин.",
         "eyebrow": "Доставка в Valencia",
         "sections": [
           {
             "heading": "Доставка вина в Valencia",
             "paragraphs": [
-              "Замовлення готують у Торрев'єсі. Від 1 коробки доставка Іспанією безкоштовна. Менше коробки — вартість підтверджуємо при замовленні.",
+              "Замовлення готують у Торрев'єсі. Доставка безкоштовна по всій Іспанії.",
               "Коробка — найчастіший формат: шість пляшок зі штопором і безкоштовна доставка Іспанією."
             ]
           },
@@ -1347,7 +1347,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Чи доставляєте вино в Valencia?",
-            "answer": "Так. З Торрев'єхи, безкоштовно Іспанією від 1 коробки."
+            "answer": "Так, з Торрев'єхи, з безкоштовною доставкою по всій Іспанії."
           },
           {
             "question": "Скільки триває доставка?",
@@ -1357,14 +1357,14 @@ export const cities: CityPage[] = [
       },
       "bg": {
         "title": "Купете вино в Valencia | Georgian Royal Wine",
-        "description": "Грузинско вино с доставка до Валенсия, Торент, Патерна и Гандия. Безплатно в Испания от 1 каса.",
+        "description": "Грузинско вино с доставка до Валенсия, Торент, Патерна и Гандия. Безплатна доставка в цяла Испания.",
         "lead": "Доставяме грузинско вино до Валенсия, Торент, Патерна и Гандия от склада в Торревьеха. Обичайно в Испания: 48 работни часа.",
         "eyebrow": "Доставка до Valencia",
         "sections": [
           {
             "heading": "Доставка на вино до Valencia",
             "paragraphs": [
-              "Поръчката се подготвя в Торревьеха. От 1 каса доставката в Испания е безплатна. Под една каса цената се потвърждава при поръчка.",
+              "Поръчката се подготвя в Торревьеха. Доставката е безплатна в цяла Испания.",
               "Касата е най-често поръчваният формат: шест бутилки с тирбушон и безплатна доставка в Испания."
             ]
           },
@@ -1378,7 +1378,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставяте ли вино до Valencia?",
-            "answer": "Да. От Торревьеха, безплатно в Испания от 1 каса."
+            "answer": "Да, от Торревьеха, с безплатна доставка в цяла Испания."
           },
           {
             "question": "Колко време отнема доставката?",
@@ -1394,14 +1394,14 @@ export const cities: CityPage[] = [
     "locales": {
       "es": {
         "title": "Vino blanco online en Málaga | Georgian Royal Wine",
-        "description": "Compra vino blanco y tinto online en Málaga, con envío a Torremolinos, Fuengirola y Benalmádena. Entrega gratis en España desde 1 caja.",
+        "description": "Compra vino blanco y tinto online en Málaga, con envío a Torremolinos, Fuengirola y Benalmádena. Entrega gratis en toda España.",
         "lead": "Enviamos vino georgiano a Málaga, Torremolinos, Fuengirola y Benalmádena desde nuestro almacén en Torrevieja. Plazo habitual en España: 48 horas laborables.",
         "eyebrow": "Envío a Málaga",
         "sections": [
           {
             "heading": "Envío de vino a Málaga",
             "paragraphs": [
-              "El pedido se prepara en Torrevieja. A partir de 1 caja la entrega es gratuita en España. Por debajo de una caja el coste se confirma al reservar.",
+              "El pedido se prepara en Torrevieja. La entrega es gratuita en toda España.",
               "Una caja es el formato que más se pide: seis botellas con sacacorchos, y envío gratis en España."
             ]
           },
@@ -1415,7 +1415,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "¿Enviáis vino a Málaga?",
-            "answer": "Sí. Desde Torrevieja, con entrega gratuita en España a partir de 1 caja."
+            "answer": "Sí, desde Torrevieja, con entrega gratuita en toda España."
           },
           {
             "question": "¿Cuánto tarda el envío?",
@@ -1425,14 +1425,14 @@ export const cities: CityPage[] = [
       },
       "en": {
         "title": "Buy wine in Málaga | Georgian Royal Wine",
-        "description": "Georgian wine delivered to Málaga, Torremolinos, Fuengirola and Benalmádena. Free delivery in Spain from one box.",
+        "description": "Georgian wine delivered to Málaga, Torremolinos, Fuengirola and Benalmádena. Free delivery anywhere in Spain.",
         "lead": "We ship Georgian wine to Málaga, Torremolinos, Fuengirola and Benalmádena from our warehouse in Torrevieja. Usual Spain timing: 48 working hours.",
         "eyebrow": "Delivery to Málaga",
         "sections": [
           {
             "heading": "Wine delivery to Málaga",
             "paragraphs": [
-              "Orders are prepared in Torrevieja. From one box, delivery in Spain is free. Below one box, the cost is confirmed when you order.",
+              "Orders are prepared in Torrevieja. Delivery is free anywhere in Spain.",
               "A box is the format people order most: six bottles with a corkscrew, and free shipping in Spain."
             ]
           },
@@ -1446,7 +1446,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Do you deliver wine to Málaga?",
-            "answer": "Yes. From Torrevieja, with free delivery in Spain from one box."
+            "answer": "Yes, from Torrevieja, with free delivery anywhere in Spain."
           },
           {
             "question": "How long does shipping take?",
@@ -1456,14 +1456,14 @@ export const cities: CityPage[] = [
       },
       "ru": {
         "title": "Купить вино в Málaga | Georgian Royal Wine",
-        "description": "Грузинское вино с доставкой в Малагу, Торремолинос, Фуэнхиролу и Бенальмадену. Бесплатно по Испании от 1 коробки.",
+        "description": "Грузинское вино с доставкой в Малагу, Торремолинос, Фуэнхиролу и Бенальмадену. Бесплатная доставка по всей Испании.",
         "lead": "Доставляем грузинское вино в Малагу, Торремолинос, Фуэнхиролу и Бенальмадену со склада в Торревьехе. Обычно по Испании — 48 рабочих часов.",
         "eyebrow": "Доставка в Málaga",
         "sections": [
           {
             "heading": "Доставка вина в Málaga",
             "paragraphs": [
-              "Заказ готовят в Торревьехе. От 1 коробки доставка по Испании бесплатная. Меньше коробки — стоимость подтверждаем при заказе.",
+              "Заказ готовят в Торревьехе. Доставка бесплатна по всей Испании.",
               "Коробка — самый частый формат: шесть бутылок со штопором и бесплатная доставка по Испании."
             ]
           },
@@ -1477,7 +1477,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставляете ли вино в Málaga?",
-            "answer": "Да. Из Торревьехи, бесплатно по Испании от 1 коробки."
+            "answer": "Да, из Торревьехи, с бесплатной доставкой по всей Испании."
           },
           {
             "question": "Сколько идёт доставка?",
@@ -1487,14 +1487,14 @@ export const cities: CityPage[] = [
       },
       "fr": {
         "title": "Acheter du vin à Málaga | Georgian Royal Wine",
-        "description": "Vin géorgien livré à Malaga, Torremolinos, Fuengirola et Benalmádena. Livraison gratuite en Espagne dès 1 caisse.",
+        "description": "Vin géorgien livré à Malaga, Torremolinos, Fuengirola et Benalmádena. Livraison gratuite partout en Espagne.",
         "lead": "Nous livrons du vin géorgien à Malaga, Torremolinos, Fuengirola et Benalmádena depuis notre entrepôt à Torrevieja. Délai habituel en Espagne : 48 h ouvrées.",
         "eyebrow": "Livraison à Málaga",
         "sections": [
           {
             "heading": "Livraison de vin à Málaga",
             "paragraphs": [
-              "La commande est préparée à Torrevieja. Dès 1 caisse, livraison gratuite en Espagne. En dessous d'une caisse, le coût est confirmé à la commande.",
+              "La commande est préparée à Torrevieja. La livraison est gratuite partout en Espagne.",
               "La caisse est le format le plus demandé : six bouteilles avec tire-bouchon et livraison gratuite en Espagne."
             ]
           },
@@ -1508,7 +1508,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Livrez-vous du vin à Málaga ?",
-            "answer": "Oui. Depuis Torrevieja, livraison gratuite en Espagne dès 1 caisse."
+            "answer": "Oui, depuis Torrevieja, avec livraison gratuite partout en Espagne."
           },
           {
             "question": "Combien de temps pour la livraison ?",
@@ -1518,14 +1518,14 @@ export const cities: CityPage[] = [
       },
       "uk": {
         "title": "Купити вино в Málaga | Georgian Royal Wine",
-        "description": "Грузинське вино з доставкою в Малагу, Торремолінос, Фуенхіролу і Бенальмадену. Безкоштовно Іспанією від 1 коробки.",
+        "description": "Грузинське вино з доставкою в Малагу, Торремолінос, Фуенхіролу і Бенальмадену. Безкоштовна доставка по всій Іспанії.",
         "lead": "Доставляємо грузинське вино в Малагу, Торремолінос, Фуенхіролу і Бенальмадену зі складу в Торрев'єсі. Зазвичай Іспанією — 48 робочих годин.",
         "eyebrow": "Доставка в Málaga",
         "sections": [
           {
             "heading": "Доставка вина в Málaga",
             "paragraphs": [
-              "Замовлення готують у Торрев'єсі. Від 1 коробки доставка Іспанією безкоштовна. Менше коробки — вартість підтверджуємо при замовленні.",
+              "Замовлення готують у Торрев'єсі. Доставка безкоштовна по всій Іспанії.",
               "Коробка — найчастіший формат: шість пляшок зі штопором і безкоштовна доставка Іспанією."
             ]
           },
@@ -1539,7 +1539,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Чи доставляєте вино в Málaga?",
-            "answer": "Так. З Торрев'єхи, безкоштовно Іспанією від 1 коробки."
+            "answer": "Так, з Торрев'єхи, з безкоштовною доставкою по всій Іспанії."
           },
           {
             "question": "Скільки триває доставка?",
@@ -1549,14 +1549,14 @@ export const cities: CityPage[] = [
       },
       "bg": {
         "title": "Купете вино в Málaga | Georgian Royal Wine",
-        "description": "Грузинско вино с доставка до Малага, Торемолинос, Фуенхирола и Беналмадена. Безплатно в Испания от 1 каса.",
+        "description": "Грузинско вино с доставка до Малага, Торемолинос, Фуенхирола и Беналмадена. Безплатна доставка в цяла Испания.",
         "lead": "Доставяме грузинско вино до Малага, Торемолинос, Фуенхирола и Беналмадена от склада в Торревьеха. Обичайно в Испания: 48 работни часа.",
         "eyebrow": "Доставка до Málaga",
         "sections": [
           {
             "heading": "Доставка на вино до Málaga",
             "paragraphs": [
-              "Поръчката се подготвя в Торревьеха. От 1 каса доставката в Испания е безплатна. Под една каса цената се потвърждава при поръчка.",
+              "Поръчката се подготвя в Торревьеха. Доставката е безплатна в цяла Испания.",
               "Касата е най-често поръчваният формат: шест бутилки с тирбушон и безплатна доставка в Испания."
             ]
           },
@@ -1570,7 +1570,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставяте ли вино до Málaga?",
-            "answer": "Да. От Торревьеха, безплатно в Испания от 1 каса."
+            "answer": "Да, от Торревьеха, с безплатна доставка в цяла Испания."
           },
           {
             "question": "Колко време отнема доставката?",
@@ -1586,14 +1586,14 @@ export const cities: CityPage[] = [
     "locales": {
       "es": {
         "title": "Comprar vino en Benidorm | Georgian Royal Wine",
-        "description": "Vino georgiano con envío a Benidorm, Altea, La Vila Joiosa y la Cala. Entrega gratis en España desde 1 caja.",
+        "description": "Vino georgiano con envío a Benidorm, Altea, La Vila Joiosa y la Cala. Entrega gratis en toda España.",
         "lead": "Enviamos vino georgiano a Benidorm, Altea, La Vila Joiosa y la Cala desde nuestro almacén en Torrevieja. Plazo habitual en España: 48 horas laborables.",
         "eyebrow": "Envío a Benidorm",
         "sections": [
           {
             "heading": "Envío de vino a Benidorm",
             "paragraphs": [
-              "El pedido se prepara en Torrevieja. A partir de 1 caja la entrega es gratuita en España. Por debajo de una caja el coste se confirma al reservar.",
+              "El pedido se prepara en Torrevieja. La entrega es gratuita en toda España.",
               "Una caja es el formato que más se pide: seis botellas con sacacorchos, y envío gratis en España."
             ]
           },
@@ -1607,7 +1607,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "¿Enviáis vino a Benidorm?",
-            "answer": "Sí. Desde Torrevieja, con entrega gratuita en España a partir de 1 caja."
+            "answer": "Sí, desde Torrevieja, con entrega gratuita en toda España."
           },
           {
             "question": "¿Cuánto tarda el envío?",
@@ -1617,14 +1617,14 @@ export const cities: CityPage[] = [
       },
       "en": {
         "title": "Buy wine in Benidorm | Georgian Royal Wine",
-        "description": "Georgian wine delivered to Benidorm, Altea, La Vila Joiosa and la Cala. Free delivery in Spain from one box.",
+        "description": "Georgian wine delivered to Benidorm, Altea, La Vila Joiosa and la Cala. Free delivery anywhere in Spain.",
         "lead": "We ship Georgian wine to Benidorm, Altea, La Vila Joiosa and la Cala from our warehouse in Torrevieja. Usual Spain timing: 48 working hours.",
         "eyebrow": "Delivery to Benidorm",
         "sections": [
           {
             "heading": "Wine delivery to Benidorm",
             "paragraphs": [
-              "Orders are prepared in Torrevieja. From one box, delivery in Spain is free. Below one box, the cost is confirmed when you order.",
+              "Orders are prepared in Torrevieja. Delivery is free anywhere in Spain.",
               "A box is the format people order most: six bottles with a corkscrew, and free shipping in Spain."
             ]
           },
@@ -1638,7 +1638,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Do you deliver wine to Benidorm?",
-            "answer": "Yes. From Torrevieja, with free delivery in Spain from one box."
+            "answer": "Yes, from Torrevieja, with free delivery anywhere in Spain."
           },
           {
             "question": "How long does shipping take?",
@@ -1648,14 +1648,14 @@ export const cities: CityPage[] = [
       },
       "ru": {
         "title": "Купить вино в Benidorm | Georgian Royal Wine",
-        "description": "Грузинское вино с доставкой в Бенидорм, Альтеа, Ла Вила-Хойоса и Ла Кала. Бесплатно по Испании от 1 коробки.",
+        "description": "Грузинское вино с доставкой в Бенидорм, Альтеа, Ла Вила-Хойоса и Ла Кала. Бесплатная доставка по всей Испании.",
         "lead": "Доставляем грузинское вино в Бенидорм, Альтеа, Ла Вила-Хойоса и Ла Кала со склада в Торревьехе. Обычно по Испании — 48 рабочих часов.",
         "eyebrow": "Доставка в Benidorm",
         "sections": [
           {
             "heading": "Доставка вина в Benidorm",
             "paragraphs": [
-              "Заказ готовят в Торревьехе. От 1 коробки доставка по Испании бесплатная. Меньше коробки — стоимость подтверждаем при заказе.",
+              "Заказ готовят в Торревьехе. Доставка бесплатна по всей Испании.",
               "Коробка — самый частый формат: шесть бутылок со штопором и бесплатная доставка по Испании."
             ]
           },
@@ -1669,7 +1669,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставляете ли вино в Benidorm?",
-            "answer": "Да. Из Торревьехи, бесплатно по Испании от 1 коробки."
+            "answer": "Да, из Торревьехи, с бесплатной доставкой по всей Испании."
           },
           {
             "question": "Сколько идёт доставка?",
@@ -1679,14 +1679,14 @@ export const cities: CityPage[] = [
       },
       "fr": {
         "title": "Acheter du vin à Benidorm | Georgian Royal Wine",
-        "description": "Vin géorgien livré à Benidorm, Altea, La Vila Joiosa et la Cala. Livraison gratuite en Espagne dès 1 caisse.",
+        "description": "Vin géorgien livré à Benidorm, Altea, La Vila Joiosa et la Cala. Livraison gratuite partout en Espagne.",
         "lead": "Nous livrons du vin géorgien à Benidorm, Altea, La Vila Joiosa et la Cala depuis notre entrepôt à Torrevieja. Délai habituel en Espagne : 48 h ouvrées.",
         "eyebrow": "Livraison à Benidorm",
         "sections": [
           {
             "heading": "Livraison de vin à Benidorm",
             "paragraphs": [
-              "La commande est préparée à Torrevieja. Dès 1 caisse, livraison gratuite en Espagne. En dessous d'une caisse, le coût est confirmé à la commande.",
+              "La commande est préparée à Torrevieja. La livraison est gratuite partout en Espagne.",
               "La caisse est le format le plus demandé : six bouteilles avec tire-bouchon et livraison gratuite en Espagne."
             ]
           },
@@ -1700,7 +1700,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Livrez-vous du vin à Benidorm ?",
-            "answer": "Oui. Depuis Torrevieja, livraison gratuite en Espagne dès 1 caisse."
+            "answer": "Oui, depuis Torrevieja, avec livraison gratuite partout en Espagne."
           },
           {
             "question": "Combien de temps pour la livraison ?",
@@ -1710,14 +1710,14 @@ export const cities: CityPage[] = [
       },
       "uk": {
         "title": "Купити вино в Benidorm | Georgian Royal Wine",
-        "description": "Грузинське вино з доставкою в Бенідорм, Альтеа, Ла Віла-Хойоса і Ла Кала. Безкоштовно Іспанією від 1 коробки.",
+        "description": "Грузинське вино з доставкою в Бенідорм, Альтеа, Ла Віла-Хойоса і Ла Кала. Безкоштовна доставка по всій Іспанії.",
         "lead": "Доставляємо грузинське вино в Бенідорм, Альтеа, Ла Віла-Хойоса і Ла Кала зі складу в Торрев'єсі. Зазвичай Іспанією — 48 робочих годин.",
         "eyebrow": "Доставка в Benidorm",
         "sections": [
           {
             "heading": "Доставка вина в Benidorm",
             "paragraphs": [
-              "Замовлення готують у Торрев'єсі. Від 1 коробки доставка Іспанією безкоштовна. Менше коробки — вартість підтверджуємо при замовленні.",
+              "Замовлення готують у Торрев'єсі. Доставка безкоштовна по всій Іспанії.",
               "Коробка — найчастіший формат: шість пляшок зі штопором і безкоштовна доставка Іспанією."
             ]
           },
@@ -1731,7 +1731,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Чи доставляєте вино в Benidorm?",
-            "answer": "Так. З Торрев'єхи, безкоштовно Іспанією від 1 коробки."
+            "answer": "Так, з Торрев'єхи, з безкоштовною доставкою по всій Іспанії."
           },
           {
             "question": "Скільки триває доставка?",
@@ -1741,14 +1741,14 @@ export const cities: CityPage[] = [
       },
       "bg": {
         "title": "Купете вино в Benidorm | Georgian Royal Wine",
-        "description": "Грузинско вино с доставка до Бенидорм, Алтеа, Ла Вила Хойоса и Ла Кала. Безплатно в Испания от 1 каса.",
+        "description": "Грузинско вино с доставка до Бенидорм, Алтеа, Ла Вила Хойоса и Ла Кала. Безплатна доставка в цяла Испания.",
         "lead": "Доставяме грузинско вино до Бенидорм, Алтеа, Ла Вила Хойоса и Ла Кала от склада в Торревьеха. Обичайно в Испания: 48 работни часа.",
         "eyebrow": "Доставка до Benidorm",
         "sections": [
           {
             "heading": "Доставка на вино до Benidorm",
             "paragraphs": [
-              "Поръчката се подготвя в Торревьеха. От 1 каса доставката в Испания е безплатна. Под една каса цената се потвърждава при поръчка.",
+              "Поръчката се подготвя в Торревьеха. Доставката е безплатна в цяла Испания.",
               "Касата е най-често поръчваният формат: шест бутилки с тирбушон и безплатна доставка в Испания."
             ]
           },
@@ -1762,7 +1762,7 @@ export const cities: CityPage[] = [
         "faqs": [
           {
             "question": "Доставяте ли вино до Benidorm?",
-            "answer": "Да. От Торревьеха, безплатно в Испания от 1 каса."
+            "answer": "Да, от Торревьеха, с безплатна доставка в цяла Испания."
           },
           {
             "question": "Колко време отнема доставката?",
@@ -1780,7 +1780,7 @@ export const guides: GuidePage[] = [
     "locales": {
       "es": {
         "title": "Cómo comprar vino georgiano en España",
-        "description": "Cómo pedir vino georgiano online en España: qué botella elegir, cómo funciona la caja y la entrega gratuita desde 1 caja.",
+        "description": "Cómo pedir vino georgiano online en España: qué botella elegir, cómo funciona la caja y la entrega gratuita en toda España.",
         "lead": "Puede comprar vino georgiano en España sin buscar una bodega importadora. Georgian Royal Wine prepara el pedido en Torrevieja y lo envía a domicilio.",
         "eyebrow": "Guía",
         "sections": [
@@ -1807,7 +1807,7 @@ export const guides: GuidePage[] = [
         "faqs": [
           {
             "question": "¿El envío gratis es para toda Europa?",
-            "answer": "No. Solo en España desde 1 caja. Europa se cotiza aparte."
+            "answer": "La entrega es gratuita en toda España. Europa se cotiza desde 17,50 €."
           },
           {
             "question": "¿Cuánto tarda?",
@@ -1817,7 +1817,7 @@ export const guides: GuidePage[] = [
       },
       "en": {
         "title": "How to buy Georgian wine in Spain",
-        "description": "How to order Georgian wine online in Spain: which bottle to choose, how the box works and free delivery from one box.",
+        "description": "How to order Georgian wine online in Spain: which bottle to choose, how the box works and free delivery anywhere in Spain.",
         "lead": "You can buy Georgian wine in Spain without hunting for an importer. Georgian Royal Wine prepares the order in Torrevieja and ships it to your door.",
         "eyebrow": "Guide",
         "sections": [
@@ -1844,7 +1844,7 @@ export const guides: GuidePage[] = [
         "faqs": [
           {
             "question": "Is free shipping for all of Europe?",
-            "answer": "No. Spain only from one box. Europe is priced separately."
+            "answer": "Delivery is free anywhere in Spain. Europe starts from €17.50."
           },
           {
             "question": "How long does it take?",
@@ -1854,7 +1854,7 @@ export const guides: GuidePage[] = [
       },
       "ru": {
         "title": "Как купить грузинское вино в Испании",
-        "description": "Как заказать грузинское вино онлайн в Испании: какую бутылку выбрать, как работает коробка и бесплатная доставка от 1 коробки.",
+        "description": "Как заказать грузинское вино онлайн в Испании: какую бутылку выбрать, как работает коробка и бесплатная доставка по всей Испании.",
         "lead": "Купить грузинское вино в Испании можно без поиска импортёра. Georgian Royal Wine готовит заказ в Торревьехе и доставляет на дом.",
         "eyebrow": "Гид",
         "sections": [
@@ -1881,7 +1881,7 @@ export const guides: GuidePage[] = [
         "faqs": [
           {
             "question": "Бесплатная доставка на всю Европу?",
-            "answer": "Нет. Только по Испании от 1 коробки. Европа — отдельно."
+            "answer": "Доставка бесплатна по всей Испании. Доставка в Европу — от 17,50 €."
           },
           {
             "question": "Сколько ждать?",
@@ -1891,7 +1891,7 @@ export const guides: GuidePage[] = [
       },
       "fr": {
         "title": "Comment acheter du vin géorgien en Espagne",
-        "description": "Comment commander du vin géorgien en ligne en Espagne : quelle bouteille choisir, comment fonctionne la caisse et la livraison gratuite dès 1 caisse.",
+        "description": "Comment commander du vin géorgien en ligne en Espagne : quelle bouteille choisir, comment fonctionne la caisse et la livraison gratuite partout en Espagne.",
         "lead": "Vous pouvez acheter du vin géorgien en Espagne sans chercher un importateur. Georgian Royal Wine prépare la commande à Torrevieja et la livre à domicile.",
         "eyebrow": "Guide",
         "sections": [
@@ -1918,7 +1918,7 @@ export const guides: GuidePage[] = [
         "faqs": [
           {
             "question": "La livraison gratuite concerne-t-elle toute l'Europe ?",
-            "answer": "Non. Espagne uniquement dès 1 caisse. L'Europe est facturée à part."
+            "answer": "La livraison est gratuite partout en Espagne. L'Europe est facturée à partir de 17,50 €."
           },
           {
             "question": "Combien de temps ?",
@@ -1928,7 +1928,7 @@ export const guides: GuidePage[] = [
       },
       "uk": {
         "title": "Як купити грузинське вино в Іспанії",
-        "description": "Як замовити грузинське вино онлайн в Іспанії: яку пляшку обрати, як працює коробка і безкоштовна доставка від 1 коробки.",
+        "description": "Як замовити грузинське вино онлайн в Іспанії: яку пляшку обрати, як працює коробка і безкоштовна доставка по всій Іспанії.",
         "lead": "Купити грузинське вино в Іспанії можна без пошуку імпортера. Georgian Royal Wine готує замовлення в Торрев'єсі й доставляє додому.",
         "eyebrow": "Гід",
         "sections": [
@@ -1955,7 +1955,7 @@ export const guides: GuidePage[] = [
         "faqs": [
           {
             "question": "Безкоштовна доставка на всю Європу?",
-            "answer": "Ні. Лише Іспанією від 1 коробки. Європа — окремо."
+            "answer": "Доставка безкоштовна по всій Іспанії. Доставка в Європу — від 17,50 €."
           },
           {
             "question": "Скільки чекати?",
@@ -1965,7 +1965,7 @@ export const guides: GuidePage[] = [
       },
       "bg": {
         "title": "Как да купите грузинско вино в Испания",
-        "description": "Как да поръчате грузинско вино онлайн в Испания: коя бутилка да изберете, как работи касата и безплатната доставка от 1 каса.",
+        "description": "Как да поръчате грузинско вино онлайн в Испания: коя бутилка да изберете, как работи касата и безплатната доставка в цяла Испания.",
         "lead": "Можете да купите грузинско вино в Испания без да търсите вносител. Georgian Royal Wine подготвя поръчката в Торревьеха и я доставя до дома.",
         "eyebrow": "Ръководство",
         "sections": [
@@ -1992,7 +1992,7 @@ export const guides: GuidePage[] = [
         "faqs": [
           {
             "question": "Безплатната доставка за цяла Европа ли е?",
-            "answer": "Не. Само в Испания от 1 каса. Европа се ценообразува отделно."
+            "answer": "Доставката е безплатна в цяла Испания. Доставката до Европа е от 17,50 €."
           },
           {
             "question": "Колко време отнема?",
@@ -2037,7 +2037,7 @@ export const guides: GuidePage[] = [
           },
           {
             "question": "¿Tenéis qvevri en stock en España?",
-            "answer": "Sí. Se envía desde Torrevieja: gratis en España desde 1 caja."
+            "answer": "Sí, se envía desde Torrevieja: entrega gratuita en toda España."
           }
         ]
       },
@@ -2073,7 +2073,7 @@ export const guides: GuidePage[] = [
           },
           {
             "question": "Do you stock qvevri in Spain?",
-            "answer": "Yes. Shipped from Torrevieja: free in Spain from one box."
+            "answer": "Yes, shipped from Torrevieja: free delivery anywhere in Spain."
           }
         ]
       },
@@ -2109,7 +2109,7 @@ export const guides: GuidePage[] = [
           },
           {
             "question": "Есть ли квеври на складе в Испании?",
-            "answer": "Да. Отправка из Торревьехи: бесплатно по Испании от 1 коробки."
+            "answer": "Да, отправка из Торревьехи: бесплатная доставка по всей Испании."
           }
         ]
       },
@@ -2145,7 +2145,7 @@ export const guides: GuidePage[] = [
           },
           {
             "question": "Avez-vous du qvevri en stock en Espagne ?",
-            "answer": "Oui. Expédié depuis Torrevieja : gratuit en Espagne dès 1 caisse."
+            "answer": "Oui, expédié depuis Torrevieja : livraison gratuite partout en Espagne."
           }
         ]
       },
@@ -2181,7 +2181,7 @@ export const guides: GuidePage[] = [
           },
           {
             "question": "Чи є квеврі на складі в Іспанії?",
-            "answer": "Так. Відправка з Торрев'єхи: безкоштовно Іспанією від 1 коробки."
+            "answer": "Так, відправка з Торрев'єхи: безкоштовна доставка по всій Іспанії."
           }
         ]
       },
@@ -2217,7 +2217,7 @@ export const guides: GuidePage[] = [
           },
           {
             "question": "Имате ли квеври на склад в Испания?",
-            "answer": "Да. Изпраща се от Торревьеха: безплатно в Испания от 1 каса."
+            "answer": "Да, изпраща се от Торревьеха: безплатна доставка в цяла Испания."
           }
         ]
       }
@@ -2449,7 +2449,7 @@ export const guides: GuidePage[] = [
     "locales": {
       "es": {
         "title": "Vino a domicilio en España: cómo funciona el envío",
-        "description": "Cómo funciona la entrega de vino a domicilio en España: zonas, plazos, el envío gratis desde una caja y el coste en Torrevieja.",
+        "description": "Cómo funciona la entrega de vino a domicilio en España: zonas, plazos, y el envío gratis en toda España.",
         "lead": "Georgian Royal Wine envía vino a domicilio en toda España desde su almacén en Torrevieja. Así son el proceso, los plazos y el coste según dónde viva.",
         "eyebrow": "Guía",
         "sections": [
@@ -2463,7 +2463,7 @@ export const guides: GuidePage[] = [
             "heading": "Cuánto cuesta el envío",
             "paragraphs": [
               "En Torrevieja, 1 a 4 botellas sueltas cuestan 3 € de envío. Desde una caja (6 botellas), la entrega a domicilio es gratuita en toda España.",
-              "Fuera de España, el envío a otros países de Europa se cotiza aparte según el destino."
+              "Fuera de España, el envío a otros países de Europa cuesta desde 17,50 € y es gratis a partir de 3 cajas (18 botellas)."
             ]
           },
           {
@@ -2490,7 +2490,7 @@ export const guides: GuidePage[] = [
       },
       "en": {
         "title": "Wine home delivery in Spain: how shipping works",
-        "description": "How wine home delivery works in Spain: coverage, timing, free shipping from one box, and the cost in Torrevieja.",
+        "description": "How wine home delivery works in Spain: coverage, timing, and free shipping anywhere in Spain.",
         "lead": "Georgian Royal Wine delivers wine to your door anywhere in Spain from its warehouse in Torrevieja. Here is the process, the timing and the cost depending on where you live.",
         "eyebrow": "Guide",
         "sections": [
@@ -2503,8 +2503,8 @@ export const guides: GuidePage[] = [
           {
             "heading": "How much shipping costs",
             "paragraphs": [
-              "In Torrevieja, 1 to 4 single bottles cost €3 shipping. From one box (6 bottles), home delivery is free across Spain.",
-              "Outside Spain, shipping to other European countries is quoted separately depending on destination."
+              "Delivery is free anywhere in Spain. A box also includes a free corkscrew.",
+              "Outside Spain, shipping to other European countries starts from €17.50 and is free from 3 boxes (18 bottles)."
             ]
           },
           {
@@ -2521,7 +2521,7 @@ export const guides: GuidePage[] = [
           },
           {
             "question": "Is home delivery free?",
-            "answer": "Yes, anywhere in Spain when you order one box or more. For 1–4 single bottles in Torrevieja, the cost is €3."
+            "answer": "Yes, delivery is free anywhere in Spain, on every order."
           },
           {
             "question": "Do you deliver outside Spain?",
@@ -2531,7 +2531,7 @@ export const guides: GuidePage[] = [
       },
       "ru": {
         "title": "Доставка вина на дом в Испании: как это работает",
-        "description": "Как работает доставка вина на дом в Испании: зоны, сроки, бесплатная доставка от одной коробки и стоимость в Торревьехе.",
+        "description": "Как работает доставка вина на дом в Испании: зоны, сроки и бесплатная доставка по всей Испании.",
         "lead": "Georgian Royal Wine доставляет вино на дом по всей Испании со склада в Торревьехе. Вот как проходит процесс, сроки и стоимость в зависимости от того, где вы живёте.",
         "eyebrow": "Гид",
         "sections": [
@@ -2572,7 +2572,7 @@ export const guides: GuidePage[] = [
       },
       "fr": {
         "title": "Livraison de vin à domicile en Espagne : comment ça marche",
-        "description": "Comment fonctionne la livraison de vin à domicile en Espagne : zones, délais, livraison gratuite dès une caisse et coût à Torrevieja.",
+        "description": "Comment fonctionne la livraison de vin à domicile en Espagne : zones, délais et livraison gratuite partout en Espagne.",
         "lead": "Georgian Royal Wine livre du vin à domicile partout en Espagne depuis son entrepôt de Torrevieja. Voici le déroulement, les délais et le coût selon votre lieu de résidence.",
         "eyebrow": "Guide",
         "sections": [
@@ -2613,7 +2613,7 @@ export const guides: GuidePage[] = [
       },
       "uk": {
         "title": "Доставка вина додому в Іспанії: як це працює",
-        "description": "Як працює доставка вина додому в Іспанії: зони, терміни, безкоштовна доставка від однієї коробки та вартість у Торревʼєсі.",
+        "description": "Як працює доставка вина додому в Іспанії: зони, терміни та безкоштовна доставка по всій Іспанії.",
         "lead": "Georgian Royal Wine доставляє вино додому по всій Іспанії зі складу в Торревʼєсі. Ось як проходить процес, терміни та вартість залежно від того, де ви живете.",
         "eyebrow": "Гід",
         "sections": [
@@ -2654,7 +2654,7 @@ export const guides: GuidePage[] = [
       },
       "bg": {
         "title": "Доставка на вино до дома в Испания: как работи",
-        "description": "Как работи доставката на вино до дома в Испания: зони, срокове, безплатна доставка от една каса и цена в Торревиеха.",
+        "description": "Как работи доставката на вино до дома в Испания: зони, срокове и безплатна доставка в цяла Испания.",
         "lead": "Georgian Royal Wine доставя вино до дома навсякъде в Испания от склада си в Торревиеха. Ето как протича процесът, сроковете и цената според това къде живеете.",
         "eyebrow": "Гид",
         "sections": [
@@ -2970,7 +2970,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Envío y plazos",
             "paragraphs": [
-              "El envío a Alemania se cotiza aparte según el tamaño del pedido y el código postal; no hay un precio fijo publicado. Contáctenos por WhatsApp o email tras añadir el vino al carrito. Tel. +34 607 609 474 · sbs@sb-servicio.com."
+              "El envío a Alemania cuesta desde 17,50 € (1 botella) y sube según la cantidad; a partir de 3 cajas (18 botellas) el envío es gratis. Tel. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3006,7 +3006,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Shipping and delivery time",
             "paragraphs": [
-              "Shipping to Germany is quoted separately based on order size and postcode — there is no fixed published price. Contact us by WhatsApp or email after adding wine to your cart. Phone +34 607 609 474 · sbs@sb-servicio.com."
+              "Shipping to Germany starts from €17.50 (1 bottle) and scales with order size; from 3 boxes (18 bottles) shipping is free. Phone +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3042,7 +3042,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Доставка и сроки",
             "paragraphs": [
-              "Доставка в Германию рассчитывается отдельно, в зависимости от объёма заказа и почтового индекса — фиксированной цены нет. Свяжитесь с нами по WhatsApp или email после добавления вина в корзину. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+              "Доставка в Германию — от 17,50 € (1 бутылка), цена растёт с объёмом заказа; от 3 ящиков (18 бутылок) доставка бесплатна. Тел. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3078,7 +3078,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Livraison et délais",
             "paragraphs": [
-              "La livraison vers l'Allemagne est facturée séparément selon la taille de la commande et le code postal — il n'y a pas de prix fixe publié. Contactez-nous par WhatsApp ou e-mail après avoir ajouté du vin au panier. Tél. +34 607 609 474 · sbs@sb-servicio.com."
+              "La livraison vers l'Allemagne coûte à partir de 17,50 € (1 bouteille) et augmente avec la quantité ; à partir de 3 caisses (18 bouteilles), la livraison est gratuite. Tél. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3114,7 +3114,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Доставка і терміни",
             "paragraphs": [
-              "Доставка до Німеччини розраховується окремо, залежно від обсягу замовлення та поштового індексу — фіксованої ціни немає. Зв'яжіться з нами через WhatsApp або email після додавання вина до кошика. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+              "Доставка до Німеччини — від 17,50 € (1 пляшка), ціна зростає з обсягом замовлення; від 3 ящиків (18 пляшок) доставка безкоштовна. Тел. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3150,7 +3150,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Доставка и срокове",
             "paragraphs": [
-              "Доставката до Германия се таксува отделно, в зависимост от размера на поръчката и пощенския код — няма фиксирана публикувана цена. Свържете се с нас по WhatsApp или имейл след добавяне на вино в количката. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+              "Доставката до Германия е от 17,50 € (1 бутилка) и нараства със обема на поръчката; от 3 каси (18 бутилки) доставката е безплатна. Тел. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3191,7 +3191,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Envío y plazos",
             "paragraphs": [
-              "El envío a los Países Bajos se cotiza aparte según el tamaño del pedido y el código postal; no hay un precio fijo publicado. Contáctenos por WhatsApp o email tras añadir el vino al carrito. Tel. +34 607 609 474 · sbs@sb-servicio.com."
+              "El envío a los Países Bajos cuesta desde 17,50 € (1 botella) y sube según la cantidad; a partir de 3 cajas (18 botellas) el envío es gratis. Tel. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3227,7 +3227,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Shipping and delivery time",
             "paragraphs": [
-              "Shipping to the Netherlands is quoted separately based on order size and postcode — there is no fixed published price. Contact us by WhatsApp or email after adding wine to your cart. Phone +34 607 609 474 · sbs@sb-servicio.com."
+              "Shipping to the Netherlands starts from €17.50 (1 bottle) and scales with order size; from 3 boxes (18 bottles) shipping is free. Phone +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3263,7 +3263,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Доставка и сроки",
             "paragraphs": [
-              "Доставка в Нидерланды рассчитывается отдельно, в зависимости от объёма заказа и почтового индекса — фиксированной цены нет. Свяжитесь с нами по WhatsApp или email после добавления вина в корзину. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+              "Доставка в Нидерланды — от 17,50 € (1 бутылка), цена растёт с объёмом заказа; от 3 ящиков (18 бутылок) доставка бесплатна. Тел. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3299,7 +3299,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Livraison et délais",
             "paragraphs": [
-              "La livraison vers les Pays-Bas est facturée séparément selon la taille de la commande et le code postal — il n'y a pas de prix fixe publié. Contactez-nous par WhatsApp ou e-mail après avoir ajouté du vin au panier. Tél. +34 607 609 474 · sbs@sb-servicio.com."
+              "La livraison vers les Pays-Bas coûte à partir de 17,50 € (1 bouteille) et augmente avec la quantité ; à partir de 3 caisses (18 bouteilles), la livraison est gratuite. Tél. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3335,7 +3335,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Доставка і терміни",
             "paragraphs": [
-              "Доставка до Нідерландів розраховується окремо, залежно від обсягу замовлення та поштового індексу — фіксованої ціни немає. Зв'яжіться з нами через WhatsApp або email після додавання вина до кошика. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+              "Доставка до Нідерландів — від 17,50 € (1 пляшка), ціна зростає з обсягом замовлення; від 3 ящиків (18 пляшок) доставка безкоштовна. Тел. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],
@@ -3371,7 +3371,7 @@ export const guides: GuidePage[] = [
           {
             "heading": "Доставка и срокове",
             "paragraphs": [
-              "Доставката до Нидерландия се таксува отделно, в зависимост от размера на поръчката и пощенския код — няма фиксирана публикувана цена. Свържете се с нас по WhatsApp или имейл след добавяне на вино в количката. Тел. +34 607 609 474 · sbs@sb-servicio.com."
+              "Доставката до Нидерландия е от 17,50 € (1 бутилка) и нараства със обема на поръчката; от 3 каси (18 бутилки) доставката е безплатна. Тел. +34 607 609 474 · sbs@sb-servicio.com."
             ]
           }
         ],

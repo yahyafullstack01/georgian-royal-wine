@@ -20,6 +20,8 @@ export interface OrderRequestPayload {
   customer: CheckoutFormData;
   items: OrderRequestItem[];
   subtotal: number;
+  /** Shipping cost in EUR, already calculated client-side from country + quantity. */
+  shippingCost: number;
 }
 
 export interface StaffOrderEmail {
@@ -39,6 +41,7 @@ export function isValidOrderRequestPayload(
     Array.isArray(payload.items) &&
     payload.items.length > 0 &&
     typeof payload.subtotal === "number" &&
+    typeof payload.shippingCost === "number" &&
     payload.customer !== undefined &&
     typeof payload.customer.email === "string" &&
     payload.customer.email.length > 0 &&
@@ -147,7 +150,7 @@ export function formatDeliveryAddress(
 }
 
 function buildOrderSummary(payload: OrderRequestPayload) {
-  const { customer, items, subtotal } = payload;
+  const { customer, items, subtotal, shippingCost } = payload;
   const totalBoxes = items.reduce((sum, item) => sum + item.boxes, 0);
   const totalSingleBottles = items.reduce((sum, item) => sum + item.bottles, 0);
   const totalBottlesShipped = items.reduce(
@@ -155,14 +158,13 @@ function buildOrderSummary(payload: OrderRequestPayload) {
     0
   );
   const orderedAt = formatOrderedAt();
+  const grandTotal = subtotal + shippingCost;
   const deliveryNote =
-    totalBoxes >= 1
-      ? "Доставка: БЕСПЛАТНО только по Испании (в заказе есть минимум 1 коробка)"
-      : "Доставка: в Торревьехе, Испания — €3 за 1–4 бутылки (уточнить адрес)";
+    shippingCost === 0
+      ? "Доставка: БЕСПЛАТНО"
+      : `Доставка: ${formatEur(shippingCost)}`;
   const deliveryNoteShort =
-    totalBoxes >= 1
-      ? "Бесплатная доставка по Испании"
-      : "€3 в Торревьехе (1–4 бут.)";
+    shippingCost === 0 ? "Бесплатная доставка" : `${formatEur(shippingCost)}`;
   const giftNote =
     totalBoxes >= 1
       ? "ПОДАРОК: штопор — положить в заказ"
@@ -176,6 +178,8 @@ function buildOrderSummary(payload: OrderRequestPayload) {
     customer,
     items,
     subtotal,
+    shippingCost,
+    grandTotal,
     totalBoxes,
     totalSingleBottles,
     totalBottlesShipped,
@@ -202,7 +206,7 @@ export function formatStaffOrderEmail(
   payload: OrderRequestPayload
 ): StaffOrderEmail {
   const summary = buildOrderSummary(payload);
-  const { customer, items, subtotal } = summary;
+  const { customer, items, subtotal, shippingCost, grandTotal } = summary;
   const clientName = `${customer.firstName} ${customer.lastName}`;
 
   const text = [
@@ -244,11 +248,10 @@ export function formatStaffOrderEmail(
     "ИТОГО",
     "-----",
     `Подитог (вино): ${formatEur(subtotal)}`,
-    summary.deliveryNote,
+    `Доставка (${customer.country}): ${shippingCost === 0 ? "БЕСПЛАТНО" : formatEur(shippingCost)}`,
     summary.giftNote,
-    "(Стоимость доставки уточняется с клиентом, если не входит в бесплатную)",
     "",
-    `ИТОГО ЗАКАЗА (вино): ${formatEur(subtotal)}`,
+    `ИТОГО К ОПЛАТЕ: ${formatEur(grandTotal)}`,
     "",
     `Всего: ${summary.totalSingleBottles} отд. бут. · ${summary.totalBoxes} кор. · ${summary.totalBottlesShipped} бут. к отправке`,
     "",
@@ -392,14 +395,13 @@ export function formatStaffOrderEmail(
                     }
                     <tr><td colspan="2" style="padding:10px 0 6px;"><div style="border-top:2px solid #e8e0d8;"></div></td></tr>
                     <tr>
-                      <td style="padding:6px 0;color:#3d1519;font-size:16px;font-weight:700;">Итого заказа (вино)</td>
-                      <td style="padding:6px 0;text-align:right;color:#3d1519;font-size:22px;font-weight:700;">${formatEur(subtotal)}</td>
+                      <td style="padding:6px 0;color:#3d1519;font-size:16px;font-weight:700;">Итого к оплате</td>
+                      <td style="padding:6px 0;text-align:right;color:#3d1519;font-size:22px;font-weight:700;">${formatEur(grandTotal)}</td>
                     </tr>
                   </table>
                   <div style="margin-top:12px;padding-top:12px;border-top:1px dashed #d6d3d1;color:#78716c;font-size:13px;">
                     ${summary.totalSingleBottles} отд. бут. · ${summary.totalBoxes} кор. · ${summary.totalBottlesShipped} бут. к отправке
                   </div>
-                  <div style="margin-top:8px;color:#a8a29e;font-size:12px;">Стоимость доставки уточняется с клиентом, если не входит в бесплатную.</div>
                 </td>
               </tr>
             </table>
@@ -424,7 +426,7 @@ export function formatStaffOrderEmail(
 </html>`;
 
   return {
-    subject: `Новая бронь — ${clientName} · ${formatEur(subtotal)}`,
+    subject: `Новая бронь — ${clientName} · ${formatEur(grandTotal)}`,
     text,
     html,
   };
@@ -450,16 +452,16 @@ export function formatCustomerConfirmationEmail(
   payload: OrderRequestPayload
 ): OrderEmail {
   const summary = buildOrderSummary(payload);
-  const { customer, items, subtotal } = summary;
+  const { customer, items, subtotal, shippingCost, grandTotal } = summary;
   const deliveryNoteEn =
-    summary.totalBoxes >= 1
-      ? "Free delivery in Spain only (order includes at least 1 box)"
-      : "€3 delivery in Torrevieja, Spain (1–4 bottles)";
+    shippingCost === 0 ? "Free" : formatEur(shippingCost);
 
   const paymentText = [
     "PAYMENT CONFIRMED",
     "-----------------",
-    `Amount paid (wine subtotal): ${formatEur(subtotal)}`,
+    `Wine subtotal: ${formatEur(subtotal)}`,
+    `Shipping: ${deliveryNoteEn}`,
+    `Total paid: ${formatEur(grandTotal)}`,
     "Your payment has been processed successfully via Stripe.",
   ].join("\n");
 
@@ -482,10 +484,7 @@ export function formatCustomerConfirmationEmail(
       ].join("\n");
     }),
     "",
-    `Wine subtotal: ${formatEur(subtotal)}`,
-    `Delivery: ${deliveryNoteEn}`,
     summary.giftNoteEn ? summary.giftNoteEn : null,
-    "(Final total including shipping will be confirmed by our team.)",
     "",
     paymentText,
     "",
@@ -580,7 +579,7 @@ export function formatCustomerConfirmationEmail(
                     </tr>
                     <tr>
                       <td style="padding:6px 0;color:#57534e;font-size:14px;">Delivery</td>
-                      <td style="padding:6px 0;text-align:right;font-size:14px;font-weight:600;color:${summary.totalBoxes >= 1 ? "#15803d" : "#57534e"};">${escapeHtml(deliveryNoteEn)}</td>
+                      <td style="padding:6px 0;text-align:right;font-size:14px;font-weight:600;color:${shippingCost === 0 ? "#15803d" : "#57534e"};">${escapeHtml(deliveryNoteEn)}</td>
                     </tr>
                     ${
                       summary.giftNoteEn
@@ -590,8 +589,12 @@ export function formatCustomerConfirmationEmail(
                     </tr>`
                         : ""
                     }
+                    <tr><td colspan="2" style="padding:10px 0 6px;"><div style="border-top:2px solid #e8e0d8;"></div></td></tr>
+                    <tr>
+                      <td style="padding:6px 0;color:#3d1519;font-size:16px;font-weight:700;">Total</td>
+                      <td style="padding:6px 0;text-align:right;color:#3d1519;font-size:18px;font-weight:700;">${formatEur(grandTotal)}</td>
+                    </tr>
                   </table>
-                  <div style="margin-top:12px;color:#a8a29e;font-size:12px;">Final total including shipping will be confirmed by our team.</div>
                 </td>
               </tr>
             </table>
@@ -607,7 +610,7 @@ export function formatCustomerConfirmationEmail(
                   <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
                     <tr>
                       <td style="padding:6px 0;color:#78716c;font-size:13px;width:160px;">Amount paid</td>
-                      <td style="padding:6px 0;color:#3d1519;font-size:16px;font-weight:700;">${formatEur(subtotal)} <span style="color:#a8a29e;font-size:12px;font-weight:500;">(wine subtotal)</span></td>
+                      <td style="padding:6px 0;color:#3d1519;font-size:16px;font-weight:700;">${formatEur(grandTotal)}</td>
                     </tr>
                     <tr>
                       <td style="padding:6px 0;color:#78716c;font-size:13px;">Payment method</td>

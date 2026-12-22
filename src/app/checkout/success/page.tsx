@@ -25,7 +25,7 @@ function CheckoutSuccessContent() {
   const [state, setState] = useState<
     | { status: "loading" }
     | { status: "error" }
-    | { status: "confirmed"; email: string; subtotal: number }
+    | { status: "confirmed"; email: string; total: number }
   >({ status: "loading" });
   const hasCleared = useRef(false);
 
@@ -39,7 +39,7 @@ function CheckoutSuccessContent() {
       .then(async (response) => {
         const data = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(data.error ?? "error");
-        setState({ status: "confirmed", email: data.email, subtotal: data.subtotal });
+        setState({ status: "confirmed", email: data.email, total: data.total });
         if (!hasCleared.current) {
           hasCleared.current = true;
           clearCart();
@@ -54,7 +54,8 @@ function CheckoutSuccessContent() {
             if (!window.localStorage.getItem(flagKey)) {
               trackEvent("purchase", {
                 transaction_id: transactionId,
-                value: data.subtotal,
+                value: data.total,
+                shipping: data.shippingCost,
                 currency: data.currency ?? "EUR",
                 items: (data.items ?? []).map(
                   (item: { name: string; price: number; quantity: number }) => ({
@@ -72,7 +73,8 @@ function CheckoutSuccessContent() {
             // conversion entirely.
             trackEvent("purchase", {
               transaction_id: transactionId,
-              value: data.subtotal,
+              value: data.total,
+              shipping: data.shippingCost,
               currency: data.currency ?? "EUR",
             });
           }
@@ -131,7 +133,7 @@ function CheckoutSuccessContent() {
                 {t.checkout.confirmedDesc} <strong>{state.email}</strong>.
               </p>
               <p className="mt-2 text-sm text-stone-500 dark:text-stone-400">
-                {t.checkout.orderTotal}: {formatPrice(state.subtotal)}
+                {t.checkout.orderTotal}: {formatPrice(state.total)}
               </p>
               <Link
                 href="/shop"

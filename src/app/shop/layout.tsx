@@ -23,6 +23,8 @@ export const metadata: Metadata = {
     "regalo de vino navidad",
     "vino para reyes magos",
     "cesta de vino navidad",
+    "envío gratis vino España",
+    "envío gratis toda España",
     ...siteConfig.keywords,
   ],
   alternates: {

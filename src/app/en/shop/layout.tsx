@@ -23,6 +23,8 @@ export const metadata: Metadata = {
     "wine gift set christmas",
     "christmas wine gift",
     "wine advent calendar",
+    "free wine shipping Spain",
+    "wine shipping cost Europe",
     ...siteConfig.keywords,
   ],
   alternates: {

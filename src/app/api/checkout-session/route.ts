@@ -6,6 +6,7 @@ import {
   isValidOrderRequestPayload,
   type OrderRequestItem,
 } from "@/lib/order";
+import { calculateShippingCost } from "@/lib/shipping";
 
 function describeItem(item: OrderRequestItem): string {
   const parts = [
@@ -35,23 +36,52 @@ export async function POST(request: Request) {
       );
     }
 
+    // Recompute shipping server-side from the trusted country + quantity
+    // rather than the client-supplied value, so it can't be tampered with.
+    const totalBottles = body.items.reduce(
+      (sum, item) => sum + item.bottlesTotal,
+      0
+    );
+    const shippingCost = calculateShippingCost(
+      body.customer.country,
+      totalBottles
+    );
+    const verifiedBody = { ...body, shippingCost };
+
+    const shippingLineItem =
+      shippingCost > 0
+        ? [
+            {
+              price_data: {
+                currency: "eur",
+                product_data: { name: "Shipping" },
+                unit_amount: Math.round(shippingCost * 100),
+              },
+              quantity: 1,
+            },
+          ]
+        : [];
+
     const session = await stripe.checkout.sessions.create({
       mode: "payment",
       customer_email: body.customer.email,
-      line_items: body.items.map((item) => ({
-        price_data: {
-          currency: "eur",
-          product_data: {
-            name: `${item.name}${item.vintage ? ` (${item.vintage})` : ""}`,
-            description: describeItem(item),
+      line_items: [
+        ...body.items.map((item) => ({
+          price_data: {
+            currency: "eur",
+            product_data: {
+              name: `${item.name}${item.vintage ? ` (${item.vintage})` : ""}`,
+              description: describeItem(item),
+            },
+            unit_amount: Math.round(item.lineTotal * 100),
           },
-          unit_amount: Math.round(item.lineTotal * 100),
-        },
-        quantity: 1,
-      })),
+          quantity: 1,
+        })),
+        ...shippingLineItem,
+      ],
       success_url: `${origin}/checkout/success?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${origin}/checkout`,
-      metadata: encodeOrderPayloadForMetadata(body),
+      metadata: encodeOrderPayloadForMetadata(verifiedBody),
     });
 
     if (!session.url) {

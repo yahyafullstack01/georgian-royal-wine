@@ -15,6 +15,8 @@ const FULFILLED_FLAG = "order_emailed";
 export interface FulfillResult {
   email: string;
   subtotal: number;
+  shippingCost: number;
+  total: number;
   transactionId: string;
   currency: string;
   items: { name: string; price: number; quantity: number }[];
@@ -43,6 +45,8 @@ export async function fulfillCheckoutSession(
   const result: FulfillResult = {
     email: payload.customer.email,
     subtotal: payload.subtotal,
+    shippingCost: payload.shippingCost,
+    total: payload.subtotal + payload.shippingCost,
     transactionId: paymentIntentId,
     currency: (session.currency ?? "eur").toUpperCase(),
     items: payload.items.map((item) => ({

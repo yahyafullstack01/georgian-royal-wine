@@ -5,25 +5,29 @@ import { siteConfig } from "@/lib/seo";
 import { breadcrumbJsonLd, deliveryFaqs, faqJsonLd } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Envío de vino a domicilio en España",
+  title: "Envío de vino a domicilio gratis en España",
   description:
-    "Envío de vino a domicilio en España desde Torrevieja: 3 € por 1–4 botellas en Torrevieja. 1 caja o más — envío gratis a Madrid, Barcelona, Marbella, Valencia, Málaga y toda España.",
+    "Envío de vino a domicilio gratis en toda España desde Torrevieja: Madrid, Barcelona, Marbella, Valencia, Málaga y el resto del país, sin condiciones.",
   keywords: [
     "envio vino a domicilio",
     "entrega vino a domicilio España",
     "envio gratis vino",
+    "envío gratis vino toda España",
     "wine delivery Spain",
+    "free wine shipping Spain",
     "entrega vino Torrevieja",
     "envio vino Madrid",
     "envio vino Barcelona",
     "envio vino Marbella",
+    "coste envío vino Europa",
+    "wine shipping cost Europe",
     ...siteConfig.keywords,
   ],
   alternates: { canonical: "/delivery" },
   openGraph: {
-    title: "Envío de vino a domicilio en España | Georgian Royal Wine",
+    title: "Envío de vino a domicilio gratis en España | Georgian Royal Wine",
     description:
-      "Entrega en Torrevieja y envío gratis de vino en España a partir de 1 caja.",
+      "Entrega gratuita en toda España, en cualquier pedido, desde nuestro almacén en Torrevieja.",
     url: "/delivery",
   },
 };

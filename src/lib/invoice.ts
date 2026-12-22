@@ -47,10 +47,11 @@ export async function generateInvoicePdf(
   payload: OrderRequestPayload,
   opts: { invoiceNumber: string; date: Date }
 ): Promise<Buffer> {
-  const { customer, items } = payload;
+  const { customer, items, shippingCost } = payload;
   // Checkout charges the gross (VAT-included) line total, so the net base
   // and VAT amount are derived from it rather than added on top.
-  const grossTotal = items.reduce((sum, item) => sum + item.lineTotal, 0);
+  const grossTotal =
+    items.reduce((sum, item) => sum + item.lineTotal, 0) + shippingCost;
   const baseTotal = grossTotal / (1 + VAT_RATE);
   const vatTotal = grossTotal - baseTotal;
 
@@ -132,7 +133,25 @@ export async function generateInvoicePdf(
     rowY += 20;
   }
 
+  rowY += 6;
+  doc
+    .moveTo(330, rowY)
+    .lineTo(545, rowY)
+    .strokeColor("#cccccc")
+    .stroke();
   rowY += 10;
+
+  // Products and shipping are always shown as two separate totals, before
+  // the combined VAT/grand-total block below.
+  const productsTotal = items.reduce((sum, item) => sum + item.lineTotal, 0);
+  doc.font("Helvetica").text("Subtotal productos", 330, rowY);
+  doc.text(eur(productsTotal), col.total, rowY);
+  rowY += 16;
+  doc.text("Gastos de envío", 330, rowY);
+  doc.text(shippingCost > 0 ? eur(shippingCost) : "Gratis", col.total, rowY);
+  rowY += 16;
+
+  rowY += 4;
   doc
     .moveTo(330, rowY)
     .lineTo(545, rowY)
