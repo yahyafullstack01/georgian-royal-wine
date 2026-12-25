@@ -93,17 +93,29 @@ function ShopContent() {
   );
 }
 
-export default function ShopCatalog() {
-  const { t } = useLocale();
-
+function ShopSkeleton() {
   return (
-    <Suspense
-      fallback={
-        <div className="py-16 text-center text-stone-500 dark:text-stone-400">
-          {t.shop.loading}
-        </div>
-      }
-    >
+    <>
+      <div className="mb-6 h-11 animate-pulse rounded-lg bg-stone-100 dark:bg-stone-800" />
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="h-9 w-full max-w-md animate-pulse rounded-full bg-stone-100 dark:bg-stone-800" />
+        <div className="h-9 w-32 animate-pulse rounded bg-stone-100 dark:bg-stone-800" />
+      </div>
+      <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
+        {Array.from({ length: 8 }).map((_, i) => (
+          <div
+            key={i}
+            className="aspect-[3/4] animate-pulse rounded-lg bg-stone-100 dark:bg-stone-800"
+          />
+        ))}
+      </div>
+    </>
+  );
+}
+
+export default function ShopCatalog() {
+  return (
+    <Suspense fallback={<ShopSkeleton />}>
       <ShopContent />
     </Suspense>
   );

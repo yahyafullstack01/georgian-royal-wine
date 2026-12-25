@@ -59,12 +59,27 @@ function QtyControl({
 }
 
 export default function CartContent() {
-  const { items, setBottles, setBoxes, removeFromCart, totalPrice } = useCart();
+  const { items, isHydrated, setBottles, setBoxes, removeFromCart, totalPrice } =
+    useCart();
   const { t, locale } = useLocale();
   const totalBoxes = items.reduce((sum, item) => sum + item.boxes, 0);
   // Delivery in Spain is always free; a box additionally includes a free
   // corkscrew, which is the only thing still gated on this flag.
   const hasBox = totalBoxes >= 1;
+
+  // The cart is read from localStorage after mount, so items is always []
+  // on first paint. Reserve the final two-column grid shape with a
+  // skeleton instead of flashing the very differently-shaped "empty cart"
+  // message first — that flip was the actual cause of a 0.8+ CLS on this
+  // page in real-user monitoring.
+  if (!isHydrated) {
+    return (
+      <div className="grid gap-8 lg:grid-cols-3">
+        <div className="h-64 animate-pulse rounded-lg border border-stone-200 bg-stone-100 lg:col-span-2 dark:border-stone-700 dark:bg-stone-800" />
+        <div className="h-64 animate-pulse rounded-lg border border-stone-200 bg-stone-100 dark:border-stone-700 dark:bg-stone-800" />
+      </div>
+    );
+  }
 
   if (items.length === 0) {
     return (

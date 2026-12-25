@@ -13,6 +13,7 @@ import { hasOrderUnits, lineTotal } from "@/lib/packing";
 
 interface CartContextType {
   items: CartItem[];
+  isHydrated: boolean;
   addToCart: (wine: Wine, bottles?: number, boxes?: number) => void;
   removeFromCart: (wineId: string) => void;
   setBottles: (wineId: string, bottles: number) => void;
@@ -147,6 +148,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     <CartContext.Provider
       value={{
         items,
+        isHydrated,
         addToCart,
         removeFromCart,
         setBottles,
