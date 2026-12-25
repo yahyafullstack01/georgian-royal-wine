@@ -94,7 +94,7 @@ export default function CheckoutForm() {
     city: "",
     state: "",
     zip: "",
-    country: "Germany",
+    country: "Spain",
     notes: "",
   });
 
@@ -162,6 +162,24 @@ export default function CheckoutForm() {
       subtotal: applyHolidayDiscount(totalPrice),
       shippingCost,
     };
+
+    // GA4 standard ecommerce funnel steps between begin_checkout and
+    // purchase. We don't have separate on-site screens for these (shipping
+    // and payment are both captured on this one form, then the customer
+    // continues to Stripe's hosted page), so both fire together right at
+    // submission — the moment the customer has supplied shipping details
+    // and is proceeding to enter payment.
+    const grandTotalForTracking = applyHolidayDiscount(totalPrice) + shippingCost;
+    trackEvent("add_shipping_info", {
+      currency: "EUR",
+      value: grandTotalForTracking,
+      shipping_tier: shippingCost === 0 ? "free" : "paid",
+    });
+    trackEvent("add_payment_info", {
+      currency: "EUR",
+      value: grandTotalForTracking,
+      payment_type: "card",
+    });
 
     try {
       const response = await fetch("/api/checkout-session", {
@@ -425,10 +443,12 @@ export default function CheckoutForm() {
                   className="mb-1.5 block text-sm font-medium text-stone-700 dark:text-stone-300"
                 >
                   {t.checkout.state}
+                  <span className="ml-1 font-normal text-stone-500 dark:text-stone-400">
+                    ({t.checkout.apartmentHint})
+                  </span>
                 </label>
                 <input
                   id="state"
-                  required
                   value={form.state}
                   onChange={(e) => setForm({ ...form, state: e.target.value })}
                   className={inputClass}
@@ -498,6 +518,9 @@ export default function CheckoutForm() {
         )}
 
         <div className="rounded-lg border border-gold-500/20 bg-cream-100 p-6 dark:border-gold-500/15 dark:bg-stone-900">
+          <p className="mb-3 text-center text-xs font-medium text-stone-600 dark:text-stone-300">
+            {t.checkout.securePaymentNote}
+          </p>
           <button
             type="submit"
             disabled={status === "processing"}
