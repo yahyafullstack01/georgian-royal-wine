@@ -4098,6 +4098,215 @@ export const guides: GuidePage[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "envio-vino-georgiano-alemania-paises-bajos",
+    "locales": {
+      "es": {
+        "title": "Envío de vino georgiano a Alemania y Países Bajos",
+        "description": "Precio exacto del envío de vino georgiano desde España a Alemania, Países Bajos y el resto de Europa: desde 17,50€ por 1 botella, gratis a partir de 18 botellas.",
+        "lead": "Si vive en Alemania, Países Bajos o cualquier otro país europeo, así es exactamente el coste de envío del vino georgiano desde nuestro almacén en Torrevieja.",
+        "eyebrow": "Guía",
+        "sections": [
+          {
+            "heading": "¿Cuánto cuesta el envío a Alemania o Países Bajos?",
+            "paragraphs": [
+              "El coste depende del número total de botellas del pedido: desde 17,50€ para 1 botella hasta 74,50€ para 17 botellas. A partir de 18 botellas (3 cajas) el envío es gratis. El precio se calcula automáticamente en el checkout según el país y la cantidad, y aparece siempre como una línea separada del precio de los vinos, nunca oculto en el total."
+            ]
+          },
+          {
+            "heading": "¿Por qué comprar vino georgiano desde España?",
+            "paragraphs": [
+              "Georgian Royal Wine envía desde Torrevieja a toda Europa variedades autóctonas georgianas — Saperavi, Kindzmarauli, Mukuzani, vino qvevri — difíciles de encontrar en tiendas locales de Alemania o Países Bajos."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Cuánto cuesta enviar 1 botella a Alemania?",
+            "answer": "17,50€ de envío, calculado automáticamente en el checkout."
+          },
+          {
+            "question": "¿A partir de cuántas botellas el envío es gratis a Países Bajos?",
+            "answer": "A partir de 18 botellas (equivalente a 3 cajas) el envío es gratuito a cualquier país de Europa."
+          },
+          {
+            "question": "¿El precio de envío se suma al precio del vino en la factura?",
+            "answer": "No, aparecen siempre como dos líneas separadas: el subtotal de los productos y el coste de envío, tanto en el checkout como en la factura."
+          }
+        ]
+      },
+      "en": {
+        "title": "Georgian wine delivery to Germany and the Netherlands",
+        "description": "The exact shipping cost for Georgian wine from Spain to Germany, the Netherlands and the rest of Europe: from €17.50 for 1 bottle, free from 18 bottles.",
+        "lead": "If you live in Germany, the Netherlands, or anywhere else in Europe, here's exactly what shipping Georgian wine from our warehouse in Torrevieja, Spain costs.",
+        "eyebrow": "Guide",
+        "sections": [
+          {
+            "heading": "How much does shipping to Germany or the Netherlands cost?",
+            "paragraphs": [
+              "The cost depends on the total number of bottles in the order: from €17.50 for 1 bottle up to €74.50 for 17 bottles. From 18 bottles (3 boxes) onward, shipping is free. The price is calculated automatically at checkout based on country and quantity, and always shown as a separate line from the wine price — never hidden inside the total."
+            ]
+          },
+          {
+            "heading": "Why buy Georgian wine from Spain?",
+            "paragraphs": [
+              "Georgian Royal Wine ships from Torrevieja, Spain to all of Europe: indigenous Georgian grape varieties — Saperavi, Kindzmarauli, Mukuzani, qvevri wine — that are hard to find in local shops in Germany or the Netherlands."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "How much does it cost to ship 1 bottle to Germany?",
+            "answer": "€17.50 shipping, calculated automatically at checkout."
+          },
+          {
+            "question": "From how many bottles is shipping free to the Netherlands?",
+            "answer": "From 18 bottles (equivalent to 3 boxes), shipping is free to any country in Europe."
+          },
+          {
+            "question": "Is the shipping cost added into the wine price on the invoice?",
+            "answer": "No — they always appear as two separate lines, the products subtotal and the shipping cost, both at checkout and on the invoice."
+          }
+        ]
+      },
+      "ru": {
+        "title": "Доставка грузинского вина в Германию и Нидерланды",
+        "description": "Точная стоимость доставки грузинского вина из Испании в Германию, Нидерланды и остальную Европу: от 17,50€ за 1 бутылку, бесплатно от 18 бутылок.",
+        "lead": "Если вы живёте в Германии, Нидерландах или любой другой стране Европы — вот точная стоимость доставки грузинского вина с нашего склада в Торревьехе, Испания.",
+        "eyebrow": "Гид",
+        "sections": [
+          {
+            "heading": "Сколько стоит доставка в Германию или Нидерланды?",
+            "paragraphs": [
+              "Стоимость зависит от общего количества бутылок в заказе: от 17,50€ за 1 бутылку до 74,50€ за 17 бутылок. От 18 бутылок (3 коробки) доставка бесплатна. Цена рассчитывается автоматически при оформлении заказа в зависимости от страны и количества и всегда показывается отдельной строкой от цены вина."
+            ]
+          },
+          {
+            "heading": "Почему покупать грузинское вино из Испании?",
+            "paragraphs": [
+              "Georgian Royal Wine отправляет из Торревьехи, Испания, по всей Европе автохтонные грузинские сорта — Саперави, Киндзмараули, Мукузани, вино квеври — которые трудно найти в местных магазинах Германии или Нидерландов."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Сколько стоит доставить 1 бутылку в Германию?",
+            "answer": "17,50€ доставка, рассчитывается автоматически при оформлении заказа."
+          },
+          {
+            "question": "С какого количества бутылок доставка в Нидерланды бесплатна?",
+            "answer": "От 18 бутылок (эквивалент 3 коробок) доставка бесплатна в любую страну Европы."
+          },
+          {
+            "question": "Стоимость доставки добавляется в цену вина в счёте?",
+            "answer": "Нет, они всегда указаны отдельными строками: подытог товаров и стоимость доставки, как при оформлении заказа, так и в счёте."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Livraison de vin géorgien en Allemagne et aux Pays-Bas",
+        "description": "Le coût exact de la livraison de vin géorgien depuis l'Espagne vers l'Allemagne, les Pays-Bas et le reste de l'Europe : à partir de 17,50€ pour 1 bouteille, gratuit à partir de 18 bouteilles.",
+        "lead": "Si vous vivez en Allemagne, aux Pays-Bas ou ailleurs en Europe, voici le coût exact de la livraison de vin géorgien depuis notre entrepôt de Torrevieja, en Espagne.",
+        "eyebrow": "Guide",
+        "sections": [
+          {
+            "heading": "Combien coûte la livraison en Allemagne ou aux Pays-Bas ?",
+            "paragraphs": [
+              "Le coût dépend du nombre total de bouteilles de la commande : de 17,50€ pour 1 bouteille jusqu'à 74,50€ pour 17 bouteilles. À partir de 18 bouteilles (3 caisses), la livraison est gratuite. Le prix est calculé automatiquement lors du paiement selon le pays et la quantité, et toujours affiché sur une ligne séparée du prix du vin."
+            ]
+          },
+          {
+            "heading": "Pourquoi acheter du vin géorgien depuis l'Espagne ?",
+            "paragraphs": [
+              "Georgian Royal Wine expédie depuis Torrevieja, en Espagne, vers toute l'Europe des cépages autochtones géorgiens — Saperavi, Kindzmarauli, Mukuzani, vin qvevri — difficiles à trouver dans les magasins locaux d'Allemagne ou des Pays-Bas."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Combien coûte l'envoi d'1 bouteille en Allemagne ?",
+            "answer": "17,50€ de livraison, calculé automatiquement lors du paiement."
+          },
+          {
+            "question": "À partir de combien de bouteilles la livraison est-elle gratuite aux Pays-Bas ?",
+            "answer": "À partir de 18 bouteilles (équivalent à 3 caisses), la livraison est gratuite vers tout pays d'Europe."
+          },
+          {
+            "question": "Le coût de livraison est-il ajouté au prix du vin sur la facture ?",
+            "answer": "Non, ils apparaissent toujours sur deux lignes séparées : le sous-total des produits et le coût de livraison, aussi bien lors du paiement que sur la facture."
+          }
+        ]
+      },
+      "uk": {
+        "title": "Доставка грузинського вина до Німеччини та Нідерландів",
+        "description": "Точна вартість доставки грузинського вина з Іспанії до Німеччини, Нідерландів та решти Європи: від 17,50€ за 1 пляшку, безкоштовно від 18 пляшок.",
+        "lead": "Якщо ви живете в Німеччині, Нідерландах чи будь-де в Європі — ось точна вартість доставки грузинського вина з нашого складу в Торревʼєсі, Іспанія.",
+        "eyebrow": "Гід",
+        "sections": [
+          {
+            "heading": "Скільки коштує доставка до Німеччини чи Нідерландів?",
+            "paragraphs": [
+              "Вартість залежить від загальної кількості пляшок у замовленні: від 17,50€ за 1 пляшку до 74,50€ за 17 пляшок. Від 18 пляшок (3 коробки) доставка безкоштовна. Ціна розраховується автоматично під час оформлення замовлення залежно від країни та кількості, і завжди показується окремим рядком від ціни вина."
+            ]
+          },
+          {
+            "heading": "Чому купувати грузинське вино з Іспанії?",
+            "paragraphs": [
+              "Georgian Royal Wine надсилає з Торревʼєси, Іспанія, по всій Європі автохтонні грузинські сорти — Сапераві, Кіндзмараулі, Мукузані, вино квеврі — які важко знайти в місцевих магазинах Німеччини чи Нідерландів."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Скільки коштує доставка 1 пляшки до Німеччини?",
+            "answer": "17,50€ доставка, розраховується автоматично під час оформлення замовлення."
+          },
+          {
+            "question": "З якої кількості пляшок доставка до Нідерландів безкоштовна?",
+            "answer": "Від 18 пляшок (еквівалент 3 коробок) доставка безкоштовна до будь-якої країни Європи."
+          },
+          {
+            "question": "Чи додається вартість доставки до ціни вина в рахунку?",
+            "answer": "Ні, вони завжди вказані окремими рядками: проміжний підсумок товарів і вартість доставки, як під час оформлення замовлення, так і в рахунку."
+          }
+        ]
+      },
+      "bg": {
+        "title": "Доставка на грузинско вино до Германия и Нидерландия",
+        "description": "Точната цена за доставка на грузинско вино от Испания до Германия, Нидерландия и останалата част от Европа: от 17,50€ за 1 бутилка, безплатно от 18 бутилки.",
+        "lead": "Ако живеете в Германия, Нидерландия или другаде в Европа, ето точната цена за доставка на грузинско вино от нашия склад в Торревиеха, Испания.",
+        "eyebrow": "Гид",
+        "sections": [
+          {
+            "heading": "Колко струва доставката до Германия или Нидерландия?",
+            "paragraphs": [
+              "Цената зависи от общия брой бутилки в поръчката: от 17,50€ за 1 бутилка до 74,50€ за 17 бутилки. От 18 бутилки (3 кашона) нагоре доставката е безплатна. Цената се изчислява автоматично при плащане според държавата и количеството и винаги се показва на отделен ред от цената на виното."
+            ]
+          },
+          {
+            "heading": "Защо да купите грузинско вино от Испания?",
+            "paragraphs": [
+              "Georgian Royal Wine изпраща от Торревиеха, Испания, до цяла Европа автохтонни грузински сортове — Саперави, Киндзмараули, Мукузани, вино квеври — трудни за откриване в местни магазини в Германия или Нидерландия."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Колко струва изпращането на 1 бутилка до Германия?",
+            "answer": "17,50€ доставка, изчислена автоматично при плащане."
+          },
+          {
+            "question": "От колко бутилки доставката до Нидерландия е безплатна?",
+            "answer": "От 18 бутилки (еквивалент на 3 кашона) доставката е безплатна до всяка държава в Европа."
+          },
+          {
+            "question": "Добавя ли се цената за доставка към цената на виното във фактурата?",
+            "answer": "Не, те винаги се показват на два отделни реда: междинна сума на продуктите и цена за доставка, както при плащане, така и във фактурата."
+          }
+        ]
+      }
+    }
   }
 ];
 
